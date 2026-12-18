@@ -1,0 +1,471 @@
+{
+  "source_url": "https://kpl.jingxialai.com/seasons/kpl2026s3/latest_dataset.json",
+  "generated_at": "2026-10-11T00:34:43+00:00",
+  "retrieved_at": "2026-10-11",
+  "completed_series_count": 22,
+  "completed_game_count": 87,
+  "matches": [
+    {
+      "schedule_id": "KPL2026S3M1W1D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-02T06:00:00+00:00",
+      "winner_team_name": "广州TTG",
+      "team_a": {
+        "team_id": "KPL2026S3_xq",
+        "team_name": "广州TTG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_jc",
+        "team_name": "深圳DYG",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W1D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-02T09:00:00+00:00",
+      "winner_team_name": "KSG",
+      "team_a": {
+        "team_id": "KPL2026S3_ytg",
+        "team_name": "KSG",
+        "group": "S",
+        "logo": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_rw",
+        "team_name": "济南RW侠",
+        "group": "A",
+        "logo": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W1D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-02T12:00:00+00:00",
+      "winner_team_name": "南通Hero久竞",
+      "team_a": {
+        "team_id": "KPL2026S3_ag",
+        "team_name": "成都AG超玩会",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/b1c8218f61db9554bedbcb773e1de4f2.png",
+        "score": 1
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_hero",
+        "team_name": "南通Hero久竞",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W2D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-03T06:00:00+00:00",
+      "winner_team_name": "北京WB",
+      "team_a": {
+        "team_id": "KPL2026S3_ts",
+        "team_name": "北京WB",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_lgd",
+        "team_name": "杭州LGD.NBW",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "score": 1
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W2D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-03T09:00:00+00:00",
+      "winner_team_name": "上海EDG.M",
+      "team_a": {
+        "team_id": "KPL2026S3_vg",
+        "team_name": "北京JDG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "score": 2
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_edg.m",
+        "team_name": "上海EDG.M",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W2D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-03T12:00:00+00:00",
+      "winner_team_name": "长沙TES.A",
+      "team_a": {
+        "team_id": "KPL2026S3_qghappy",
+        "team_name": "重庆狼队",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0366eefd9c4da7b127e1f1b4e9d497a5.png",
+        "score": 2
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_topm",
+        "team_name": "长沙TES.A",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W3D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-04T06:00:00+00:00",
+      "winner_team_name": "KSG",
+      "team_a": {
+        "team_id": "KPL2026S3_ytg",
+        "team_name": "KSG",
+        "group": "S",
+        "logo": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_jc",
+        "team_name": "深圳DYG",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W3D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-04T09:00:00+00:00",
+      "winner_team_name": "南通Hero久竞",
+      "team_a": {
+        "team_id": "KPL2026S3_xq",
+        "team_name": "广州TTG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "score": 2
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_hero",
+        "team_name": "南通Hero久竞",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W3D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-04T12:00:00+00:00",
+      "winner_team_name": "成都AG超玩会",
+      "team_a": {
+        "team_id": "KPL2026S3_ag",
+        "team_name": "成都AG超玩会",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/b1c8218f61db9554bedbcb773e1de4f2.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_rw",
+        "team_name": "济南RW侠",
+        "group": "A",
+        "logo": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W4D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-05T06:00:00+00:00",
+      "winner_team_name": "北京WB",
+      "team_a": {
+        "team_id": "KPL2026S3_ts",
+        "team_name": "北京WB",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_topm",
+        "team_name": "长沙TES.A",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "score": 2
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W4D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-05T09:00:00+00:00",
+      "winner_team_name": "北京JDG",
+      "team_a": {
+        "team_id": "KPL2026S3_vg",
+        "team_name": "北京JDG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_lgd",
+        "team_name": "杭州LGD.NBW",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W4D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-05T12:00:00+00:00",
+      "winner_team_name": "重庆狼队",
+      "team_a": {
+        "team_id": "KPL2026S3_qghappy",
+        "team_name": "重庆狼队",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0366eefd9c4da7b127e1f1b4e9d497a5.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_edg.m",
+        "team_name": "上海EDG.M",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "score": 1
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W5D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-06T06:00:00+00:00",
+      "winner_team_name": "广州TTG",
+      "team_a": {
+        "team_id": "KPL2026S3_xq",
+        "team_name": "广州TTG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_rw",
+        "team_name": "济南RW侠",
+        "group": "A",
+        "logo": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W5D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-06T09:00:00+00:00",
+      "winner_team_name": "北京JDG",
+      "team_a": {
+        "team_id": "KPL2026S3_vg",
+        "team_name": "北京JDG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_hero",
+        "team_name": "南通Hero久竞",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W5D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-06T12:00:00+00:00",
+      "winner_team_name": "成都AG超玩会",
+      "team_a": {
+        "team_id": "KPL2026S3_ag",
+        "team_name": "成都AG超玩会",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/b1c8218f61db9554bedbcb773e1de4f2.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_jc",
+        "team_name": "深圳DYG",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "score": 1
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W6D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-07T06:00:00+00:00",
+      "winner_team_name": "KSG",
+      "team_a": {
+        "team_id": "KPL2026S3_ytg",
+        "team_name": "KSG",
+        "group": "S",
+        "logo": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_topm",
+        "team_name": "长沙TES.A",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W6D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-07T09:00:00+00:00",
+      "winner_team_name": "上海EDG.M",
+      "team_a": {
+        "team_id": "KPL2026S3_ts",
+        "team_name": "北京WB",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "score": 1
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_edg.m",
+        "team_name": "上海EDG.M",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M1W6D3",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-07T12:00:00+00:00",
+      "winner_team_name": "杭州LGD.NBW",
+      "team_a": {
+        "team_id": "KPL2026S3_ag",
+        "team_name": "成都AG超玩会",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/b1c8218f61db9554bedbcb773e1de4f2.png",
+        "score": 2
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_lgd",
+        "team_name": "杭州LGD.NBW",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "score": 3
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M2W1D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-09T09:00:00+00:00",
+      "winner_team_name": "重庆狼队",
+      "team_a": {
+        "team_id": "KPL2026S3_qghappy",
+        "team_name": "重庆狼队",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0366eefd9c4da7b127e1f1b4e9d497a5.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_hero",
+        "team_name": "南通Hero久竞",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "score": 2
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M2W1D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-09T12:00:00+00:00",
+      "winner_team_name": "北京JDG",
+      "team_a": {
+        "team_id": "KPL2026S3_vg",
+        "team_name": "北京JDG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_jc",
+        "team_name": "深圳DYG",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "score": 0
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M2W2D1",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-10T09:00:00+00:00",
+      "winner_team_name": "广州TTG",
+      "team_a": {
+        "team_id": "KPL2026S3_xq",
+        "team_name": "广州TTG",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_lgd",
+        "team_name": "杭州LGD.NBW",
+        "group": "A",
+        "logo": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "score": 2
+      }
+    },
+    {
+      "schedule_id": "KPL2026S3M2W2D2",
+      "stage_name": "擂台赛",
+      "status_name": "已结束",
+      "start_time_iso": "2026-10-10T12:00:00+00:00",
+      "winner_team_name": "重庆狼队",
+      "team_a": {
+        "team_id": "KPL2026S3_qghappy",
+        "team_name": "重庆狼队",
+        "group": "S",
+        "logo": "https://smhtv-pic.tga.qq.com/0366eefd9c4da7b127e1f1b4e9d497a5.png",
+        "score": 3
+      },
+      "team_b": {
+        "team_id": "KPL2026S3_rw",
+        "team_name": "济南RW侠",
+        "group": "A",
+        "logo": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "score": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPL 年总 · 五路英雄强度榜</title>
+<style>
+:root{--ink:#273b34;--sub:#667063;--gold:#a58341;--line:#c7b98d70;--paper:#fffffc;--blue:#246b86;--font:"Microsoft YaHei UI","Microsoft YaHei",sans-serif;color-scheme:light;font-family:var(--font);color:var(--ink)}
+*{box-sizing:border-box}body{margin:0;background:#e8e4dc}button,input{font:inherit}button,a,input,summary{-webkit-tap-highlight-color:transparent}button,a,summary{touch-action:manipulation}button{color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #2f8a9c;outline-offset:4px}button:disabled{cursor:default}a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#9c742c}h1,h2,h3,p{margin:0}#stage-background{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}body:before{content:"";position:fixed;inset:0;background:#fafaf559;z-index:-1}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:13px max(24px,calc((100vw - 1480px)/2));background:#fcfbf6ee;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);font-size:12px;color:#776640}.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em}.brand img{width:35px;height:31px;object-fit:contain}.toplinks{display:flex;gap:20px}.toplinks button{border:0;background:none;padding:4px 0;color:#776640}.toplinks a{text-decoration:none;color:inherit}main{max-width:1480px;margin:auto;padding:35px 24px 42px}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:10px 12px 27px}.eyebrow{font-size:12px;letter-spacing:.14em;color:#786b47;margin-bottom:14px}.intro h1{font-size:clamp(30px,3.5vw,50px);font-weight:900;letter-spacing:-.04em;color:#9e7d38;text-shadow:0 2px #fff}.intro h1 span{font-size:14px;display:inline-block;letter-spacing:.18em;margin-left:16px;color:#817451;vertical-align:middle}.intro .description{font-size:14px;margin-top:14px;line-height:1.8;color:var(--sub);max-width:640px}.scope{text-align:right;min-width:180px;color:var(--sub);font-size:12px;line-height:1.9}.scope strong{font-size:24px;letter-spacing:.03em;color:var(--ink);display:block}.scope .tag{display:inline-block;background:#b99b4930;color:#84652e;padding:2px 8px;border-radius:4px;margin-top:5px}
+.board{position:relative;border:1px solid #c4ac6d;background:linear-gradient(125deg,#fffffcf7,#f5f6f0ed);border-radius:14px 66px 14px 48px;padding:26px 24px 28px;box-shadow:0 12px 34px #5e584510;overflow:hidden}.board:before{content:"";position:absolute;top:0;right:0;width:112px;height:112px;background:linear-gradient(48deg,transparent 49%,#ae8c43 50%,#e8d694 72%,#9a7333 94%);clip-path:polygon(0 0,100% 0,100% 100%);pointer-events:none}.board:after{content:"";position:absolute;top:8px;right:8px;width:91px;height:91px;border:3px solid #4f9a83;border-left:0;border-bottom:0;border-radius:0 49px 0 0;pointer-events:none}.controls{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 5px 22px;border-bottom:1px solid var(--line);position:relative;z-index:1}.tabs{display:flex;gap:3px;padding:4px;background:#e9e5d65c;border:1px solid var(--line);border-radius:99px;max-width:100%;overflow:auto}.tabs button{white-space:nowrap;padding:10px 16px;border:0;background:transparent;border-radius:99px;font-weight:650;font-size:13px;color:#637065;transition:background .16s,color .16s}.tabs button[aria-selected=true]{background:linear-gradient(125deg,#b29a60,#8b692e);color:white;box-shadow:0 2px 6px #8d70333d}.searchbox{display:flex;gap:8px;align-items:center;flex-shrink:0;background:#fff9;border-bottom:1px solid #a99a71;padding:8px 3px}.searchbox label{font-size:12px;color:#8a794b}.searchbox input{width:140px;border:0;outline:none;background:none;color:var(--ink);font-size:13px}.searchbox button{border:0;background:none;font-size:13px;color:#897446;padding:2px 6px}.view-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:24px 6px 19px}.view-head h2{font-size:23px;letter-spacing:-.02em}.view-head p{font-size:12px;color:var(--sub);line-height:1.7}.role-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}.role-lane{min-width:0;padding:0 14px 12px;border-left:1px solid var(--line)}.role-lane:first-child{border:0;padding-left:2px}.role-lane:last-child{padding-right:2px}.lane-head{display:flex;justify-content:space-between;align-items:baseline;gap:7px;border-bottom:2px solid #bca569;padding:0 2px 13px}.lane-head h3{font-size:20px;white-space:nowrap}.lane-head span{font-size:10px;color:#817b60;white-space:nowrap}.hero-teaser{border:0;border-bottom:1px solid #c7b98d50;width:100%;background:transparent;display:grid;grid-template-columns:19px 42px minmax(0,1fr);gap:8px;align-items:center;text-align:left;padding:16px 0;min-height:91px}.hero-teaser:hover{background:#c1aa6330}.rank{font:800 20px Georgia,serif;color:#958463;text-align:center;font-variant-numeric:tabular-nums}.rank.top{color:#9c742c}.portrait{width:42px;height:49px;object-fit:cover;border:1px solid #ac9357;border-radius:6px 17px 5px 14px;box-shadow:0 3px 7px #87703425}.portrait-missing{display:grid;place-items:center;background:#e4dfcf;font-size:10px;color:#6f674d}.teaser-copy{min-width:0;line-height:1.5}.hero-name{font-size:13px;font-weight:750;overflow-wrap:anywhere}.teaser-score{display:block;font-size:23px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.2;margin-top:5px}.teaser-score small{font-size:10px;color:#8d8976;font-weight:400;margin-left:2px}.sample-mini{display:block;font-size:10px;color:#777d70;margin-top:4px}.low{display:inline-block;border-radius:3px;padding:1px 4px;background:#bd9b3b26;color:#9a7027;font-size:10px;font-weight:500}.lane-more{width:100%;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;font-size:12px;color:#8e6b2b;padding:16px 1px}.lane-more span{float:right}.table-wrap{overflow:auto}.ranking-table{width:100%;border-collapse:collapse;font-size:13px}.ranking-table th{text-align:left;font-size:11px;letter-spacing:.03em;color:#827955;font-weight:500;padding:12px 15px;border-bottom:1px solid #b6a26e}.ranking-table td{padding:13px 15px;border-bottom:1px solid #c7b98d50;vertical-align:middle}.ranking-table .rank{font-size:22px}.hero-cell{display:flex;align-items:center;gap:13px}.hero-cell button{border:0;padding:0;background:none;text-align:left;line-height:1.8}.hero-cell .hero-name{font-size:16px}.hero-cell .portrait{width:43px;height:52px}.table-score{font-size:25px;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}.table-score small{font-size:10px;font-weight:400;color:#878370}.sub{display:block;font-size:10px;color:#808477;margin-top:4px}.score-detail{padding:0 8px}.score-detail summary{list-style:none;cursor:pointer;color:#84652c;font-size:12px;text-align:center}.score-detail summary:after{content:' ＋'}.score-detail[open] summary:after{content:' −'}.row-detail td{padding:0!important;border:0!important}.row-detail[hidden]{display:none}.detail-box{margin:0 12px 14px;padding:19px 24px;background:#efeee4b0;border-left:3px solid #ac8b46;border-radius:0 20px 0 12px}.detail-box h3{font-size:15px;margin-bottom:14px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.detail-box p{font-size:12px;line-height:1.9;margin:6px 0;color:#5c685e}.detail-box .equation{font-size:15px;line-height:1.9;color:#7f622d}.detail-box .source{display:inline-block;font-size:11px;margin-top:10px}.detail-box dl{display:grid;grid-template-columns:1fr auto;gap:8px 18px;font-size:12px;color:#5d675d;margin:0}.detail-box dt{margin:0}.detail-box dd{margin:0;font-variant-numeric:tabular-nums}.empty{padding:60px 16px;color:#7f795e;text-align:center;font-size:14px}.legend{margin:24px 5px 0;padding-top:17px;border-top:1px solid var(--line);font-size:11px;line-height:1.9;color:#737b6e}.method{margin:24px 0 0;border:1px solid var(--line);background:#fffff3bd;border-radius:12px 38px 12px 30px;padding:20px 27px;scroll-margin-top:80px}.method summary{font-size:15px;color:#8e7138;font-weight:700;cursor:pointer}.method-body{padding:15px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:24px}.method p{font-size:12px;line-height:1.9;color:#5d675d;margin:7px 0}.method strong{color:#414f42}.footer{font-size:11px;color:#737764;line-height:1.8;padding:18px 12px 0;display:flex;justify-content:space-between;gap:24px}.footer a{white-space:nowrap}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+.teaser-metrics{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:2px 0 0 2px}
+.teaser-metrics>span{display:flex;flex-direction:column;gap:3px}
+.stat-label,.mobile-label{font-size:10px;line-height:1.3;font-weight:500;color:#676e61}
+.stat-value,.metric-value{font-variant-numeric:tabular-nums;line-height:1.2;font-weight:650;color:#394d43;white-space:nowrap}
+.stat-value{font-size:13px}
+.mobile-label{display:none}
+.metric-cell,.table-score{white-space:nowrap}
+.hero-row .lane-more{width:auto;padding:5px 0;border:0}
+.detail-rates{margin:0 0 12px;padding:6px 12px;border-left:2px solid #b5a064;background:#fffaf0}
+.detail-rates p{margin:4px 0;font-variant-numeric:tabular-nums}
+.detail-rates strong{color:#394d43}
+@media(min-width:701px) and (max-width:950px){.ranking-table td,.ranking-table th{padding:10px 5px}.hero-cell{gap:7px}.hero-cell .hero-name{font-size:14px}}
+@media(min-width:1500px){.hero-teaser{grid-template-columns:24px 51px minmax(0,1fr);gap:12px}.hero-teaser .portrait{width:51px;height:59px}.hero-name{font-size:14px}.teaser-score{font-size:26px}}
+@media(max-width:1150px){.controls{flex-wrap:wrap}.role-grid{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.role-lane:nth-child(4){border-left:0;padding-left:2px}.intro h1 span{display:block;margin:12px 0 0}.ranking-table th,.ranking-table td{padding:12px 9px}.hero-cell{gap:8px}.view-head{align-items:flex-start}}
+@media(max-width:700px){.topbar{padding:10px 16px;font-size:10px}.brand{gap:7px}.brand img{width:28px;height:25px}.toplinks{gap:12px}main{padding:20px 12px 30px}.intro{display:block;padding:4px 6px 22px}.eyebrow{font-size:10px}.intro h1{font-size:32px}.intro h1 span{font-size:11px}.intro .description{font-size:12px;margin-top:12px}.scope{text-align:left;margin-top:20px;min-width:0}.scope strong{font-size:20px;display:inline-block;margin-right:12px}.scope .tag{margin-left:6px}.board{padding:22px 14px;border-radius:12px 42px 12px 30px}.board:before{width:76px;height:76px}.board:after{width:60px;height:60px;border-radius:0 30px 0 0}.controls{gap:14px;padding:0 0 16px}.tabs{width:100%;border-radius:16px;padding:3px}.tabs button{padding:9px 8px;font-size:11px}.searchbox{width:100%}.searchbox input{flex:1;width:100px}.view-head{display:block;padding:20px 0 16px}.view-head h2{font-size:21px}.view-head p{margin-top:8px}.role-grid{grid-template-columns:1fr;gap:26px}.role-lane,.role-lane:first-child,.role-lane:last-child{border:0;padding:0}.hero-teaser{grid-template-columns:26px 46px minmax(0,1fr);gap:13px;padding:12px 2px;min-height:82px}.teaser-copy{display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center}.teaser-copy .hero-name{font-size:16px}.teaser-score{grid-column:2;grid-row:1 / 3;margin:0;font-size:27px}.sample-mini{grid-column:1}.hero-teaser .portrait{width:46px;height:54px}
+.teaser-metrics{margin:0 0 0 39px;gap:10px}
+.teaser-metrics>span{flex-direction:row;align-items:baseline;gap:5px}
+.table-wrap{overflow:visible}
+.ranking-table,.ranking-table tbody{display:block}
+.ranking-table thead{display:none}
+.ranking-table tr.hero-row{display:grid;grid-template-columns:26px repeat(4,minmax(0,1fr));gap:10px 6px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.hero-row>td,.row-detail>td{display:block;padding:0;border:0}
+.hero-row .place-cell{grid-column:1;grid-row:1}
+.hero-row .name-cell{grid-column:2/4;grid-row:1}
+.hero-row .score-cell{grid-column:4/6;grid-row:1;justify-self:end}
+.hero-row .access-cell{grid-column:1/3;grid-row:3;justify-self:start;padding-left:4px}
+.hero-row .access-cell button{font-size:11px}
+.hero-row .metric-cell{grid-row:2;align-self:start}
+.hero-row .bp-cell{grid-column:1/3;padding-left:4px}
+.hero-row .appearance-cell{grid-column:3}
+.hero-row .count-cell{grid-column:4}
+.hero-row .win-cell{grid-column:5}
+.mobile-label{display:block;margin-bottom:4px}
+.hero-cell .hero-name{font-size:14px}.hero-cell .portrait{width:39px;height:48px}.hero-cell{gap:10px}.table-score{font-size:23px}.score-detail{padding:0}.ranking-table .row-detail{display:block}.ranking-table .row-detail[hidden]{display:none}.detail-box{margin:0 0 16px;padding:15px 13px}.detail-grid{display:block}.detail-grid>div+div{margin-top:17px}.detail-box .equation{font-size:13px}.method{padding:18px 20px}.method-body{display:block}.method-body>div+div{margin-top:16px}.footer{display:block;padding:17px 5px}.footer div+div{margin-top:8px}.legend{font-size:10px;margin-top:18px}.rank{font-size:23px}}
+@media(max-width:360px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.tabs button{padding:9px 7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<img id="stage-background" alt="" aria-hidden="true"><header class="topbar"><div class="brand"><img id="brand-logo" alt="" aria-hidden="true"><span>年总 · 英雄强度</span></div><div class="toplinks"><a href="#method">评分口径</a><button id="download-data">保存榜单数据 ↓</button></div></header>
+<main><header class="intro"><div><p class="eyebrow">KPL ANNUAL FINALS · HERO STRENGTH</p><h1>五路英雄强度榜<span>ROLE RANKINGS</span></h1><p class="description">五个分路分别按年总英雄强度排名。<br><strong>BP率</strong>看英雄在各路被选或被禁的比例。<strong>出场率</strong>看他在未被禁的对局里，有多少局走了这一路。</p></div><div class="scope" id="scope"></div></header>
+<section class="board" aria-label="五路英雄强度排名"><div class="controls"><div class="tabs" role="tablist" aria-label="选择分路" id="tabs"></div><div class="searchbox"><label for="hero-search">英雄</label><input id="hero-search" type="search" placeholder="搜索英雄名称" autocomplete="off"><button id="clear-search" aria-label="清空英雄搜索" hidden>清空</button></div></div><div class="view-head"><h2 id="view-title"></h2><p id="view-note"></p></div><div id="rankings" role="tabpanel" aria-labelledby="tab-all"></div><p class="legend" id="legend"></p><p id="live-status" class="sr-only" aria-live="polite"></p></section>
+<details class="method" id="method"><summary>这张强度榜怎么排？</summary><div class="method-body"><div><p><strong>唯一主分：6＋0.60×P/N＋3.40×U＋胜率修正。</strong></p><p>P 是本路确认选用，N 是普通局数；U＝(P＋1.25×C×s)/(E＋0.25×C)。E 为系列耗池后仍可选的机会，C 为有效禁用，s 为本路占全英雄选用的比例。禁用按实际分路占比分配，不是假定每次 Ban 都针对这一路。</p><p>胜率只小幅修正：本路至少20场、且选用次数排名进入本路前1/3时才启用，最多±0.25分。<strong>选用次数排名仅决定修正资格，不是本页强度名次。</strong></p></div><div><p><strong>本页按年总英雄主分降序，同显示分并列。</strong>例如1、2、2、4；同分时仅按本路选用次数、英雄名安排显示顺序，不额外加分。搜索和切换分路都不会重排名次。</p><p>仅列有本路确认出场的英雄；未知分路、只被禁用或只在别路登场，都不会补成本路6分。少于5场标低样本，原始胜率保留，但不因此修改门槛。</p><p>这是基于年总选禁记录的规则强度，不是阵容发挥率或获胜概率。对手、搭档、选手和技能印象不进入英雄主分。<span id="image-note">页面使用本地图片，缺图时显示英雄字徽。</span></p></div></div></details>
+<footer class="footer"><div id="footer-scope"></div><div id="sources"></div></footer></main>
+<script id="ranking-data" type="application/json">__RANKING_DATA__</script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('ranking-data').textContent),C=D.context,roles=Object.keys(D.roles),$=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=(x,d=2)=>Number.isFinite(x)?x.toFixed(d):'—',pct=x=>Number.isFinite(x)?(x*100).toFixed(1)+'%':'—';
+const count=Object.values(D.roles).reduce((n,rows)=>n+rows.length,0),allRows=roles.flatMap(role=>D.roles[role]);
+let active='all',query='';
+const links=D.assets.links||{},fallback=name=>name==='logo'?D.assets.logo:D.assets.heroes[name];
+if(D.assets.links){
+ $('image-note').textContent='图片优先读取本地缓存，缺图时尝试官方公开图源。加载失败时显示字徽。';
+ document.addEventListener('error',event=>{
+  const image=event.target,name=image.dataset?.portrait;
+  if(!name||!links[name])return;
+  if(image.getAttribute('src')===links[name][0])image.src=links[name][1];
+  else{delete image.dataset.portrait;image.src=fallback(name);}
+ },true);
+}
+$('stage-background').src=D.assets.background;
+const brand=$('brand-logo');
+brand.referrerPolicy='no-referrer';brand.dataset.portrait='logo';brand.src=links.logo?.[0]||D.assets.logo;
+$('scope').innerHTML=`<span>数据截止</span><strong>${esc(C.cutoff)}</strong><div>${C.games} 局普通 BP · ${C.ultimate_games} 局巅峰另列</div><span class="tag">沿用已有存档</span>`;
+$('legend').textContent='强度满分10分，显示两位小数；同分并列。低样本＝本路少于5场。英雄原始胜率仅作统计对照，榜单不按胜率排序。';
+$('footer-scope').textContent=`${count} 条确认英雄×分路记录 · 比赛服补丁${C.patch?'：'+C.patch:'未锁定'} · 快照 ${C.snapshot_id}`;
+$('sources').innerHTML=C.sources.slice(0,2).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a>`).join(' · ');
+function portrait(hero){return D.assets.heroes[hero]?`<img class="portrait" referrerpolicy="no-referrer" data-portrait="${esc(hero)}" src="${esc(links[hero]?.[0]||fallback(hero))}" alt="${esc(hero)}" loading="lazy">`:`<span class="portrait portrait-missing">${esc(hero)}</span>`;}
+function badge(row){return row.low_sample?' <span class="low">低样本</span>':'';}
+function teaser(row,ri){
+ const stats=[['BP率',pct(row.bp_rate)],['出场率',pct(row.unbanned_pick_rate)],['出场次数',row.picks+'次']];
+ return `<button class="hero-teaser" data-hero="${esc(row.hero)}" data-role-index="${ri}" aria-label="查看${esc(row.role+row.hero)}，第${row.rank}名，${f(row.score)}分，${stats.map(([label,value])=>label+value).join('，')}">
+  <span class="rank ${row.rank<=3?'top':''}">${row.rank}</span>${portrait(row.hero)}
+  <span class="teaser-copy"><span class="hero-name">${esc(row.hero)}</span><span class="teaser-score">${f(row.score)}<small>/10</small></span><span class="sample-mini">${row.wins}胜 ${row.losses}负${badge(row)}</span></span>
+  <span class="teaser-metrics">${stats.map(([label,value])=>`<span><span class="stat-label">${label}</span><span class="stat-value">${value}</span></span>`).join('')}</span>
+ </button>`;
+}
+function rowDetail(row,id){
+ const adj=row.win_eligible?`${row.win_adjustment>=0?'+':''}${f(row.win_adjustment,4)}（已达门槛）`:'0（须同时达到20场及选用次数前1/3）';
+ return `<tr class="row-detail" id="detail-${id}" hidden><td colspan="8"><div class="detail-box">
+  <h3>${esc(row.hero)} · ${esc(row.role)} · 强度第 ${row.rank} 名${badge(row)}</h3>
+  <div class="detail-rates">
+   <p><strong>BP率 ${pct(row.bp_rate)}</strong>　（全分路出场 ${row.all_picks} 局 ＋ 实际被禁 ${row.bans} 局）÷ ${C.games} 局</p>
+   <p><strong>本路出场率 ${pct(row.unbanned_pick_rate)}</strong>　本路出场 ${row.picks} 次 ÷ 未被禁 ${row.unbanned_games??'—'} 局（${C.games} − ${row.bans}）</p>
+  </div>
+  <div class="detail-grid"><div>
+   <p class="equation">6 ＋ ${f(row.appearance_points,4)} ＋ ${f(row.draft_points,4)} ${row.win_adjustment>=0?'＋':'−'} ${f(Math.abs(row.win_adjustment),4)} → <strong>${f(row.score)} / 10</strong></p>
+   <p>本路 ${row.wins} 胜 ${row.losses} 负，胜率 ${pct(row.win_rate)}。胜率修正 ${adj}。选用次数第 ${row.pick_count_rank}/${row.role_pool}，本路前 1/3 的门槛为第 ${row.rank_cutoff} 名。</p>
+   <p>${row.low_sample?'本路样本少，一场胜负会明显改变胜率。':'各分路采用同一套年总英雄强度公式。'}</p></div>
+  <div><dl><dt>本路实际选用 P / 普通局 N</dt><dd>${row.picks} / ${C.games}</dd><dt>系列可选机会 E / 有效禁用 C</dt><dd>${row.eligible} / ${row.effective_bans}</dd><dt>本路占比 s＝P/H</dt><dd>${row.picks}/${row.all_picks} · ${pct(row.role_share)}</dd><dt>有效选禁比例 U</dt><dd>${pct(row.priority)}</dd><dt>全局 BP 耗池后放出机会 O</dt><dd>${row.released}</dd><dt>耗池后本路选用比例 P/O</dt><dd>${pct(row.open_pick_rate)}</dd></dl>
+  <a class="source" href="${esc(row.source_url)}" target="_blank" rel="noopener noreferrer">样本中的本路记录 · ${esc(row.source_game_date)} ↗</a></div></div>
+ </div></td></tr>`;
+}
+function metricCell(className,label,value){
+ return `<td class="metric-cell ${className}"><span class="mobile-label">${label}</span><span class="metric-value">${value}</span></td>`;
+}
+function table(rows){
+ return `<div class="table-wrap"><table class="ranking-table"><thead><tr><th>名次</th><th>英雄</th><th>年总强度</th><th>BP率</th><th>本路出场率</th><th>本路出场次数</th><th>本路胜率</th><th>评分依据</th></tr></thead>
+ <tbody>${rows.map(row=>{
+  const id=roles.indexOf(row.role)+'-'+D.roles[row.role].indexOf(row);
+  const action=`data-detail="${id}" aria-expanded="false" aria-controls="detail-${id}"`;
+  return `<tr class="hero-row" data-hero="${esc(row.hero)}" data-score="${row.score}" data-rank="${row.rank}">
+   <td class="place-cell"><span class="rank ${row.rank<=3?'top':''}">${row.rank}</span></td>
+   <td class="name-cell"><div class="hero-cell">${portrait(row.hero)}<button ${action}><span class="hero-name">${esc(row.hero)}</span>${badge(row)}<span class="sub">${esc(row.role)}</span></button></div></td>
+   <td class="score-cell"><span class="table-score">${f(row.score)}<small> /10</small></span></td>
+   ${metricCell('bp-cell','BP率',pct(row.bp_rate))}${metricCell('appearance-cell','出场率',pct(row.unbanned_pick_rate))}${metricCell('count-cell','出场次数',row.picks+'次')}
+   <td class="metric-cell win-cell"><span class="mobile-label">胜率</span><span class="metric-value">${pct(row.win_rate)}</span><span class="sub">${row.wins}胜 ${row.losses}负</span></td>
+   <td class="access-cell"><button class="lane-more" ${action} aria-label="查看${esc(row.hero)}评分依据">查看依据</button></td>
+  </tr>${rowDetail(row,id)}`;
+ }).join('')}</tbody></table></div>`;
+}
+function render(){
+ const view=active==='all'?'五路总览':roles[Number(active)],matches=row=>row.hero.includes(query),isSearch=Boolean(query);
+ $('tabs').innerHTML=['五路总览',...roles].map((role,i)=>{const key=i===0?'all':String(i-1);return `<button id="tab-${key}" role="tab" aria-selected="${active===key}" aria-controls="rankings" tabindex="${active===key?'0':'-1'}" data-tab="${key}">${role}</button>`}).join('');
+ $('rankings').setAttribute('aria-labelledby','tab-'+active);
+ $('view-title').textContent=isSearch?'搜索：'+query:view;
+ let shown=0;
+ if(active==='all'&&!isSearch){$('view-note').textContent='各路前五名 · 包含并列 · 点英雄查看完整依据';$('rankings').innerHTML=`<div class="role-grid">${roles.map((role,ri)=>{const rows=D.roles[role].filter(row=>row.rank<=5);shown+=rows.length;return `<section class="role-lane"><header class="lane-head"><h3>${role}</h3><span>${D.roles[role].length} 位有记录</span></header>${rows.map(row=>teaser(row,ri)).join('')}<button class="lane-more" data-tab="${ri}">查看完整 ${D.roles[role].length} 位<span>→</span></button></section>`}).join('')}</div>`;}
+ else{const rows=(active==='all'?allRows:D.roles[view]).filter(matches);shown=rows.length;$('view-note').textContent=(active==='all'?'跨分路搜索':view+'完整榜单')+' · '+shown+' 条记录 · 同分并列，搜索不重排名次';$('rankings').innerHTML=rows.length?table(rows):'<p class="empty">这个范围内没有匹配的英雄。试试清空搜索或切换分路。</p>';}
+ $('clear-search').hidden=!query;$('live-status').textContent=`${view}，显示${shown}条英雄记录。`;
+}
+function selectTab(value){active=value;render();}
+function openDetail(id,want){const detail=$('detail-'+id);if(!detail)return;const open=want??detail.hidden;detail.hidden=!open;document.querySelectorAll('[data-detail="'+id+'"]').forEach(b=>b.setAttribute('aria-expanded',String(open)));}
+document.addEventListener('click',event=>{
+ const tab=event.target.closest('[data-tab]');if(tab){selectTab(tab.dataset.tab);$('tab-'+active).focus();return;}
+ const teaserButton=event.target.closest('.hero-teaser');if(teaserButton){query='';$('hero-search').value='';selectTab(teaserButton.dataset.roleIndex);const row=[...document.querySelectorAll('.hero-row')].find(e=>e.dataset.hero===teaserButton.dataset.hero);const trigger=row.querySelector('[data-detail]');openDetail(trigger.dataset.detail,true);row.scrollIntoView({block:'center',behavior:'instant'});trigger.focus({preventScroll:true});return;}
+ const detail=event.target.closest('[data-detail]');if(detail)openDetail(detail.dataset.detail);
+});
+$('tabs').addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const keys=['all',...roles.map((_,i)=>String(i))];let i=keys.indexOf(active);i=event.key==='Home'?0:event.key==='End'?keys.length-1:(i+(event.key==='ArrowRight'?1:-1)+keys.length)%keys.length;selectTab(keys[i]);$('tab-'+active).focus();});
+$('hero-search').addEventListener('input',event=>{query=event.target.value.trim();render();});
+$('clear-search').addEventListener('click',()=>{query='';$('hero-search').value='';render();$('hero-search').focus();});
+document.querySelector('a[href="#method"]').addEventListener('click',()=>{$('method').open=true;});
+$('download-data').addEventListener('click',()=>{const {assets,...data}=D;const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='kpl-role-rankings-'+C.cutoff+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+render();window.__rankingSummary={rows:count,counts:Object.fromEntries(roles.map(role=>[role,D.roles[role].length])),snapshot:C.snapshot_id,cutoff:C.cutoff};window.__rankingReady=true;
+</script></body></html>

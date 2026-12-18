@@ -1,0 +1,980 @@
+{
+  "formula_version": "kpl-bp-v5-20261031",
+  "mode": "draft",
+  "analysis_sources": [
+    {
+      "title": "当局选手与英雄、边色（只用BP段落）",
+      "url": "https://bbs.hupu.com/642893519.html"
+    },
+    {
+      "title": "宫本：单目标回复延迟结算",
+      "url": "https://pvp.qq.com/web201605/herodetail/130.shtml"
+    },
+    {
+      "title": "项羽：推人与控制",
+      "url": "https://pvp.qq.com/web201605/herodetail/135.shtml"
+    },
+    {
+      "title": "张飞：击退、护盾与大招",
+      "url": "https://pvp.qq.com/web201605/herodetail/171.shtml"
+    },
+    {
+      "title": "关羽：冲锋与控制交互",
+      "url": "https://pvp.qq.com/web201605/herodetail/140.shtml"
+    },
+    {
+      "title": "沈梦溪：远程消耗与显形",
+      "url": "https://pvp.qq.com/web201605/herodetail/312.shtml"
+    },
+    {
+      "title": "嫦娥重做公告镜像，非本届精确补丁",
+      "url": "https://bbs.4399.cn/thread-view-tid-45206733"
+    }
+  ],
+  "presentation": {
+    "title": "TTG vs EDG.M · 白金 BP 分析",
+    "subtitle": "机制基础分与职业数据分开 · 双向克制与联动可视化",
+    "blue_label": "广州 TTG",
+    "red_label": "上海 EDG.M",
+    "blue_route": "先抢位置与兵线，正面拉扯逼出控制；关羽从侧后切开阵型，大司命、嫦娥与苍接续输出。",
+    "red_route": "沈梦溪先消耗，一名前排顶正面、一人看关羽；宫本锁可集火的目标，元射保持安全输出。",
+    "key_duel": "宫本锁谁、项羽与张飞是否留反手，决定关羽侧翼能否兑现。不是全队禁疗，也不是双坦必胜。",
+    "scope": "截图为2026-10-11第二局；职业库截至10-29，含本局及之后比赛，仅作复盘参考，未刷新到10-31。胜率与出场/Ban不直接决定M。",
+    "role_note": "最终分路按当局战报核对，不以头像槽位判路。双方执行水平按接近处理；v5基础分是人工机制参考。",
+    "capability_note": "基础M、输出/承伤与战术分为人工机制量表；职业计数单列，数据核对不等于量表准确。",
+    "side_note": "蓝/红与当局战报实际选边一致。",
+    "formula_note": "M＝35%职责完成＋25%稳定兑现＋20%通用工具＋20%位置经济适配。原始胜率不参与M自动加减。"
+  },
+  "blue": {
+    "roles": {
+      "对抗路": "关羽",
+      "打野": "大司命",
+      "中路": "嫦娥",
+      "发育路": "苍",
+      "游走": "少司缘"
+    },
+    "hero_profiles": {
+      "关羽": {
+        "role": "对抗路",
+        "strength": 7.65,
+        "damage": 7.5,
+        "tanking": 6.0,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：以跑动、切入与推散阵型发挥价值；能承担部分战士压力，受到连续控制时不能替代稳定正面坦克。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 46,
+        "kpl_wins": 26,
+        "kpl_losses": 20,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 7,
+          "utility": 8,
+          "economy": 7.5
+        },
+        "mechanism_evidence": {
+          "role_execution": "边路常规职责下，能处理兵线、转移支援并威胁侧翼，非正面永久承伤。",
+          "reliability": "按职业熟练度评价，兑现受冲锋能量与可进入路径约束，不按操作复杂度单独扣分。",
+          "utility": "推散阵型与位移转线帮助边路完成任务，不预先计算本局红方后排被切收益。",
+          "economy": "在对抗路通常资源下有牵制与支援作用，深带与生存仍需要视野预算。"
+        },
+        "scope_notes": "在对抗路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "大司命": {
+        "role": "打野",
+        "strength": 7.45,
+        "damage": 8.0,
+        "tanking": 6.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：持续输出和续航需要存活与输出距离，宫本锁定期间即时回血收益受限；不能按有恢复就视为无条件前排。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 21,
+        "kpl_wins": 9,
+        "kpl_losses": 12,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 7,
+          "utility": 7,
+          "economy": 7.5
+        },
+        "mechanism_evidence": {
+          "role_execution": "常规打野资源下，持续输出、清野后支援与追击构成清晰的职责路线。",
+          "reliability": "收益依赖生存、输出距离和持续交战，不假定每次都能把回复全部兑现。",
+          "utility": "自身持续作战工具帮助打野接续进场，但不预先计算本局少司缘治疗联动。",
+          "economy": "在正常野区预算下能承担战士打野职责，不把有恢复直接换算成坦克经济优势。"
+        },
+        "scope_notes": "在打野标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "嫦娥": {
+        "role": "中路",
+        "strength": 7.05,
+        "damage": 8.0,
+        "tanking": 6.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：提供近距离法术输出及减伤/回复窗口；不用旧版蓝盾、吸蓝公式评价，承伤依赖资源与技能条件。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 9,
+        "kpl_wins": 5,
+        "kpl_losses": 4,
+        "mechanism_factors": {
+          "role_execution": 7.5,
+          "reliability": 6.5,
+          "utility": 7,
+          "economy": 7
+        },
+        "mechanism_evidence": {
+          "role_execution": "中路职责下有近距离法术输出与清线接战路线，远距离安全输出存在边界。",
+          "reliability": "需要管理交战距离与资源窗口；重做和比赛服数值未锁定，因此依据保留不确定性。",
+          "utility": "定身和生存窗口是中路任务工具，不使用官网旧蓝盾与吸蓝公式推高分。",
+          "economy": "按中路常规资源评价输出与承压分工，不把未知版本的资源效率当确定优势。"
+        },
+        "scope_notes": "在中路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "苍": {
+        "role": "发育路",
+        "strength": 7.675,
+        "damage": 8.5,
+        "tanking": 3.0,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：承担持续物理输出，借草丛、陷阱/狼魂与位移拉扯；需要能持续攻击的角度，不能称无位移站桩射手。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 30,
+        "kpl_wins": 17,
+        "kpl_losses": 13,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 7.5,
+          "utility": 7.5,
+          "economy": 7.5
+        },
+        "mechanism_evidence": {
+          "role_execution": "发育路通常职责是持续物理输出与推目标，攻击角度和装备条件是前提。",
+          "reliability": "位移与地形操作带来调整空间，仍需能持续攻击的距离，不按永久强化估值。",
+          "utility": "草丛、陷阱与狼魂是维持输出环境的工具，不把每项功能重复折算成伤害。",
+          "economy": "按射手通常经济预算评价转化，不因正常需要发育而惩罚，也不因高出场额外加分。"
+        },
+        "scope_notes": "在发育路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "少司缘": {
+        "role": "游走",
+        "strength": 7.875,
+        "damage": 3.5,
+        "tanking": 3.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：支援、回复与控制时机帮助队伍接续；低经济正面承伤和强制保护能力不能当作双硬辅。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 53,
+        "kpl_wins": 25,
+        "kpl_losses": 28,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 7.5,
+          "utility": 8,
+          "economy": 8
+        },
+        "mechanism_evidence": {
+          "role_execution": "游走职责下回复、支援及条件控制形成主要贡献，不能替代所有硬前排工作。",
+          "reliability": "目标选择与回复时机可在正常熟练度下发挥，但前排探视野和硬保护有边界。",
+          "utility": "回复与支援工具用于辅助职责，不预先计本局与大司命组合的额外协同。",
+          "economy": "按游走通常经济预算有功能贡献，不因比射手吃钱少而跨位置奖励。"
+        },
+        "scope_notes": "在游走标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 7.540000000000001
+        },
+        "evidence": [
+          {
+            "id": "blue-strength",
+            "claim": "五位置人工机制参考M的等权均值；原始出场、BP与胜率单列为旁证，不参与基础分自动加减。",
+            "status": "inference"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 6.5,
+          "interactions": 6.0,
+          "cost": 5.5
+        },
+        "evidence": [
+          {
+            "id": "blue-counter",
+            "claim": "关羽能从侧翼威胁元射与沈梦溪，大司命和嫦娥有近身持续输出；收益依赖避开项羽张飞的正面控制，接近成本较高。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 8.0,
+          "economy": 7.5
+        },
+        "evidence": [
+          {
+            "id": "blue-synergy",
+            "claim": "少司缘支援大司命接续作战，关羽迫使后排转向后嫦娥与苍跟进；需有视野、经济与多点同步。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 6.4,
+          "damage_coverage": 8.3,
+          "core_safety": 6.0
+        },
+        "evidence": [
+          {
+            "id": "blue-structure",
+            "claim": "有物法输出与多名战士/法坦分担压力，但缺少低经济硬辅长期护苍，正面承压与切后排职责容易冲突。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 7.2,
+          "reliability": 6.2,
+          "options": 7.3
+        },
+        "evidence": [
+          {
+            "id": "blue-engage",
+            "claim": "关羽侧后推与嫦娥定身可创造入口；先手可靠性受冲锋能量、走位和目标选择约束。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 8.1,
+          "duel_safety": 7.7,
+          "rotation": 8.5
+        },
+        "evidence": [
+          {
+            "id": "blue-sidelane",
+            "claim": "关羽清线转线、支援和侧翼牵制是主要边线手段；深带仍需红方打野与控制技能视野。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 8.3,
+          "tower": 7.3,
+          "siege": 6.2
+        },
+        "evidence": [
+          {
+            "id": "blue-objectives",
+            "claim": "苍与大司命可持续输出目标；先取得位置后转龙塔可行，未形成减员时正面攻坚容易遭远程消耗。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 7.3,
+          "jungle": 7.5,
+          "first_rotation": 7.4
+        },
+        "evidence": [
+          {
+            "id": "blue-lane_jungle",
+            "claim": "嫦娥能迅速清线参与近距离野区接战，但沈梦溪也能清线先动；不默认蓝方必有中线权。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 7.4,
+          "cooldowns": 7.0
+        },
+        "evidence": [
+          {
+            "id": "blue-timing",
+            "claim": "前中段中野集结、关羽四级侧翼及苍装备成型需要衔接；缺少关键大招时不强接已落位阵地。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 6.0,
+          "missing_flash": 6.2,
+          "late_ally": 6.2,
+          "behind": 5.5
+        },
+        "evidence": [
+          {
+            "id": "blue-recovery",
+            "claim": "首次关羽进场失败后需要拉开等下一轮；苍缺位移窗口或队友迟到时，保护职责较难弥补。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 7.6,
+          "response": 7.3
+        },
+        "evidence": [
+          {
+            "id": "blue-opening",
+            "claim": "评价在已取得中线先动时的可行行动：中野辅同到一侧制造人数差；红方先集结则放弃硬侵入。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "双方第一轮中线与野区入口视野明确，嫦娥具备先处理兵线条件。",
+          "own_action": "中野辅同步往一侧移动，关羽只在兵线允许时加入形成人数差。",
+          "opponent_response": "沈梦溪若已先动，红方前排封入口，蓝方不能照原路线硬侵入。",
+          "interaction": "嫦娥近距离接战配合大司命持续跟进，少司缘续航服务实际交战者。",
+          "failure": "未拿到线权就转清野/换侧资源，保留苍发育和关羽兵线，不为前期评分虚构必杀。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 6.5,
+          "response": 6.5
+        },
+        "evidence": [
+          {
+            "id": "blue-first_fight",
+            "claim": "评价首轮目标区对抗的兑现条件：正面仅牵制，关羽确认侧翼再进；红方留双反手则转为拉扯和换侧资源。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "关羽具备可进入的侧翼、苍能安全攻击，双方关键控制和大招状态已知。",
+          "own_action": "正面牵制不冲最窄口，关羽从侧后迫使后排转向，大司命嫦娥后跟。",
+          "opponent_response": "项羽和张飞若错开留反手，红方先耗后退而非原地等推。",
+          "interaction": "关羽需要避开连续控制，少司缘的即时回复价值受宫本单目标锁定限制。",
+          "failure": "关羽被发现或先被控则先退，不把队友全部带进敌方先落位阵地；尝试换侧目标。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 6.8,
+          "response": 6.4
+        },
+        "evidence": [
+          {
+            "id": "blue-mid_late",
+            "claim": "评价敌方已经用过一轮关键反手时的第二次进场；红方分批留控制则不追击，靠边线与下一波兵线重新布置。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "红方推塔/控龙时一套反手已交，侧翼兵线和闪现窗口可利用。",
+          "own_action": "关羽切割后排，大司命跟进持续压前排，苍留出射击角度。",
+          "opponent_response": "红方可用另一名前排护元射，同时沈梦溪边退边消耗，避免全员回头。",
+          "interaction": "只有正侧面同时形成威胁，关羽才能迫使保护技能分流；仅单人绕后容易被集火。",
+          "failure": "若红方一直保留双反手，先处理两侧兵线重新拉开，不能把一次被拒绝的进场当无限续航。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 7.3,
+          "fallback": 6.7
+        },
+        "evidence": [
+          {
+            "id": "blue-adaptation",
+            "claim": "若宫本锁苍则大司命寻找持续输出；锁大司命则苍保持射角、全队争取拖过回复延迟，不能强行救援而连送。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "宫本大招目标和红方剩余控制已确认，蓝方核心仍有撤退空间。",
+          "own_action": "锁苍则大司命继续形成压力，锁大司命则苍保持射角，争取拖过回复延迟窗口。",
+          "opponent_response": "红方可不追被锁者，选择逼退拿龙塔，蓝方需评估资源交换。",
+          "interaction": "恢复是延后结算而非永久消失，能活过窗口与直接被集火击杀是不同分支。",
+          "failure": "落后且未打散阵型时优先守线，不因具备回血便强行二次正面开团。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "少司缘",
+          "大司命"
+        ],
+        "score": 8.0,
+        "level": "强",
+        "chain": "少司缘提供支援与续航，大司命维持持续交战距离，再由正面伙伴接续施压。",
+        "counterplay": "红方宫本锁被集火目标会延后其回复，项羽张飞可推开连接路线；不是无条件回血永动。",
+        "condition": "支援到位且大司命能持续接触目标；宫本锁定其一时，即时回复须按延迟窗口重新判断。"
+      },
+      {
+        "heroes": [
+          "关羽",
+          "大司命",
+          "苍"
+        ],
+        "score": 7.8,
+        "level": "强",
+        "chain": "关羽侧后迫使后排转向，大司命正面继续压迫，苍从安全角度跟进持续输出。",
+        "counterplay": "红方保留一名前排护后排并检查侧翼，就能让蓝方正侧进场不同步。",
+        "condition": "关羽有未被发现的侧翼，正面与侧翼同步，苍仍有可持续攻击的角度。"
+      },
+      {
+        "heroes": [
+          "嫦娥",
+          "大司命"
+        ],
+        "score": 7.0,
+        "level": "强",
+        "chain": "中野同到可在近距离形成物法压力，逼对方前排难以同时处理两种伤害。",
+        "counterplay": "远程先耗、拉开再用控制分隔两人，避免在嫦娥与大司命舒适范围久战。",
+        "condition": "中野同到且健康接近，技能资源可用；不能从对方单一已控入口强挤。"
+      }
+    ],
+    "counter_links": [
+      {
+        "id": "blue-guan-backline",
+        "actors": [
+          "关羽"
+        ],
+        "targets": [
+          "元流之子·射手",
+          "沈梦溪"
+        ],
+        "score": 7.3,
+        "level": "强",
+        "mechanism": "侧翼切入、推散后排站位，压缩两名输出的安全角度。",
+        "condition": "先取得侧翼视野；正面同步牵制，并避开项羽和张飞保留的控制。",
+        "response": "红方提前检查侧后，一名前排守后排；关羽被发现或孤立进场时收益下降。"
+      },
+      {
+        "id": "blue-pressure-tanks",
+        "actors": [
+          "大司命",
+          "嫦娥"
+        ],
+        "targets": [
+          "项羽",
+          "张飞"
+        ],
+        "score": 6.5,
+        "level": "中",
+        "mechanism": "近距离持续物法压力迫使双前排分配承伤和保护职责，争取后排输出空间。",
+        "condition": "蓝方能健康接近并维持输出，苍仍有安全射角；不能被同一轮控制全部打断。",
+        "response": "红方拉开先耗、分批控人；宫本选择一个可被跟伤害的目标限制其即时回复。"
+      }
+    ]
+  },
+  "red": {
+    "roles": {
+      "对抗路": "项羽",
+      "打野": "宫本武藏",
+      "中路": "沈梦溪",
+      "发育路": "元流之子·射手",
+      "游走": "张飞"
+    },
+    "hero_profiles": {
+      "项羽": {
+        "role": "对抗路",
+        "strength": 7.9,
+        "damage": 5.5,
+        "tanking": 9.0,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：承担前排、推人和保护职责；控制价值不计入本输出分，进场与回防须择时。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 24,
+        "kpl_wins": 13,
+        "kpl_losses": 11,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 8,
+          "utility": 7.5,
+          "economy": 8
+        },
+        "mechanism_evidence": {
+          "role_execution": "边路前排、推人和保护职责明确，不要求同时承担射手级持续远程输出。",
+          "reliability": "正面作用较容易表达，控制方向、进退选择和技能窗口仍限制稳定性。",
+          "utility": "位移控制与生存工具支持边路任务，不预先把针对关羽的收益计入基础分。",
+          "economy": "在对抗路通常资源下能承担前排任务，不以本局双坦组合的分工额外加基础分。"
+        },
+        "scope_notes": "在对抗路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "宫本武藏": {
+        "role": "打野",
+        "strength": 7.4,
+        "damage": 7.5,
+        "tanking": 5.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：锁定切入与强化普攻威胁单目标，目标回复延后只是控制交互；承伤受进场窗口与后续支援限制。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 3,
+        "kpl_wins": 0,
+        "kpl_losses": 3,
+        "peak_lookup": "retrieved",
+        "peak_note": "千强10-29候选筛选库已查，样本P/W/N未知，不与职业3场0胜合并，也不以小样本0胜否定机制。",
+        "mechanism_factors": {
+          "role_execution": 7.5,
+          "reliability": 7.5,
+          "utility": 7.5,
+          "economy": 7
+        },
+        "mechanism_evidence": {
+          "role_execution": "常规打野预算下有单目标进场与持续追击路线，不能把锁定等同必然击杀。",
+          "reliability": "锁定与强化普攻形成可操作路径，但击杀依赖后续支援、经济及目标状态。",
+          "utility": "位移、护盾和单目标回复延迟是通用工具；本局针对大司命的额外价值留到克制项。",
+          "economy": "按打野正常资源评价单目标收益，职业三场零胜不自动降低这项机制判断。"
+        },
+        "scope_notes": "在打野标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "沈梦溪": {
+        "role": "中路",
+        "strength": 7.9,
+        "damage": 8.0,
+        "tanking": 2.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：主要法术消耗来源，远程压低多人状态；面对侧翼贴身仍需距离与前排保护。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 58,
+        "kpl_wins": 28,
+        "kpl_losses": 30,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 8,
+          "utility": 7.5,
+          "economy": 8
+        },
+        "mechanism_evidence": {
+          "role_execution": "中路常规任务下，远程法术消耗、清线后转移与压状态是主要贡献路线。",
+          "reliability": "在有射程和弹药条件时较易形成贡献，贴身后的输出与生存条件存在限制。",
+          "utility": "显形与转移工具帮助中路执行任务，不预先算本局检查关羽侧翼的额外收益。",
+          "economy": "在中路常规经济预算下能提供消耗与功能，不以低经济支援对比射手的正常发育。"
+        },
+        "scope_notes": "在中路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "元流之子·射手": {
+        "role": "发育路",
+        "strength": 7.575,
+        "damage": 8.5,
+        "tanking": 3.0,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：担任主要持续物理输出与推塔职责；依赖经济和安全输出区域，不因当前低样本胜率直接判成弱英雄。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 28,
+        "kpl_wins": 11,
+        "kpl_losses": 17,
+        "mechanism_factors": {
+          "role_execution": 8,
+          "reliability": 7.5,
+          "utility": 7,
+          "economy": 7.5
+        },
+        "mechanism_evidence": {
+          "role_execution": "发育路主要职责是持续物理输出与转目标；按正常装备条件评价，不由39%胜率反推弱。",
+          "reliability": "持续输出有可执行路线，但实际资源循环和具体技能数值仍要按比赛版本确认。",
+          "utility": "按已知射手职责保留工具评分，未核实的贯穿或位移机制不凭印象额外加分。",
+          "economy": "按发育路正常经济预算评价输出转化，不因需要队友保护或正常吃经济就自动扣低。"
+        },
+        "scope_notes": "在发育路标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      },
+      "张飞": {
+        "role": "游走",
+        "strength": 8.15,
+        "damage": 2.5,
+        "tanking": 9.0,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "mechanism_baseline",
+        "data_date": "2026-10-29",
+        "strength_evidence": "v5按35/25/20/20四因子计算，胜率、出场和Ban不直接调整M；每项依据单列，细小差值不构成可靠排序。",
+        "capability_evidence": "输出与承伤为本次人工机制分：承担低经济视野、护盾及反手职责；承伤高度依赖大招/怒气窗口，不能把无大状态当永久变身。",
+        "data_scope": "职业库截至2026-10-29，177普通BP局；含本局和之后比赛，属于复盘参考，非10-11赛前可得；比赛服补丁未知。",
+        "kpl_role_games": 58,
+        "kpl_wins": 33,
+        "kpl_losses": 25,
+        "mechanism_factors": {
+          "role_execution": 8.5,
+          "reliability": 7.5,
+          "utility": 8.5,
+          "economy": 8
+        },
+        "mechanism_evidence": {
+          "role_execution": "游走通常预算下兼有护盾、前排与群体控制，可清楚承担辅助职责。",
+          "reliability": "常态与变身、怒气积累及大招窗口必须区分，不能按永久变身估值稳定性。",
+          "utility": "保护与先反手工具帮助辅助任务，不预先计本局和项羽双前排的额外联动。",
+          "economy": "按游走正常资源具备功能贡献，不因天然少吃钱而跨位置宣称优于输出英雄。"
+        },
+        "scope_notes": "在游走标准位置预算下评价本位置职责，中性队友/对手、相近职业熟练度；比赛服版本与补丁未锁定，非统计拟合独立实力。",
+        "mechanism_uncertainty": "比赛服补丁未锁定；机制来源不完整者标待核，原始统计是否命中与人工量表正确性分开。"
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 7.785000000000001
+        },
+        "evidence": [
+          {
+            "id": "red-strength",
+            "claim": "五位置人工机制参考M的等权均值；原始出场、BP与胜率单列为旁证，不参与基础分自动加减。",
+            "status": "inference"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 7.8,
+          "interactions": 8.0,
+          "cost": 7.0
+        },
+        "evidence": [
+          {
+            "id": "red-counter",
+            "claim": "宫本锁单体延后其恢复；项羽和张飞错开击退/击飞限制关羽冲锋，沈梦溪远程限制短手接近；不是全队禁疗或完全克死。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 7.8,
+          "economy": 8.0
+        },
+        "evidence": [
+          {
+            "id": "red-synergy",
+            "claim": "一名前排挡正面、一人保射手，沈梦溪先耗、宫本后锁；双坦不能同时前冲，元射应保持可跟伤害的距离。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 8.8,
+          "damage_coverage": 7.6,
+          "core_safety": 8.0
+        },
+        "evidence": [
+          {
+            "id": "red-structure",
+            "claim": "项羽张飞分担承伤和保护，元射与沈梦溪承担物法后排输出，职责更清晰；被关羽绕到仍有被切开的风险。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 7.5,
+          "reliability": 7.7,
+          "options": 8.0
+        },
+        "evidence": [
+          {
+            "id": "red-engage",
+            "claim": "项羽冲撞、张飞大招与宫本锁定有多种起手；是否开后排或保留反手要先确定，不把所有大招一起交当可靠。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 7.4,
+          "duel_safety": 7.1,
+          "rotation": 6.7
+        },
+        "evidence": [
+          {
+            "id": "red-sidelane",
+            "claim": "项羽处理边线较安全，沈梦溪可转线；远端牵制与跨图回团的主动性通常不及关羽。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 7.7,
+          "tower": 7.9,
+          "siege": 8.0
+        },
+        "evidence": [
+          {
+            "id": "red-objectives",
+            "claim": "双前排提供占位与推进掩护，沈梦溪压低守方状态；元射持续输出应与控图同步，避免坦克离队拆塔。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 7.5,
+          "jungle": 7.2,
+          "first_rotation": 7.8
+        },
+        "evidence": [
+          {
+            "id": "red-lane_jungle",
+            "claim": "沈梦溪清线后远距支援与前排掩护宫本，首轮不无依据强侵嫦娥野区；通过线权和人数决定接入。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 7.7,
+          "cooldowns": 7.0
+        },
+        "evidence": [
+          {
+            "id": "red-timing",
+            "claim": "中期远程消耗后接控制较顺，后期输出位成型有双前排支撑；张飞怒气和宫本大招周期限制强接时段。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 7.8,
+          "missing_flash": 7.5,
+          "late_ally": 7.2,
+          "behind": 7.2
+        },
+        "evidence": [
+          {
+            "id": "red-recovery",
+            "claim": "第一套先手未成时另一名前排可后撤保护；关键反手同时交空、后排被绕后时恢复能力明显下降。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 7.4,
+          "response": 7.4
+        },
+        "evidence": [
+          {
+            "id": "red-opening",
+            "claim": "评价以稳住野区入口换取沈梦溪清线先动的路径，不假设宫本前期单挑和入侵必胜。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "双方首轮兵线与打野位置可见，宫本尚未得到稳定锁定接团窗口。",
+          "own_action": "前排照看野区入口，沈梦溪处理兵线后向可能接战的一侧转移。",
+          "opponent_response": "嫦娥可先清线并随大司命集结，蓝方不必接受野区单挑。",
+          "interaction": "前排探视野换取中野先到人数，而非宫本无条件越过嫦娥和野辅。",
+          "failure": "无法先动则让小资源保野区完整，不凭后期阵容结构硬打前期劣人数。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 7.8,
+          "response": 7.4
+        },
+        "evidence": [
+          {
+            "id": "red-first_fight",
+            "claim": "评价双前排已落位时的消耗接团：看住关羽入口，宫本只锁一个能跟进集火的目标，不能仅为压回复扑远。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "双前排先落位，宫本有大招，元射与沈梦溪具备安全跟伤害距离。",
+          "own_action": "沈梦溪先耗，一前排顶入口、一人看关羽，宫本锁可跟集火的单目标。",
+          "opponent_response": "蓝方可先拉开，关羽换侧、大司命续航，逼红方先露出反手技能。",
+          "interaction": "宫本锁定只影响那一个目标的回复窗口；其他蓝方英雄仍可能持续回复和输出。",
+          "failure": "跟伤害距离不足时不追，保留另一名前排撤退；关羽未显形时不五人追大司命。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 7.8,
+          "response": 7.4
+        },
+        "evidence": [
+          {
+            "id": "red-mid_late",
+            "claim": "评价推塔或龙区的三角站位，先将短手阵容逼到单一入口；若关羽侧翼未显形，先查侧后而非五人挤正面。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "资源区或防御塔前，射手装备与双前排大招可用，已有侧后视野。",
+          "own_action": "保持前排、射手、沈梦溪的间距，逐步推线并耗血后压目标。",
+          "opponent_response": "关羽通过边线迫使红方分人，苍陷阱/机动可争回野区站位。",
+          "interaction": "项羽和张飞轮流处理进场，避免一轮全交给同一近战目标而放出蓝方第二次切入。",
+          "failure": "侧翼失明就停止压进，回收兵线和护后排；不能把静态双坦分再当无条件赢团。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 7.8,
+          "fallback": 7.3
+        },
+        "evidence": [
+          {
+            "id": "red-adaptation",
+            "claim": "若宫本锁前排未能击杀，保护后排退回已控区域；若关羽先入，双控制错开而非全体追他，让射手保持输出。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "宫本已经进场但目标尚未倒下，或关羽先从侧翼威胁后排。",
+          "own_action": "锁前排失败则退回受控区域；关羽先入时用错开的控制保元射，沈梦溪拉开输出。",
+          "opponent_response": "蓝方会等待回复结算并持续追击，或者苍在无人处理时输出前排。",
+          "interaction": "留控制是保输出窗口的策略选择，不能把项羽和张飞技能都假设同时用于先手与保护。",
+          "failure": "双反手全交空后不再强压，承认蓝方夹击窗口，保兵线等待技能恢复。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "项羽",
+          "张飞",
+          "元流之子·射手"
+        ],
+        "score": 8.5,
+        "level": "强",
+        "chain": "一名前排挡正面、一人看侧翼，击退与控制错开，元射在保护空间中连续输出。",
+        "counterplay": "蓝方先用兵线与远近两路牵制逼前排分工，再由关羽从视野盲区切入。",
+        "condition": "一人看正面、一人留侧翼；射手能跟伤害，双控制不同时追出保护范围。"
+      },
+      {
+        "heroes": [
+          "沈梦溪",
+          "宫本武藏"
+        ],
+        "score": 7.8,
+        "level": "强",
+        "chain": "沈梦溪远程压低状态并显形，宫本选择能被队友跟伤害的目标锁定，集中完成一轮击杀。",
+        "counterplay": "蓝方可拉开或分散，不给宫本同时兼顾不同目标；存活到回复结算后红方须防被追击。",
+        "condition": "消耗后目标仍可被队友跟进；宫本只锁一个可集火者，不孤立扑到远处。"
+      },
+      {
+        "heroes": [
+          "项羽",
+          "宫本武藏"
+        ],
+        "score": 7.5,
+        "level": "强",
+        "chain": "项羽推人与挑飞限制目标走位，宫本衔接锁定形成集中交战窗口。",
+        "counterplay": "蓝方避免单人先露头，红方项羽先手后侧后保护会变薄，需要张飞留技能。",
+        "condition": "项羽控制方向与宫本进场目标一致，并有队友继续照看后排。"
+      }
+    ],
+    "counter_links": [
+      {
+        "id": "red-miyamoto-recovery",
+        "actors": [
+          "宫本武藏"
+        ],
+        "targets": [
+          "大司命",
+          "嫦娥"
+        ],
+        "score": 7.8,
+        "level": "强",
+        "mechanism": "锁定其中一人，使其回复延后结算，压缩当下交战的续航窗口。",
+        "condition": "只影响被锁对象，二者择一；队友需在回复结算前跟上有效伤害。",
+        "response": "蓝方拉开或保护被锁者，其余英雄仍能回复；若能活过窗口，延迟回复可能重新发挥作用。"
+      },
+      {
+        "id": "red-stagger-peel",
+        "actors": [
+          "项羽",
+          "张飞"
+        ],
+        "targets": [
+          "关羽"
+        ],
+        "score": 8.0,
+        "level": "强",
+        "mechanism": "击退、击飞及控制错开，限制关羽保持冲锋并阻挡正面连续推人。",
+        "condition": "至少留一套反手看侧翼，不能双前排同时追到前面而无人护后排。",
+        "response": "关羽等控制交过或从未被看见的侧翼进入；蓝方正面需同步迫使保护技能分流。"
+      },
+      {
+        "id": "red-poke-arrival",
+        "actors": [
+          "沈梦溪"
+        ],
+        "targets": [
+          "苍",
+          "少司缘"
+        ],
+        "score": 7.0,
+        "level": "强",
+        "mechanism": "远程范围消耗压低接团状态，显形与射程让蓝方更难整齐贴近。",
+        "condition": "红方先落位，有安全施法距离与弹药；不是法伤天然克制所有蓝方英雄。",
+        "response": "蓝方错开站位、提前布置侧翼并利用回复接续，不能从单一入口硬吃消耗。"
+      }
+    ]
+  }
+}

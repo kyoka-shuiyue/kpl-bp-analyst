@@ -1,0 +1,473 @@
+{
+  "retrieved_date": "2026-10-30",
+  "last_completed_date": "2026-10-29",
+  "series": 43,
+  "games": 179,
+  "old_games": 159,
+  "added_games": 20,
+  "draft_games": 177,
+  "ultimate_games": 2,
+  "hero_rows": 88,
+  "pick_count": 1790,
+  "winner_pick_count": 895,
+  "ban_count": 1770,
+  "blue_wins": 105,
+  "red_wins": 74,
+  "new_series": [
+    {
+      "date": "2026-10-27",
+      "series_id": "KPL2026S3M5W1D1",
+      "left": "北京JDG",
+      "right": "广州TTG",
+      "score": [
+        4,
+        2
+      ],
+      "games": 6,
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+    },
+    {
+      "date": "2026-10-28",
+      "series_id": "KPL2026S3M5W2D1",
+      "left": "重庆狼队",
+      "right": "长沙TES.A",
+      "score": [
+        4,
+        3
+      ],
+      "games": 7,
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+    },
+    {
+      "date": "2026-10-29",
+      "series_id": "KPL2026S3M5W3D1",
+      "left": "KSG",
+      "right": "北京WB",
+      "score": [
+        3,
+        4
+      ],
+      "games": 7,
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+    }
+  ],
+  "crosschecks": [
+    {
+      "game_id": "KPL2026S3M5W1D1-G1",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W1D1-G2",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W1D1-G3",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W1D1-G4",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W1D1-G5",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W1D1-G6",
+      "date": "2026-10-27",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G1",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G2",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G3",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G4",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G5",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G6",
+      "date": "2026-10-28",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W2D1-G7",
+      "date": "2026-10-28",
+      "mode": "ultimate",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G1",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G2",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G3",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G4",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": false,
+      "roles_missing": 10
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G5",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G6",
+      "date": "2026-10-29",
+      "mode": "draft",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G7",
+      "date": "2026-10-29",
+      "mode": "ultimate",
+      "lineup_crosscheck": true,
+      "roles_missing": 0
+    }
+  ],
+  "role_unknown_picks": 12,
+  "statistics_source_footer": [
+    "",
+    "178 games played",
+    "105W - 73L  (58.99%)",
+    "73W - 105L (41.01%)",
+    ""
+  ],
+  "statistics_source_games": 178,
+  "differences_to_source": [
+    {
+      "hero": "元流之子·坦克",
+      "field": "picks",
+      "recomputed": 12,
+      "source": 10,
+      "difference": 2
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "pick_wins",
+      "recomputed": 8,
+      "source": 7,
+      "difference": 1
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "pick_losses",
+      "recomputed": 4,
+      "source": 3,
+      "difference": 1
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "blue_picks",
+      "recomputed": 6,
+      "source": 5,
+      "difference": 1
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "blue_losses",
+      "recomputed": 2,
+      "source": 1,
+      "difference": 1
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "red_picks",
+      "recomputed": 6,
+      "source": 5,
+      "difference": 1
+    },
+    {
+      "hero": "元流之子·坦克",
+      "field": "red_wins",
+      "recomputed": 4,
+      "source": 3,
+      "difference": 1
+    },
+    {
+      "hero": "司空震",
+      "field": "picks",
+      "recomputed": 36,
+      "source": 35,
+      "difference": 1
+    },
+    {
+      "hero": "司空震",
+      "field": "pick_wins",
+      "recomputed": 19,
+      "source": 18,
+      "difference": 1
+    },
+    {
+      "hero": "司空震",
+      "field": "red_picks",
+      "recomputed": 20,
+      "source": 19,
+      "difference": 1
+    },
+    {
+      "hero": "司空震",
+      "field": "red_wins",
+      "recomputed": 9,
+      "source": 8,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "picks",
+      "recomputed": 59,
+      "source": 57,
+      "difference": 2
+    },
+    {
+      "hero": "敖隐",
+      "field": "pick_wins",
+      "recomputed": 31,
+      "source": 30,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "pick_losses",
+      "recomputed": 28,
+      "source": 27,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "blue_picks",
+      "recomputed": 33,
+      "source": 32,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "blue_losses",
+      "recomputed": 15,
+      "source": 14,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "red_picks",
+      "recomputed": 26,
+      "source": 25,
+      "difference": 1
+    },
+    {
+      "hero": "敖隐",
+      "field": "red_wins",
+      "recomputed": 13,
+      "source": 12,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "picks",
+      "recomputed": 23,
+      "source": 21,
+      "difference": 2
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "pick_wins",
+      "recomputed": 13,
+      "source": 12,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "pick_losses",
+      "recomputed": 10,
+      "source": 9,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "blue_picks",
+      "recomputed": 21,
+      "source": 20,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "blue_losses",
+      "recomputed": 10,
+      "source": 9,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "red_picks",
+      "recomputed": 2,
+      "source": 1,
+      "difference": 1
+    },
+    {
+      "hero": "鲁班大师",
+      "field": "red_wins",
+      "recomputed": 2,
+      "source": 1,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "picks",
+      "recomputed": 61,
+      "source": 59,
+      "difference": 2
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "pick_wins",
+      "recomputed": 30,
+      "source": 29,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "pick_losses",
+      "recomputed": 31,
+      "source": 30,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "blue_picks",
+      "recomputed": 17,
+      "source": 16,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "blue_losses",
+      "recomputed": 7,
+      "source": 6,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "red_picks",
+      "recomputed": 44,
+      "source": 43,
+      "difference": 1
+    },
+    {
+      "hero": "沈梦溪",
+      "field": "red_wins",
+      "recomputed": 20,
+      "source": 19,
+      "difference": 1
+    },
+    {
+      "hero": "曹操",
+      "field": "picks",
+      "recomputed": 61,
+      "source": 60,
+      "difference": 1
+    },
+    {
+      "hero": "曹操",
+      "field": "pick_losses",
+      "recomputed": 23,
+      "source": 22,
+      "difference": 1
+    },
+    {
+      "hero": "曹操",
+      "field": "blue_picks",
+      "recomputed": 45,
+      "source": 44,
+      "difference": 1
+    },
+    {
+      "hero": "曹操",
+      "field": "blue_losses",
+      "recomputed": 15,
+      "source": 14,
+      "difference": 1
+    }
+  ],
+  "statistics_difference_explained_by_omitted_game": "KPL2026S3M5W3D1-G7",
+  "differences_after_omitting_that_game": [],
+  "stale_small_yuan_source": {
+    "generated_at": "2026-10-28T14:55:50+00:00",
+    "games": 172,
+    "last_completed": "2026-10-28"
+  },
+  "limits": [
+    "BP真实先后顺序、比赛服版本、资格全集仍未知",
+    "Ban归属沿用LP左右队伍映射；10-29除G4外普通局有独立战报对账",
+    "10-29 G4两侧共10个位置暂未知；旧快照2个位置冲突保留",
+    "第三方原件与官方账号镜像并存，不冒称官方数据集",
+    "截至抓取时10-30比赛尚无已完赛记录，不纳入"
+  ]
+}

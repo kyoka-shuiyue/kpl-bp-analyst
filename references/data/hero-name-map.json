@@ -1,0 +1,515 @@
+{
+  "mapping_note": "官方商业服名称ID与统计源英文链接对应，不等于比赛可用名单",
+  "heroes": [
+    {
+      "source_hero": "Ge Ya",
+      "hero": "戈娅",
+      "hero_id": 548
+    },
+    {
+      "source_hero": "Ao'yin",
+      "hero": "敖隐",
+      "hero_id": 519
+    },
+    {
+      "source_hero": "Charlotte",
+      "hero": "夏洛特",
+      "hero_id": 536
+    },
+    {
+      "source_hero": "Shen Mengxi",
+      "hero": "沈梦溪",
+      "hero_id": 312
+    },
+    {
+      "source_hero": "Su Lie",
+      "hero": "苏烈",
+      "hero_id": 194
+    },
+    {
+      "source_hero": "Biron",
+      "hero": "狂铁",
+      "hero_id": 503
+    },
+    {
+      "source_hero": "Xiao Qiao",
+      "hero": "小乔",
+      "hero_id": 106
+    },
+    {
+      "source_hero": "Chano",
+      "hero": "苍",
+      "hero_id": 177
+    },
+    {
+      "source_hero": "Wu Ze Tian",
+      "hero": "武则天",
+      "hero_id": 136
+    },
+    {
+      "source_hero": "Zilong",
+      "hero": "赵云",
+      "hero_id": 107
+    },
+    {
+      "source_hero": "Zhang Fei",
+      "hero": "张飞",
+      "hero_id": 171
+    },
+    {
+      "source_hero": "Dyadia",
+      "hero": "少司缘",
+      "hero_id": 577
+    },
+    {
+      "source_hero": "Guan Yu",
+      "hero": "关羽",
+      "hero_id": 140
+    },
+    {
+      "source_hero": "Haya",
+      "hero": "海月",
+      "hero_id": 521
+    },
+    {
+      "source_hero": "Cao Cao",
+      "hero": "曹操",
+      "hero_id": 128
+    },
+    {
+      "source_hero": "Erin",
+      "hero": "艾琳",
+      "hero_id": 155
+    },
+    {
+      "source_hero": "Dunshan",
+      "hero": "盾山",
+      "hero_id": 509
+    },
+    {
+      "source_hero": "Angela",
+      "hero": "安琪拉",
+      "hero_id": 142
+    },
+    {
+      "source_hero": "Augran",
+      "hero": "大司命",
+      "hero_id": 517
+    },
+    {
+      "source_hero": "Sikong Zhen",
+      "hero": "司空震",
+      "hero_id": 537
+    },
+    {
+      "source_hero": "Ma Chao",
+      "hero": "马超",
+      "hero_id": 518
+    },
+    {
+      "source_hero": "Yang Jian",
+      "hero": "杨戬",
+      "hero_id": 178
+    },
+    {
+      "source_hero": "Kui",
+      "hero": "钟馗",
+      "hero_id": 175
+    },
+    {
+      "source_hero": "Master Luban",
+      "hero": "鲁班大师",
+      "hero_id": 525
+    },
+    {
+      "source_hero": "Pei",
+      "hero": "裴擒虎",
+      "hero_id": 502
+    },
+    {
+      "source_hero": "Mai Shiranui",
+      "hero": "不知火舞",
+      "hero_id": 157
+    },
+    {
+      "source_hero": "Flowborn (Tank)",
+      "hero": "元流之子(坦克)",
+      "hero_id": 581
+    },
+    {
+      "source_hero": "Ukyo Tachibana",
+      "hero": "橘右京",
+      "hero_id": 163
+    },
+    {
+      "source_hero": "Shouyue",
+      "hero": "百里守约",
+      "hero_id": 196
+    },
+    {
+      "source_hero": "Taiyi Zhenren",
+      "hero": "太乙真人",
+      "hero_id": 186
+    },
+    {
+      "source_hero": "Kaizer",
+      "hero": "铠",
+      "hero_id": 193
+    },
+    {
+      "source_hero": "Dun",
+      "hero": "夏侯惇",
+      "hero_id": 126
+    },
+    {
+      "source_hero": "Jing",
+      "hero": "镜",
+      "hero_id": 531
+    },
+    {
+      "source_hero": "Consort Yu",
+      "hero": "虞姬",
+      "hero_id": 174
+    },
+    {
+      "source_hero": "Arli",
+      "hero": "公孙离",
+      "hero_id": 199
+    },
+    {
+      "source_hero": "Sun Quan",
+      "hero": "孙权",
+      "hero_id": 151
+    },
+    {
+      "source_hero": "Ying",
+      "hero": "云缨",
+      "hero_id": 538
+    },
+    {
+      "source_hero": "Nezha",
+      "hero": "哪吒",
+      "hero_id": 180
+    },
+    {
+      "source_hero": "Ying Zheng",
+      "hero": "嬴政",
+      "hero_id": 110
+    },
+    {
+      "source_hero": "Chicha",
+      "hero": "蚩奼",
+      "hero_id": 172
+    },
+    {
+      "source_hero": "Meng Tian",
+      "hero": "蒙恬",
+      "hero_id": 527
+    },
+    {
+      "source_hero": "Menki",
+      "hero": "梦奇",
+      "hero_id": 198
+    },
+    {
+      "source_hero": "Nuwa",
+      "hero": "女娲",
+      "hero_id": 179
+    },
+    {
+      "source_hero": "Umbrosa",
+      "hero": "影",
+      "hero_id": 558
+    },
+    {
+      "source_hero": "Bai Qi",
+      "hero": "白起",
+      "hero_id": 120
+    },
+    {
+      "source_hero": "Di Renjie",
+      "hero": "狄仁杰",
+      "hero_id": 133
+    },
+    {
+      "source_hero": "Liang",
+      "hero": "张良",
+      "hero_id": 156
+    },
+    {
+      "source_hero": "Agudo",
+      "hero": "阿古朵",
+      "hero_id": 533
+    },
+    {
+      "source_hero": "Zhu Bajie",
+      "hero": "猪八戒",
+      "hero_id": 511
+    },
+    {
+      "source_hero": "Wang Zhaojun",
+      "hero": "王昭君",
+      "hero_id": 152
+    },
+    {
+      "source_hero": "Dolia",
+      "hero": "朵莉亚",
+      "hero_id": 159
+    },
+    {
+      "source_hero": "Xiang Yu",
+      "hero": "项羽",
+      "hero_id": 135
+    },
+    {
+      "source_hero": "Ziya",
+      "hero": "姜子牙",
+      "hero_id": 148
+    },
+    {
+      "source_hero": "Dharma",
+      "hero": "达摩",
+      "hero_id": 134
+    },
+    {
+      "source_hero": "Kong Kong Er",
+      "hero": "空空儿",
+      "hero_id": 550
+    },
+    {
+      "source_hero": "Flowborn (Roamer)",
+      "hero": "元流之子(辅助)",
+      "hero_id": 585
+    },
+    {
+      "source_hero": "Chang'e",
+      "hero": "嫦娥",
+      "hero_id": 515
+    },
+    {
+      "source_hero": "Zhao Huaizhen",
+      "hero": "赵怀真",
+      "hero_id": 544
+    },
+    {
+      "source_hero": "Mi Yue",
+      "hero": "芈月",
+      "hero_id": 121
+    },
+    {
+      "source_hero": "Mozi",
+      "hero": "墨子",
+      "hero_id": 108
+    },
+    {
+      "source_hero": "Alessio",
+      "hero": "莱西奥",
+      "hero_id": 545
+    },
+    {
+      "source_hero": "Xinmo Liuer",
+      "hero": "心魔六耳",
+      "hero_id": 549
+    },
+    {
+      "source_hero": "Hou Yi",
+      "hero": "后羿",
+      "hero_id": 169
+    },
+    {
+      "source_hero": "Yuhuan",
+      "hero": "杨玉环",
+      "hero_id": 176
+    },
+    {
+      "source_hero": "Da Yu",
+      "hero": "大禹",
+      "hero_id": 188
+    },
+    {
+      "source_hero": "Feyd",
+      "hero": "暃",
+      "hero_id": 542
+    },
+    {
+      "source_hero": "Lu Bu",
+      "hero": "吕布",
+      "hero_id": 123
+    },
+    {
+      "source_hero": "Flowborn (Marksman)",
+      "hero": "元流之子(射手)",
+      "hero_id": 584
+    },
+    {
+      "source_hero": "Heino",
+      "hero": "海诺",
+      "hero_id": 563
+    },
+    {
+      "source_hero": "Yixing",
+      "hero": "弈星",
+      "hero_id": 197
+    },
+    {
+      "source_hero": "Fuzi",
+      "hero": "老夫子",
+      "hero_id": 139
+    },
+    {
+      "source_hero": "Lian Po",
+      "hero": "廉颇",
+      "hero_id": 105
+    },
+    {
+      "source_hero": "Luara",
+      "hero": "卢雅那",
+      "hero_id": 547
+    },
+    {
+      "source_hero": "Lady Zhen",
+      "hero": "甄姬",
+      "hero_id": 127
+    },
+    {
+      "source_hero": "Zhuangzi",
+      "hero": "庄周",
+      "hero_id": 113
+    },
+    {
+      "source_hero": "Luban No.7",
+      "hero": "鲁班七号",
+      "hero_id": 112
+    },
+    {
+      "source_hero": "Shi",
+      "hero": "西施",
+      "hero_id": 523
+    },
+    {
+      "source_hero": "Sun Ce",
+      "hero": "孙策",
+      "hero_id": 510
+    },
+    {
+      "source_hero": "Niumo",
+      "hero": "牛魔",
+      "hero_id": 168
+    },
+    {
+      "source_hero": "Da Qiao",
+      "hero": "大乔",
+      "hero_id": 191
+    },
+    {
+      "source_hero": "Musashi",
+      "hero": "宫本武藏",
+      "hero_id": 130
+    },
+    {
+      "source_hero": "Nakoruru",
+      "hero": "娜可露露",
+      "hero_id": 162
+    },
+    {
+      "source_hero": "Sun Bin",
+      "hero": "孙膑",
+      "hero_id": 118
+    },
+    {
+      "source_hero": "Fang",
+      "hero": "李元芳",
+      "hero_id": 173
+    },
+    {
+      "source_hero": "Li Xin",
+      "hero": "李信",
+      "hero_id": 507
+    },
+    {
+      "source_hero": "Luna",
+      "hero": "露娜",
+      "hero_id": 146
+    },
+    {
+      "source_hero": "Donghuang",
+      "hero": "东皇太一",
+      "hero_id": 187
+    },
+    {
+      "source_hero": "Yango",
+      "hero": "元歌",
+      "hero_id": 125
+    },
+    {
+      "source_hero": "Huang Zhong",
+      "hero": "黄忠",
+      "hero_id": 192
+    },
+    {
+      "source_hero": "Marco Polo",
+      "hero": "马可波罗",
+      "hero_id": 132
+    },
+    {
+      "source_hero": "Mayene",
+      "hero": "姬小满",
+      "hero_id": 564
+    },
+    {
+      "source_hero": "Allain",
+      "hero": "亚连",
+      "hero_id": 514
+    },
+    {
+      "source_hero": "Garo",
+      "hero": "伽罗",
+      "hero_id": 508
+    },
+    {
+      "source_hero": "Flowborn (Assassin)",
+      "hero": "元流之子(刺客)",
+      "hero_id": 583
+    },
+    {
+      "source_hero": "Gan & Mo",
+      "hero": "干将莫邪",
+      "hero_id": 182
+    },
+    {
+      "source_hero": "Jin Chan",
+      "hero": "金蝉",
+      "hero_id": 540
+    },
+    {
+      "source_hero": "Lady Sun",
+      "hero": "孙尚香",
+      "hero_id": 111
+    },
+    {
+      "source_hero": "Liu Shan",
+      "hero": "刘禅",
+      "hero_id": 114
+    },
+    {
+      "source_hero": "Yao",
+      "hero": "曜",
+      "hero_id": 522
+    },
+    {
+      "source_hero": "Liu Bei",
+      "hero": "刘备",
+      "hero_id": 170
+    },
+    {
+      "source_hero": "Wang Wei",
+      "hero": "王维",
+      "hero_id": 138
+    },
+    {
+      "source_hero": "Wuyan",
+      "hero": "钟无艳",
+      "hero_id": 117
+    }
+  ]
+}

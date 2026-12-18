@@ -1,0 +1,402 @@
+{
+  "last_completed_date": "2026-10-29",
+  "mode": "draft",
+  "games": 177,
+  "limits": "同队共现，不是独立协同收益或预测胜率",
+  "combinations": [
+    {
+      "heroes": [
+        "艾琳",
+        "盾山"
+      ],
+      "picks": 35,
+      "wins": 19,
+      "losses": 16,
+      "win_rate": 0.5428571428571428,
+      "records": [
+        {
+          "game_id": "KPL2026S3M1W1D1-G3",
+          "date": "2026-10-02",
+          "team": "广州TTG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W1D2-G3",
+          "date": "2026-10-02",
+          "team": "济南RW侠",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W2D3-G3",
+          "date": "2026-10-03",
+          "team": "长沙TES.A",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W3D1-G1",
+          "date": "2026-10-04",
+          "team": "深圳DYG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W3D2-G4",
+          "date": "2026-10-04",
+          "team": "广州TTG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W3D3-G1",
+          "date": "2026-10-04",
+          "team": "成都AG超玩会",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W4D2-G2",
+          "date": "2026-10-05",
+          "team": "杭州LGD.NBW",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W4D3-G1",
+          "date": "2026-10-05",
+          "team": "上海EDG.M",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W5D1-G1",
+          "date": "2026-10-06",
+          "team": "广州TTG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W5D2-G2",
+          "date": "2026-10-06",
+          "team": "北京JDG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W5D3-G2",
+          "date": "2026-10-06",
+          "team": "成都AG超玩会",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W6D2-G1",
+          "date": "2026-10-07",
+          "team": "北京WB",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W6D3-G1",
+          "date": "2026-10-07",
+          "team": "成都AG超玩会",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W1D1-G2",
+          "date": "2026-10-09",
+          "team": "南通Hero久竞",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W2D1-G1",
+          "date": "2026-10-10",
+          "team": "广州TTG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W2D2-G1",
+          "date": "2026-10-10",
+          "team": "济南RW侠",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W3D1-G3",
+          "date": "2026-10-11",
+          "team": "上海EDG.M",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W3D1-G4",
+          "date": "2026-10-11",
+          "team": "广州TTG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W3D2-G4",
+          "date": "2026-10-11",
+          "team": "长沙TES.A",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W1D1-G3",
+          "date": "2026-10-12",
+          "team": "南通Hero久竞",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W2D2-G1",
+          "date": "2026-10-14",
+          "team": "杭州LGD.NBW",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W2D2-G3",
+          "date": "2026-10-14",
+          "team": "重庆狼队",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W3D1-G1",
+          "date": "2026-10-15",
+          "team": "上海EDG.M",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W4D1-G2",
+          "date": "2026-10-16",
+          "team": "北京WB",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W4D2-G2",
+          "date": "2026-10-16",
+          "team": "深圳DYG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W6D1-G1",
+          "date": "2026-10-18",
+          "team": "上海EDG.M",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W6D1-G3",
+          "date": "2026-10-18",
+          "team": "KSG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W6D2-G3",
+          "date": "2026-10-18",
+          "team": "北京JDG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M4W1D1-G1",
+          "date": "2026-10-20",
+          "team": "重庆狼队",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M4W1D1-G5",
+          "date": "2026-10-20",
+          "team": "深圳DYG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M4W2D1-G1",
+          "date": "2026-10-21",
+          "team": "长沙TES.A",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M4W3D1-G2",
+          "date": "2026-10-22",
+          "team": "杭州LGD.NBW",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M5W1D1-G1",
+          "date": "2026-10-27",
+          "team": "广州TTG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M5W2D1-G3",
+          "date": "2026-10-28",
+          "team": "长沙TES.A",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M5W3D1-G2",
+          "date": "2026-10-29",
+          "team": "KSG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+        }
+      ]
+    },
+    {
+      "heroes": [
+        "戈娅",
+        "苏烈"
+      ],
+      "picks": 15,
+      "wins": 7,
+      "losses": 8,
+      "win_rate": 0.4666666666666667,
+      "records": [
+        {
+          "game_id": "KPL2026S3M1W2D1-G3",
+          "date": "2026-10-03",
+          "team": "北京WB",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W2D2-G5",
+          "date": "2026-10-03",
+          "team": "上海EDG.M",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W3D1-G1",
+          "date": "2026-10-04",
+          "team": "KSG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W3D2-G5",
+          "date": "2026-10-04",
+          "team": "广州TTG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W5D1-G1",
+          "date": "2026-10-06",
+          "team": "济南RW侠",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W5D3-G2",
+          "date": "2026-10-06",
+          "team": "深圳DYG",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W6D1-G2",
+          "date": "2026-10-07",
+          "team": "长沙TES.A",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M1W6D2-G1",
+          "date": "2026-10-07",
+          "team": "上海EDG.M",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W1D1-G1",
+          "date": "2026-10-09",
+          "team": "南通Hero久竞",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W2D1-G1",
+          "date": "2026-10-10",
+          "team": "杭州LGD.NBW",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W2D2-G2",
+          "date": "2026-10-10",
+          "team": "重庆狼队",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M2W3D1-G4",
+          "date": "2026-10-11",
+          "team": "上海EDG.M",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W4D2-G1",
+          "date": "2026-10-16",
+          "team": "重庆狼队",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M3W6D1-G3",
+          "date": "2026-10-18",
+          "team": "上海EDG.M",
+          "won": false,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage"
+        },
+        {
+          "game_id": "KPL2026S3M5W1D1-G5",
+          "date": "2026-10-27",
+          "team": "北京JDG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+        }
+      ]
+    },
+    {
+      "heroes": [
+        "艾琳",
+        "盾山",
+        "元流之子·坦克"
+      ],
+      "picks": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate": 1.0,
+      "records": [
+        {
+          "game_id": "KPL2026S3M5W3D1-G2",
+          "date": "2026-10-29",
+          "team": "KSG",
+          "won": true,
+          "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+        }
+      ]
+    }
+  ]
+}

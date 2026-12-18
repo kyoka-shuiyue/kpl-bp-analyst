@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-06",
+  "annual_overlap_games_equal": 20,
+  "annual_added_games": 41,
+  "aggregate_mismatches": [],
+  "role_conflicts": [],
+  "newly_resolved_roles": [
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "狂铁",
+      "role": "对抗路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "赵云",
+      "role": "打野"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "姜子牙",
+      "role": "中路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "戈娅",
+      "role": "发育路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "张飞",
+      "role": "游走"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "夏洛特",
+      "role": "对抗路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "元流之子·坦克",
+      "role": "打野"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "沈梦溪",
+      "role": "中路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "公孙离",
+      "role": "发育路"
+    },
+    {
+      "game": "KPL2026S3M5W3D1-G4",
+      "hero": "太乙真人",
+      "role": "游走"
+    }
+  ],
+  "annual": {
+    "games": 220,
+    "series": 50,
+    "modes": {
+      "draft": 216,
+      "ultimate": 4
+    },
+    "last_completed_date": "2026-11-05",
+    "patch": null,
+    "unknown_role_picks": 2
+  },
+  "patch_verified": false,
+  "pick_order_verified": false,
+  "current_day_included": false
+}

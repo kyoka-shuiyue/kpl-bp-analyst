@@ -1,0 +1,1469 @@
+{
+  "retrieved_at": "2026-10-11",
+  "note": "10-11历史目录与年总当期统计的对应。缺行保留null。",
+  "heroes": [
+    {
+      "hero": "廉颇",
+      "hero_id": 105,
+      "family": "廉颇",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 1,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "小乔",
+      "hero_id": 106,
+      "family": "小乔",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 24,
+        "wins": 10,
+        "win_rate": 0.416667
+      }
+    },
+    {
+      "hero": "赵云",
+      "hero_id": 107,
+      "family": "赵云",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 30,
+        "wins": 16,
+        "win_rate": 0.533333
+      }
+    },
+    {
+      "hero": "墨子",
+      "hero_id": 108,
+      "family": "墨子",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 3,
+        "win_rate": 0.75
+      }
+    },
+    {
+      "hero": "妲己",
+      "hero_id": 109,
+      "family": "妲己",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "嬴政",
+      "hero_id": 110,
+      "family": "嬴政",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "孙尚香",
+      "hero_id": 111,
+      "family": "孙尚香",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "鲁班七号",
+      "hero_id": 112,
+      "family": "鲁班七号",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 1,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "庄周",
+      "hero_id": 113,
+      "family": "庄周",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 1,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "刘禅",
+      "hero_id": 114,
+      "family": "刘禅",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "高渐离",
+      "hero_id": 115,
+      "family": "高渐离",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "阿轲",
+      "hero_id": 116,
+      "family": "阿轲",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "钟无艳",
+      "hero_id": 117,
+      "family": "钟无艳",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 1,
+        "win_rate": 0.25
+      }
+    },
+    {
+      "hero": "孙膑",
+      "hero_id": 118,
+      "family": "孙膑",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "扁鹊",
+      "hero_id": 119,
+      "family": "扁鹊",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "孙悟空",
+      "hero_id": 167,
+      "family": "孙悟空",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "心魔六耳",
+      "hero_id": 549,
+      "family": "心魔六耳",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 6,
+        "wins": 4,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "白起",
+      "hero_id": 120,
+      "family": "白起",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 8,
+        "wins": 4,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "芈月",
+      "hero_id": 121,
+      "family": "芈月",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 1,
+        "win_rate": 0.25
+      }
+    },
+    {
+      "hero": "吕布",
+      "hero_id": 123,
+      "family": "吕布",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 1,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "周瑜",
+      "hero_id": 124,
+      "family": "周瑜",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "夏侯惇",
+      "hero_id": 126,
+      "family": "夏侯惇",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 10,
+        "wins": 5,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "甄姬",
+      "hero_id": 127,
+      "family": "甄姬",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "曹操",
+      "hero_id": 128,
+      "family": "曹操",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 30,
+        "wins": 17,
+        "win_rate": 0.566667
+      }
+    },
+    {
+      "hero": "典韦",
+      "hero_id": 129,
+      "family": "典韦",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "宫本武藏",
+      "hero_id": 130,
+      "family": "宫本武藏",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "李白",
+      "hero_id": 131,
+      "family": "李白",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "马可波罗",
+      "hero_id": 132,
+      "family": "马可波罗",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "狄仁杰",
+      "hero_id": 133,
+      "family": "狄仁杰",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 3,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "达摩",
+      "hero_id": 134,
+      "family": "达摩",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 5,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "项羽",
+      "hero_id": 135,
+      "family": "项羽",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 10,
+        "wins": 7,
+        "win_rate": 0.7
+      }
+    },
+    {
+      "hero": "武则天",
+      "hero_id": 136,
+      "family": "武则天",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 13,
+        "wins": 6,
+        "win_rate": 0.461538
+      }
+    },
+    {
+      "hero": "老夫子",
+      "hero_id": 139,
+      "family": "老夫子",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 1,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "关羽",
+      "hero_id": 140,
+      "family": "关羽",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 24,
+        "wins": 13,
+        "win_rate": 0.541667
+      }
+    },
+    {
+      "hero": "貂蝉",
+      "hero_id": 141,
+      "family": "貂蝉",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "安琪拉",
+      "hero_id": 142,
+      "family": "安琪拉",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 15,
+        "wins": 5,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "程咬金",
+      "hero_id": 144,
+      "family": "程咬金",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "露娜",
+      "hero_id": 146,
+      "family": "露娜",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "姜子牙",
+      "hero_id": 148,
+      "family": "姜子牙",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 3,
+        "win_rate": 0.75
+      }
+    },
+    {
+      "hero": "刘邦",
+      "hero_id": 149,
+      "family": "刘邦",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "韩信",
+      "hero_id": 150,
+      "family": "韩信",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "王昭君",
+      "hero_id": 152,
+      "family": "王昭君",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 1,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "兰陵王",
+      "hero_id": 153,
+      "family": "兰陵王",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "花木兰",
+      "hero_id": 154,
+      "family": "花木兰",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "张良",
+      "hero_id": 156,
+      "family": "张良",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 1,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "不知火舞",
+      "hero_id": 157,
+      "family": "不知火舞",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 15,
+        "wins": 5,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "娜可露露",
+      "hero_id": 162,
+      "family": "娜可露露",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 1,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "橘右京",
+      "hero_id": 163,
+      "family": "橘右京",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 9,
+        "wins": 3,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "亚瑟",
+      "hero_id": 166,
+      "family": "亚瑟",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "牛魔",
+      "hero_id": 168,
+      "family": "牛魔",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "后羿",
+      "hero_id": 169,
+      "family": "后羿",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 1,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "刘备",
+      "hero_id": 170,
+      "family": "刘备",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 1,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "张飞",
+      "hero_id": 171,
+      "family": "张飞",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 29,
+        "wins": 16,
+        "win_rate": 0.551724
+      }
+    },
+    {
+      "hero": "李元芳",
+      "hero_id": 173,
+      "family": "李元芳",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "虞姬",
+      "hero_id": 174,
+      "family": "虞姬",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 2,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "钟馗",
+      "hero_id": 175,
+      "family": "钟馗",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 17,
+        "wins": 7,
+        "win_rate": 0.411765
+      }
+    },
+    {
+      "hero": "杨戬",
+      "hero_id": 178,
+      "family": "杨戬",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 19,
+        "wins": 12,
+        "win_rate": 0.631579
+      }
+    },
+    {
+      "hero": "雅典娜",
+      "hero_id": 183,
+      "family": "雅典娜",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "蔡文姬",
+      "hero_id": 184,
+      "family": "蔡文姬",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "太乙真人",
+      "hero_id": 186,
+      "family": "太乙真人",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 17,
+        "wins": 8,
+        "win_rate": 0.470588
+      }
+    },
+    {
+      "hero": "哪吒",
+      "hero_id": 180,
+      "family": "哪吒",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 11,
+        "wins": 7,
+        "win_rate": 0.636364
+      }
+    },
+    {
+      "hero": "诸葛亮",
+      "hero_id": 190,
+      "family": "诸葛亮",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "黄忠",
+      "hero_id": 192,
+      "family": "黄忠",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "大乔",
+      "hero_id": 191,
+      "family": "大乔",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "东皇太一",
+      "hero_id": 187,
+      "family": "东皇太一",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 1,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "干将莫邪",
+      "hero_id": 182,
+      "family": "干将莫邪",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "鬼谷子",
+      "hero_id": 189,
+      "family": "鬼谷子",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "铠",
+      "hero_id": 193,
+      "family": "铠",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 16,
+        "wins": 9,
+        "win_rate": 0.5625
+      }
+    },
+    {
+      "hero": "百里守约",
+      "hero_id": 196,
+      "family": "百里守约",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 21,
+        "wins": 14,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "百里玄策",
+      "hero_id": 195,
+      "family": "百里玄策",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "苏烈",
+      "hero_id": 194,
+      "family": "苏烈",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 31,
+        "wins": 15,
+        "win_rate": 0.483871
+      }
+    },
+    {
+      "hero": "梦奇",
+      "hero_id": 198,
+      "family": "梦奇",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "女娲",
+      "hero_id": 179,
+      "family": "女娲",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 14,
+        "wins": 9,
+        "win_rate": 0.642857
+      }
+    },
+    {
+      "hero": "明世隐",
+      "hero_id": 501,
+      "family": "明世隐",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "公孙离",
+      "hero_id": 199,
+      "family": "公孙离",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 5,
+        "wins": 2,
+        "win_rate": 0.4
+      }
+    },
+    {
+      "hero": "杨玉环",
+      "hero_id": 176,
+      "family": "杨玉环",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 5,
+        "wins": 3,
+        "win_rate": 0.6
+      }
+    },
+    {
+      "hero": "裴擒虎",
+      "hero_id": 502,
+      "family": "裴擒虎",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 18,
+        "wins": 8,
+        "win_rate": 0.444444
+      }
+    },
+    {
+      "hero": "弈星",
+      "hero_id": 197,
+      "family": "弈星",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "狂铁",
+      "hero_id": 503,
+      "family": "狂铁",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 19,
+        "wins": 9,
+        "win_rate": 0.473684
+      }
+    },
+    {
+      "hero": "米莱狄",
+      "hero_id": 504,
+      "family": "米莱狄",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "元歌",
+      "hero_id": 125,
+      "family": "元歌",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 1,
+        "wins": 1,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "孙策",
+      "hero_id": 510,
+      "family": "孙策",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "司马懿",
+      "hero_id": 137,
+      "family": "司马懿",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "盾山",
+      "hero_id": 509,
+      "family": "盾山",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 17,
+        "wins": 10,
+        "win_rate": 0.588235
+      }
+    },
+    {
+      "hero": "伽罗",
+      "hero_id": 508,
+      "family": "伽罗",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "沈梦溪",
+      "hero_id": 312,
+      "family": "沈梦溪",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 30,
+        "wins": 16,
+        "win_rate": 0.533333
+      }
+    },
+    {
+      "hero": "李信",
+      "hero_id": 507,
+      "family": "李信",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "上官婉儿",
+      "hero_id": 513,
+      "family": "上官婉儿",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "嫦娥",
+      "hero_id": 515,
+      "family": "嫦娥",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 6,
+        "wins": 3,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "猪八戒",
+      "hero_id": 511,
+      "family": "猪八戒",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "盘古",
+      "hero_id": 529,
+      "family": "盘古",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "瑶",
+      "hero_id": 505,
+      "family": "瑶",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "云中君",
+      "hero_id": 506,
+      "family": "云中君",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "曜",
+      "hero_id": 522,
+      "family": "曜",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "马超",
+      "hero_id": 518,
+      "family": "马超",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 16,
+        "wins": 8,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "西施",
+      "hero_id": 523,
+      "family": "西施",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 1,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "鲁班大师",
+      "hero_id": 525,
+      "family": "鲁班大师",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 8,
+        "wins": 5,
+        "win_rate": 0.625
+      }
+    },
+    {
+      "hero": "蒙犽",
+      "hero_id": 524,
+      "family": "蒙犽",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "镜",
+      "hero_id": 531,
+      "family": "镜",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 15,
+        "wins": 9,
+        "win_rate": 0.6
+      }
+    },
+    {
+      "hero": "蒙恬",
+      "hero_id": 527,
+      "family": "蒙恬",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 6,
+        "wins": 4,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "阿古朵",
+      "hero_id": 533,
+      "family": "阿古朵",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 5,
+        "wins": 3,
+        "win_rate": 0.6
+      }
+    },
+    {
+      "hero": "夏洛特",
+      "hero_id": 536,
+      "family": "夏洛特",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 29,
+        "wins": 13,
+        "win_rate": 0.448276
+      }
+    },
+    {
+      "hero": "澜",
+      "hero_id": 528,
+      "family": "澜",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "司空震",
+      "hero_id": 537,
+      "family": "司空震",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 14,
+        "wins": 7,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "艾琳",
+      "hero_id": 155,
+      "family": "艾琳",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 18,
+        "wins": 10,
+        "win_rate": 0.555556
+      }
+    },
+    {
+      "hero": "云缨",
+      "hero_id": 538,
+      "family": "云缨",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 5,
+        "wins": 1,
+        "win_rate": 0.2
+      }
+    },
+    {
+      "hero": "金蝉",
+      "hero_id": 540,
+      "family": "金蝉",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "暃",
+      "hero_id": 542,
+      "family": "暃",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "桑启",
+      "hero_id": 534,
+      "family": "桑启",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "戈娅",
+      "hero_id": 548,
+      "family": "戈娅",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 32,
+        "wins": 14,
+        "win_rate": 0.4375
+      }
+    },
+    {
+      "hero": "海月",
+      "hero_id": 521,
+      "family": "海月",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 24,
+        "wins": 16,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "赵怀真",
+      "hero_id": 544,
+      "family": "赵怀真",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 2,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "莱西奥",
+      "hero_id": 545,
+      "family": "莱西奥",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 18,
+        "wins": 9,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "姬小满",
+      "hero_id": 564,
+      "family": "姬小满",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "亚连",
+      "hero_id": 514,
+      "family": "亚连",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "朵莉亚",
+      "hero_id": 159,
+      "family": "朵莉亚",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 7,
+        "wins": 4,
+        "win_rate": 0.571429
+      }
+    },
+    {
+      "hero": "海诺",
+      "hero_id": 563,
+      "family": "海诺",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 1,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "敖隐",
+      "hero_id": 519,
+      "family": "敖隐",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 27,
+        "wins": 14,
+        "win_rate": 0.518519
+      }
+    },
+    {
+      "hero": "大司命",
+      "hero_id": 517,
+      "family": "大司命",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 9,
+        "wins": 4,
+        "win_rate": 0.444444
+      }
+    },
+    {
+      "hero": "元流之子(法师)",
+      "hero_id": 582,
+      "family": "元流之子",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "元流之子(坦克)",
+      "hero_id": 581,
+      "family": "元流之子",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 3,
+        "wins": 2,
+        "win_rate": 0.666667
+      }
+    },
+    {
+      "hero": "少司缘",
+      "hero_id": 577,
+      "family": "少司缘",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 27,
+        "wins": 10,
+        "win_rate": 0.37037
+      }
+    },
+    {
+      "hero": "影",
+      "hero_id": 558,
+      "family": "影",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 2,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "苍",
+      "hero_id": 177,
+      "family": "苍",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 17,
+        "wins": 7,
+        "win_rate": 0.411765
+      }
+    },
+    {
+      "hero": "空空儿",
+      "hero_id": 550,
+      "family": "空空儿",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 2,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "元流之子(射手)",
+      "hero_id": 584,
+      "family": "元流之子",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 15,
+        "wins": 5,
+        "win_rate": 0.333333
+      }
+    },
+    {
+      "hero": "孙权",
+      "hero_id": 151,
+      "family": "孙权",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 2,
+        "win_rate": 1.0
+      }
+    },
+    {
+      "hero": "蚩奼",
+      "hero_id": 172,
+      "family": "蚩奼",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 2,
+        "wins": 0,
+        "win_rate": 0.0
+      }
+    },
+    {
+      "hero": "元流之子(辅助)",
+      "hero_id": 585,
+      "family": "元流之子",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 4,
+        "wins": 2,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "大禹",
+      "hero_id": 188,
+      "family": "大禹",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "元流之子(刺客)",
+      "hero_id": 583,
+      "family": "元流之子",
+      "annual": {
+        "status": "not_listed_unknown",
+        "picks": null,
+        "wins": null,
+        "win_rate": null
+      }
+    },
+    {
+      "hero": "卢雅那",
+      "hero_id": 547,
+      "family": "卢雅那",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 6,
+        "wins": 3,
+        "win_rate": 0.5
+      }
+    },
+    {
+      "hero": "王维",
+      "hero_id": 138,
+      "family": "王维",
+      "annual": {
+        "status": "listed_in_source",
+        "picks": 12,
+        "wins": 7,
+        "win_rate": 0.583333
+      }
+    }
+  ]
+}

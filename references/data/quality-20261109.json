@@ -1,0 +1,41 @@
+{
+  "snapshot_id": "2026-11-09-source-through-2026-11-08",
+  "series": 53,
+  "games": 237,
+  "draft_games": 232,
+  "ultimate_games": 5,
+  "ordinary_pick_slots": 2320,
+  "ordinary_winner_slots": 1160,
+  "ordinary_ban_slots": 2320,
+  "unknown_roles": [
+    {
+      "game_id": "KPL2026S3M2W3D2-G4",
+      "hero": "夏洛特",
+      "side": "red"
+    },
+    {
+      "game_id": "KPL2026S3M2W3D2-G4",
+      "hero": "心魔六耳",
+      "side": "red"
+    }
+  ],
+  "old_220_comparison": "官方蓝红选人、双方Ban、胜方和旧已知分路全部一致",
+  "ultimate_bp_list_pick_counts": [
+    7,
+    6,
+    5,
+    6,
+    9
+  ],
+  "ultimate_pick_source": "官方球员表10人",
+  "series_game_key_unique": true,
+  "source_urls": [
+    "https://prod.comp.smoba.qq.com/leaguesite/matches/open?league_id=20260004"
+  ],
+  "limits": [
+    "比赛服补丁与英雄资格全集未知",
+    "官方巅峰局BP选人不完整，使用官方球员表补齐",
+    "位置冲突不推测",
+    "列表次序不代表BP顺序"
+  ]
+}

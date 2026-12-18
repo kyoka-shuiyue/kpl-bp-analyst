@@ -1,0 +1,38 @@
+{
+  "formula_version": "kpl-bp-annual-coach-v1",
+  "mode": "draft",
+  "game_id": "2026110801-G6",
+  "statistics_snapshot": "2026-11-09-source-through-2026-11-08",
+  "presentation": {
+    "event_name": "2026 KPL 年度总决赛",
+    "match_label": "11 月 8 日淘汰赛 · 第六局 · 赛后统计示例",
+    "header_verdict": "十个位置的年总用人记录",
+    "header_basis": "本例仅演示统计强度汇总；其他维度待本局分析。",
+    "blue_label": "广州TTG",
+    "red_label": "北京WB"
+  },
+  "analysis_sources": [
+    {
+      "title": "腾讯官方第六局记录",
+      "url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_119_1794141996"
+    }
+  ],
+  "blue": {
+    "roles": {
+      "对抗路": "狂铁",
+      "打野": "赵云",
+      "中路": "小乔",
+      "发育路": "莱西奥",
+      "游走": "钟馗"
+    }
+  },
+  "red": {
+    "roles": {
+      "对抗路": "影",
+      "打野": "杨戬",
+      "中路": "西施",
+      "发育路": "公孙离",
+      "游走": "太乙真人"
+    }
+  }
+}

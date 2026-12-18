@@ -1,0 +1,70 @@
+{
+  "retrieved_at": "2026-10-25",
+  "games": 159,
+  "series": 40,
+  "hero_rows": 87,
+  "sum_picks": 1590,
+  "sum_wins": 795,
+  "sum_losses": 795,
+  "sum_bans": 1590,
+  "pick_win_crosscheck_mismatches": [],
+  "stages": {
+    "突围赛": 15,
+    "擂台赛": 143,
+    "附加赛": 1
+  },
+  "zero_duplicate_games": true,
+  "ten_unique_heroes_each_game": true,
+  "role_codes_mapping_crosschecked_against_visible_page": true,
+  "role_issues": [
+    {
+      "game_id": "KPL2026S3M2W3D2-G4",
+      "side": "a",
+      "reported_heroes": [
+        {
+          "name": "心魔六耳",
+          "icon": "549.jpg",
+          "pos": 4
+        },
+        {
+          "name": "夏洛特",
+          "icon": "536.jpg",
+          "pos": 4
+        },
+        {
+          "name": "小乔",
+          "icon": "106.jpg",
+          "pos": 2
+        },
+        {
+          "name": "戈娅",
+          "icon": "548.jpg",
+          "pos": 3
+        },
+        {
+          "name": "钟馗",
+          "icon": "175.jpg",
+          "pos": 5
+        }
+      ],
+      "handling": "重复位置的英雄分路标未知；保留源位置，不改写事实"
+    }
+  ],
+  "all_game_bans_crosschecked": false,
+  "known_mirror_games": 0,
+  "stale_source_excluded": {
+    "url": "https://kpl.jingxialai.com/hero-bp.html?season=KPL2026S3",
+    "games": 155,
+    "generated_at": "2026-10-23T03:12:07+08:00",
+    "reason": "实际只计155局，缺少10-22最后一场4局；不混入159局评分"
+  },
+  "limits": [
+    "比赛服补丁号尚未取得；不得当作商业服版本强度",
+    "未取得159局完整逐局Ban和先后手，BP率保留Liquipedia聚合口径",
+    "A/B队伍不等于红蓝，逐局阵容资料不推断边色",
+    "同源赛程159局与逐局阵容对齐，跨源87英雄P/W逐行相符；不等于逐局Ban已完成交叉验证",
+    "英雄表87行是该赛事源表覆盖，未列英雄不能自动填零或判为不可用",
+    "全局BP英雄池、队伍实力、轮换与选边混杂未校正；赛事表现不等于独立因果强度",
+    "一局源资料把心魔六耳、夏洛特同时标为打野；这两个分路置未知，不影响英雄P/W"
+  ]
+}

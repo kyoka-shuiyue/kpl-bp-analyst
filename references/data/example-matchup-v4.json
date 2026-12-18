@@ -1,0 +1,680 @@
+{
+  "formula_version": "kpl-bp-v4-20261030",
+  "mode": "draft",
+  "example_only": true,
+  "context": "原截图结构演示：队伍/版本未知；职业159局截至10-22，千强为10-29；能力分及对局推演均为条件性分析。",
+  "blue": {
+    "roles": {
+      "对抗路": "司空震",
+      "打野": "杨戬",
+      "中路": "弈星",
+      "发育路": "蒙犽",
+      "游走": "孙膑"
+    },
+    "hero_profiles": {
+      "司空震": {
+        "role": "对抗路",
+        "strength": 7.6333,
+        "damage": 8.5,
+        "tanking": 5.5,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：近身持续输出需要经济和进场时间，承担前排时会消耗输出空间。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 32,
+        "kpl_wins": 17,
+        "peak_lookup": "retrieved",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      },
+      "杨戬": {
+        "role": "打野",
+        "strength": 8.725,
+        "damage": 7,
+        "tanking": 6,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：有近身爆发与恢复路线，但低经济探草和持续承伤需要条件。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 29,
+        "kpl_wins": 16,
+        "peak_lookup": "retrieved",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      },
+      "弈星": {
+        "role": "中路",
+        "strength": 4.2545,
+        "damage": 5.5,
+        "tanking": 2.5,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "peak1000_reference",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：主要提供区域控制和补充伤害，独立正面承伤职责有限。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 4,
+        "kpl_wins": 1,
+        "peak_lookup": "retrieved",
+        "peak_note": "取得10-29千强候选分路筛选参考，P/W未知；不是实际同位置对局统计。"
+      },
+      "蒙犽": {
+        "role": "发育路",
+        "strength": 3.44,
+        "damage": 9,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "peak1000_reference",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：承担主要持续输出，承伤依赖站位与队友支持，不能代替前排。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 1,
+        "kpl_wins": 0,
+        "peak_lookup": "retrieved",
+        "peak_note": "取得10-29千强候选分路筛选参考，P/W未知；不是实际同位置对局统计。"
+      },
+      "孙膑": {
+        "role": "游走",
+        "strength": 6,
+        "damage": 3,
+        "tanking": 2.5,
+        "rating_basis": "analyst",
+        "strength_basis": "mechanism_assumption",
+        "strength_source": "mechanism_assumption",
+        "strength_evidence": "缺本位置可比样本，按职责可行性给暂定机制分；老夫子发育路另有双边位置不确定性。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：输出与正面承伤较弱，价值主要来自队友移动、技能时机与拉扯。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 2,
+        "kpl_wins": 1,
+        "peak_lookup": "unavailable",
+        "peak_note": "已查千强全部分路与本位置筛选，未取得该英雄×本位置有效行；采用明确机制假设，不将缺行视为弱。"
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 6.01056
+        },
+        "evidence": [
+          {
+            "id": "blue-strength",
+            "claim": "五位置基础强度按档案均值计入15分；低样本优先补查千强，无行者保留机制假设，不使用五人原始胜率预测。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 6,
+          "interactions": 7,
+          "cost": 5.5
+        },
+        "evidence": [
+          {
+            "id": "blue-counter",
+            "claim": "弈星的分区可以延迟多名近战跟进，但蒙犽面对分角度切入仍有压力；仅评价对方这套英雄带来的边际交互。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 8.5,
+          "economy": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-synergy",
+            "claim": "孙膑移动支持接蒙犽持续输出，弈星控制后杨戬与司空震跟进；多名输出位同时要经济，队内资源分配有成本。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 4,
+          "damage_coverage": 8.5,
+          "core_safety": 5
+        },
+        "evidence": [
+          {
+            "id": "blue-structure",
+            "claim": "蒙犽和司空震覆盖物法持续输出，但低经济第一前排缺口明显；杨戬承伤会挤压输出，孙膑无法替代硬承伤位。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 5,
+          "reliability": 5.5,
+          "options": 5
+        },
+        "evidence": [
+          {
+            "id": "blue-engage",
+            "claim": "一般先手主要依赖弈星控制与杨戬命中或侧翼接近，缺少低成本多入口的稳定强开；此处不重复评价后续伤害衔接。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 7.5,
+          "duel_safety": 6,
+          "rotation": 7.5
+        },
+        "evidence": [
+          {
+            "id": "blue-sidelane",
+            "claim": "有较好清线与移动转线，但边路单独深带需要防抓视野；团前接线可行，长期在危险边线施压并非无成本。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 7.5,
+          "tower": 8,
+          "siege": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-objectives",
+            "claim": "射手与持续伤害可以打中立资源和塔，但打龙时第一承伤人与站位要明确；只能把安全站位下的目标输出算兑现。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 6.5,
+          "jungle": 5.5,
+          "first_rotation": 6.5
+        },
+        "evidence": [
+          {
+            "id": "blue-lane_jungle",
+            "claim": "发育路可争取处理兵线，但前期中辅的硬控制与野区接入有限，杨戬入侵需要队友先到，不能按单挑能力默认反野成功。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 6.5,
+          "cooldowns": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-timing",
+            "claim": "持续输出需要等级装备同步，关键区域控制与移动技能空窗会改变接战时机，未默认固定分钟就已成型。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 6,
+          "missing_flash": 5,
+          "late_ally": 5.5,
+          "behind": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-recovery",
+            "claim": "先手空掉可选择撤退等第二轮，但核心缺闪或队友迟到会压缩主动路线；落后局清线延长对局仍须有人安全接线。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 6.5,
+          "response": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-opening",
+            "claim": "只评价双方合理决策后的兑现路径：杨戬必须在己方中辅能跟进时接触，孙膑移动支持用于撤退或补人数。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "首轮兵线处理与野区入口尚未明确，双方关键大招未齐。",
+          "own_action": "蒙犽先处理发育路线，中辅支援以不丢安全兵线为条件。",
+          "opponent_response": "红方可中辅先探入口施压，迫使杨戬放弃高风险反野。",
+          "interaction": "杨戬必须在己方中辅能跟进时接触，孙膑移动支持用于撤退或补人数。",
+          "failure": "如果中路线被压住，放弃入侵并交换另一侧资源，不能强行假定先到。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 6,
+          "response": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-first_fight",
+            "claim": "只评价双方合理决策后的兑现路径：孙膑的移动时机与弈星分区要错开使用，避免同时耗光后蒙犽被后续贴近。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "第一轮双方关键大招可用，目标区相邻兵线已处理。",
+          "own_action": "保持蒙犽与前排距离，把弈星控制留给红方第二批跟进者。",
+          "opponent_response": "红方可让哪吒先压核心，再由老夫子与火舞选另一角度接近。",
+          "interaction": "孙膑的移动时机与弈星分区要错开使用，避免同时耗光后蒙犽被后续贴近。",
+          "failure": "若第一控制落空且蒙犽没有安全角度，放弃目标而非用全部位移强追。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 7,
+          "response": 6.5
+        },
+        "evidence": [
+          {
+            "id": "blue-mid_late",
+            "claim": "只评价双方合理决策后的兑现路径：司空震跟进前需确认蒙犽仍有保护，不能所有近战同时离开核心。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "持续输出装备形成，双方围绕带线人与中立资源反复转移。",
+          "own_action": "用清线逼红方露人后再打目标，保留一项控制保护蒙犽输出。",
+          "opponent_response": "红方可通过老夫子边线牵制，阻止蓝方五人舒服集合。",
+          "interaction": "司空震跟进前需确认蒙犽仍有保护，不能所有近战同时离开核心。",
+          "failure": "若边线被迫回防，交换塔或下一轮目标，避免带着坏兵线硬打。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 6.5,
+          "fallback": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-adaptation",
+            "claim": "只评价双方合理决策后的兑现路径：蓝方将区域控制用于阻断跟进，短暂撤退后再判断能否接第二轮。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "蓝方第一轮阵地被切散，或主要输出位缺少召唤师技能。",
+          "own_action": "把输出阵地后移，优先接线等待红方关键控制进入空窗。",
+          "opponent_response": "红方可逼退后拿塔拿龙，不必继续追击进高风险区域。",
+          "interaction": "蓝方将区域控制用于阻断跟进，短暂撤退后再判断能否接第二轮。",
+          "failure": "若对手控制持续可用，就清线换时间；不把移动加速当作能解除一切限制。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "孙膑",
+          "蒙犽"
+        ],
+        "score": 8,
+        "level": "强",
+        "chain": "移动支持创造持续输出时间，再以安全距离保持第二轮技能。",
+        "counterplay": "对手可分角度切入，迫使移动技能用于逃生而不是追击。"
+      },
+      {
+        "heroes": [
+          "弈星",
+          "杨戬",
+          "司空震"
+        ],
+        "score": 7.5,
+        "level": "强",
+        "chain": "区域控制限制通路后近战从可跟进方向补伤害形成三人链。",
+        "counterplay": "对手可等区域技能结束或先分散站位，切断控制与后续距离。"
+      }
+    ]
+  },
+  "red": {
+    "roles": {
+      "对抗路": "夏洛特",
+      "打野": "哪吒",
+      "中路": "不知火舞",
+      "发育路": "老夫子",
+      "游走": "鲁班大师"
+    },
+    "hero_profiles": {
+      "夏洛特": {
+        "role": "对抗路",
+        "strength": 6.9333,
+        "damage": 7.5,
+        "tanking": 6.5,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：近身持续作战与减伤窗口承担第二前排，但接近和经济均有要求。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 51,
+        "kpl_wins": 21,
+        "peak_lookup": "retrieved",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      },
+      "哪吒": {
+        "role": "打野",
+        "strength": 8.5,
+        "damage": 7,
+        "tanking": 7,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：可远端进场施压与分担承伤，持续承伤和脱离均受进场角度影响。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 16,
+        "kpl_wins": 10,
+        "peak_lookup": "unavailable",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      },
+      "不知火舞": {
+        "role": "中路",
+        "strength": 5.6333,
+        "damage": 8.5,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：侧翼爆发和控制威胁较高，无法长期承担正面探草与承伤。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 26,
+        "kpl_wins": 11,
+        "peak_lookup": "retrieved",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      },
+      "老夫子": {
+        "role": "发育路",
+        "strength": 5.5,
+        "damage": 7.5,
+        "tanking": 7,
+        "rating_basis": "analyst",
+        "strength_basis": "mechanism_assumption",
+        "strength_source": "mechanism_assumption",
+        "strength_evidence": "缺本位置可比样本，按职责可行性给暂定机制分；老夫子发育路另有双边位置不确定性。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：长时间近身输出与防御窗口可分担前排，不能把所有技能时段都视为免伤。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 0,
+        "kpl_wins": null,
+        "peak_lookup": "unavailable",
+        "peak_note": "已查千强全部分路与本位置筛选，未取得该英雄×本位置有效行；采用明确机制假设，不将缺行视为弱。"
+      },
+      "鲁班大师": {
+        "role": "游走",
+        "strength": 8.14,
+        "damage": 2.5,
+        "tanking": 7,
+        "rating_basis": "analyst",
+        "strength_basis": "rule_index",
+        "strength_source": "kpl_role",
+        "strength_evidence": "基础分按v4固定规则指数重算；职业同位置样本与BP总体热度分列，未额外添加对手克制。",
+        "capability_evidence": "人工机制量表，未由场均伤害直接换算：低经济承担接近、视野与保护职责，输出主要依靠队友兑现。",
+        "data_scope": "职业截至2026-10-22、159局；千强网页标2026-10-29；比赛服补丁和本图版本未知。",
+        "kpl_role_games": 20,
+        "kpl_wins": 11,
+        "peak_lookup": "retrieved",
+        "peak_note": "该位置至少5场，优先职业资料；千强非替代主样本。"
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 6.94132
+        },
+        "evidence": [
+          {
+            "id": "red-strength",
+            "claim": "五位置基础强度按档案均值计入15分；低样本优先补查千强，无行者保留机制假设，不使用五人原始胜率预测。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 8.5,
+          "interactions": 8,
+          "cost": 6
+        },
+        "evidence": [
+          {
+            "id": "red-counter",
+            "claim": "老夫子留人后哪吒与火舞可从不同方向威胁蒙犽，强迫蓝方分配保护；成本是接近、命中和多人关键技能同步。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 8.5,
+          "economy": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-synergy",
+            "claim": "鲁班大师提供接近或回撤支点，老夫子留人接哪吒火舞跟进，夏洛特补持续近身作战；多名近战需要明确进退分工。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 7.5,
+          "damage_coverage": 5.5,
+          "core_safety": 6
+        },
+        "evidence": [
+          {
+            "id": "red-structure",
+            "claim": "多名战士可分担承伤，火舞提供法术爆发，但无射手使安全持续远程输出和拆塔受限；保护与开团也会争用同一技能。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 8,
+          "reliability": 7.5,
+          "options": 8.5
+        },
+        "evidence": [
+          {
+            "id": "red-engage",
+            "claim": "鲁班大师、老夫子及火舞提供多个起手入口，哪吒可接远端战场；只评先手可达性，命中后的队友动作另归联动。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 6.5,
+          "duel_safety": 8.5,
+          "rotation": 7
+        },
+        "evidence": [
+          {
+            "id": "red-sidelane",
+            "claim": "老夫子长线威胁与哪吒远端支援形成调度路线，但危险兵线的远程快速清理方式少，必须提前布置兵线。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 7.5,
+          "tower": 5.5,
+          "siege": 4
+        },
+        "evidence": [
+          {
+            "id": "red-objectives",
+            "claim": "近战持续伤害可打资源，但远程僵持拆塔和攻坚条件较差，更依赖抓人后兵线到位，不能把击杀自动算成推塔成功。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 6,
+          "jungle": 7,
+          "first_rotation": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-lane_jungle",
+            "claim": "老夫子发育路需要承受远程消耗，火舞处理首轮兵线也有条件；中辅抓人威胁可以转人数，不能默认三路线权同时占优。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 7,
+          "cooldowns": 6
+        },
+        "evidence": [
+          {
+            "id": "red-timing",
+            "claim": "中期关键技能齐备时路线较完整，前期双边抗压与后期接近阵地都有代价，多人大招必须留出共同接战窗口。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 5.5,
+          "missing_flash": 7,
+          "late_ally": 5.5,
+          "behind": 5
+        },
+        "evidence": [
+          {
+            "id": "red-recovery",
+            "claim": "首轮先手空掉时多人大招空窗影响明显，缺闪仍有其他起手；队友迟到与落后时，依靠同步近身的路线会减少。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 6,
+          "response": 6.5
+        },
+        "evidence": [
+          {
+            "id": "red-opening",
+            "claim": "只评价双方合理决策后的兑现路径：鲁班大师先探可控入口，火舞支援要先保证兵线不持续丢失。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "老夫子发育路抗压，双方尚未形成完整多人连招。",
+          "own_action": "以中辅威胁野区接入为主，避免发育路为争强行换血丢线。",
+          "opponent_response": "蓝方可用蒙犽清线牵制，迫使红方游走回防发育路。",
+          "interaction": "鲁班大师先探可控入口，火舞支援要先保证兵线不持续丢失。",
+          "failure": "若老夫子被压住，先守线和换野区资源，不能默认全队都能先动。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 7.5,
+          "response": 7
+        },
+        "evidence": [
+          {
+            "id": "red-first_fight",
+            "claim": "只评价双方合理决策后的兑现路径：哪吒进入时机要和留人、火舞的后续接近错开又能衔接，避免一起被分区。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "关键大招齐备且边线不会立即掉塔，具备两侧进场空间。",
+          "own_action": "先逼出蓝方阵地控制，再由另一角度留蒙犽或切断其输出路线。",
+          "opponent_response": "蓝方可留弈星控制封第二批进场，孙膑支持撤退等待大招空窗。",
+          "interaction": "哪吒进入时机要和留人、火舞的后续接近错开又能衔接，避免一起被分区。",
+          "failure": "若蓝方撤退保住阵型，就拿目标收益，不为了强杀把所有控制交空。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 6.5,
+          "response": 6
+        },
+        "evidence": [
+          {
+            "id": "red-mid_late",
+            "claim": "只评价双方合理决策后的兑现路径：火舞与大师避免同时离开正面，让边线牵制形成实际交换而非空跑。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "塔与兵线开始限制活动空间，蓝方射手输出逐步完整。",
+          "own_action": "用老夫子边线威胁制造人数分散，再选择哪吒远端支援的战场。",
+          "opponent_response": "蓝方可以快速清线后抱团控龙，迫使红方在不理想位置接团。",
+          "interaction": "火舞与大师避免同时离开正面，让边线牵制形成实际交换而非空跑。",
+          "failure": "若迟迟找不到侧翼，就先处理兵线，不能五个近战长时间正面磨塔。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 7,
+          "fallback": 6
+        },
+        "evidence": [
+          {
+            "id": "red-adaptation",
+            "claim": "只评价双方合理决策后的兑现路径：大师的保护支点留给进场失败者，不与所有起手同时耗尽。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "红方第一起手空掉，或蓝方始终保留区域控制不先交。",
+          "own_action": "改为压视野与逼退拿资源，等兵线牵制迫使蓝方先动。",
+          "opponent_response": "蓝方可主动清线并保持输出核心靠后，减少单人落位机会。",
+          "interaction": "大师的保护支点留给进场失败者，不与所有起手同时耗尽。",
+          "failure": "若多人大招空窗，就收缩交换等待，避免无射手阵容在敌塔前持续消耗。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "鲁班大师",
+          "老夫子"
+        ],
+        "score": 8,
+        "level": "强",
+        "chain": "接近支点帮助老夫子留住目标，再决定跟进还是保护撤退。",
+        "counterplay": "对手可保留反手控制并拉开距离，使留人前置条件落空。"
+      },
+      {
+        "heroes": [
+          "老夫子",
+          "哪吒",
+          "不知火舞"
+        ],
+        "score": 8,
+        "level": "强",
+        "chain": "留人明确目标后远端与侧翼先后进入，分担对手保护压力。",
+        "counterplay": "对手可用分区阻断第二批进场，也可以先撤不接第一轮。"
+      }
+    ]
+  }
+}

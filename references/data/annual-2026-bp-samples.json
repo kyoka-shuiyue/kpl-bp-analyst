@@ -1,0 +1,339 @@
+{
+  "event": "2026 KPL年度总决赛（战报选取样本）",
+  "retrieved_at": "2026-10-11",
+  "coverage_complete": false,
+  "expected_games": 87,
+  "coverage_evidence_url": null,
+  "sample_selection": "两场可读战报的完整十英雄小局；不是随机样本或全赛事逐局BP",
+  "result_cross_check_urls": [
+    "https://m.zhibo8.com/news/web/other/2026-10-03/match2304294vnative.htm",
+    "https://m.zhibo8.com/news/web/other/2026-10-05/match2304307vnative.htm"
+  ],
+  "games": [
+    {
+      "game_id": "2026-10-03-WB-LGD-G1",
+      "series_id": "2026-10-03-WB-LGD",
+      "game_number": 1,
+      "date": "2026-10-03",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "blue",
+      "source_url": "https://bbs.hupu.com/642736992.html",
+      "blue": {
+        "team": "北京WB",
+        "picks": [
+          "曹操",
+          "铠",
+          "海月",
+          "苍",
+          "少司缘"
+        ],
+        "bans": [
+          "钟馗",
+          "武则天",
+          "后羿",
+          "姜子牙",
+          "敖隐"
+        ]
+      },
+      "red": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "夏洛特",
+          "赵云",
+          "安琪拉",
+          "元流之子(射手)",
+          "张飞"
+        ],
+        "bans": [
+          "鲁班大师",
+          "盾山",
+          "大司命",
+          "司空震",
+          "蒙恬"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "阵容文字列序不代表实际选取顺序；赛事服版本未核实"
+      ]
+    },
+    {
+      "game_id": "2026-10-03-WB-LGD-G2",
+      "series_id": "2026-10-03-WB-LGD",
+      "game_number": 2,
+      "date": "2026-10-03",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "blue",
+      "source_url": "https://bbs.hupu.com/642736992.html",
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "曹操",
+          "杨戬",
+          "海月",
+          "敖隐",
+          "苏烈"
+        ],
+        "bans": null,
+        "source_original_bans": [
+          "赵云",
+          "钟馗",
+          "女娲",
+          "沈梦溪",
+          "狂徒"
+        ]
+      },
+      "red": {
+        "team": "北京WB",
+        "picks": [
+          "芈月",
+          "马超",
+          "西施",
+          "卢雅那",
+          "张飞"
+        ],
+        "bans": [
+          "鲁班大师",
+          "盾山",
+          "关羽",
+          "裴擒虎",
+          "镜"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "蓝方Ban原文：赵云、钟馗、女娲、沈梦溪、狂徒；最后一项不在官方英雄目录，整侧Ban标未知，不猜狂铁",
+        "卢雅娜按官方目录规范为卢雅那；列序不代表选取顺序"
+      ]
+    },
+    {
+      "game_id": "2026-10-03-WB-LGD-G3",
+      "series_id": "2026-10-03-WB-LGD",
+      "game_number": 3,
+      "date": "2026-10-03",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "blue",
+      "source_url": "https://bbs.hupu.com/642736992.html",
+      "blue": {
+        "team": "北京WB",
+        "picks": [
+          "关羽",
+          "阿古朵",
+          "嫦娥",
+          "戈娅",
+          "苏烈"
+        ],
+        "bans": [
+          "武则天",
+          "钟馗",
+          "哪吒",
+          "镜",
+          "马超"
+        ]
+      },
+      "red": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "司空震",
+          "铠",
+          "不知火舞",
+          "苍",
+          "太乙真人"
+        ],
+        "bans": [
+          "鲁班大师",
+          "盾山",
+          "裴擒虎",
+          "女娲",
+          "大司命"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "原文阿骨朵规范为官方阿古朵；列序不代表选取顺序"
+      ]
+    },
+    {
+      "game_id": "2026-10-03-WB-LGD-G4",
+      "series_id": "2026-10-03-WB-LGD",
+      "game_number": 4,
+      "date": "2026-10-03",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "red",
+      "source_url": "https://bbs.hupu.com/642736992.html",
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "关羽",
+          "镜",
+          "海诺",
+          "戈娅",
+          "牛魔"
+        ],
+        "bans": [
+          "敖隐",
+          "钟馗",
+          "司空震",
+          "夏洛特",
+          "影"
+        ]
+      },
+      "red": {
+        "team": "北京WB",
+        "picks": [
+          "蒙恬",
+          "哪吒",
+          "沈梦溪",
+          "莱西奥",
+          "墨子"
+        ],
+        "bans": [
+          "鲁班大师",
+          "盾山",
+          "少司缘",
+          "张良",
+          "武则天"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "阵容文字列序不代表实际选取顺序；赛事服版本未核实"
+      ]
+    },
+    {
+      "game_id": "2026-10-05-JDG-LGD-G2",
+      "series_id": "2026-10-05-JDG-LGD",
+      "game_number": 2,
+      "date": "2026-10-05",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "red",
+      "source_url": "https://bbs.hupu.com/642773327.html",
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "曹操",
+          "猪八戒",
+          "安琪拉",
+          "艾琳",
+          "盾山"
+        ],
+        "bans": [
+          "张飞",
+          "沈梦溪",
+          "镜",
+          "哪吒",
+          "赵云"
+        ]
+      },
+      "red": {
+        "team": "北京JDG",
+        "picks": [
+          "白起",
+          "心魔六耳",
+          "小乔",
+          "敖隐",
+          "钟馗"
+        ],
+        "bans": [
+          "鲁班大师",
+          "关羽",
+          "蒙恬",
+          "马超",
+          "杨戬"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "原文六耳规范为官方心魔六耳；独立G2战报https://bbs.hupu.com/642772976.html；列序不代表选取顺序"
+      ]
+    },
+    {
+      "game_id": "2026-10-05-JDG-LGD-G3",
+      "series_id": "2026-10-05-JDG-LGD",
+      "game_number": 3,
+      "date": "2026-10-05",
+      "stage": "擂台赛",
+      "patch": null,
+      "mode": "draft",
+      "winner": "red",
+      "source_url": "https://bbs.hupu.com/642773327.html",
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "关羽",
+          "橘右京",
+          "王维",
+          "戈娅",
+          "少司缘"
+        ],
+        "bans": [
+          "盾山",
+          "张飞",
+          "孙权",
+          "不知火舞",
+          "蚩奼"
+        ]
+      },
+      "red": {
+        "team": "北京JDG",
+        "picks": [
+          "夏洛特",
+          "哪吒",
+          "沈梦溪",
+          "莱西奥",
+          "苏烈"
+        ],
+        "bans": [
+          "鲁班大师",
+          "海月",
+          "大司命",
+          "裴擒虎",
+          "赵云"
+        ]
+      },
+      "pick_order": null,
+      "notes": [
+        "原文蚩姹按官方目录字形规范为蚩奼；列序不代表选取顺序"
+      ]
+    }
+  ],
+  "incomplete_games_excluded": [
+    {
+      "game_id": "2026-10-05-JDG-LGD-G1",
+      "date": "2026-10-05",
+      "winner": "blue",
+      "source_url": "https://bbs.hupu.com/642773327.html",
+      "blue": {
+        "team": "北京JDG",
+        "picks": [
+          "曹操",
+          "铠",
+          "海月",
+          "百里守约",
+          "少司缘"
+        ]
+      },
+      "red": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "夏洛特",
+          null,
+          "武则天",
+          "元流之子(射手)",
+          "张飞"
+        ]
+      },
+      "exclusion_reason": "红方打野英雄文字缺失，只有选手断雨；未凭记忆或比分补猜"
+    }
+  ]
+}

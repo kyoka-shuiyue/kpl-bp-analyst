@@ -1,0 +1,691 @@
+{
+  "formula_version": "kpl-bp-v4-20261030",
+  "mode": "draft",
+  "presentation": {
+    "title": "双方阵容 · 六维分析",
+    "subtitle": "历史阵容样例 · 年总数据参考",
+    "verdict": "红方结构略优，蓝方更需要前段兑现",
+    "takeaway": "红方前排与保护分工更完整；蓝方可以用前期节奏和海月隔离打开局面。",
+    "blue_route": "争前段线权，戈娅先限制区域；海月拆开保护分工，狂铁、杨戬分批跟进。",
+    "red_route": "先稳住野区入口；张飞保留反手，曹操第二轮进入，让苍持续输出。",
+    "key_duel": "海月隔离期间，蓝方能否保住外场；张飞与赵云能否兼顾先手和保护苍。",
+    "scope": "完整系列统计截至10月29日；10月30日系列进行中，未并入主榜。",
+    "role_note": "按常规五路推断，队伍、选手与比赛服版本未提供。",
+    "capability_note": "输出/承伤沿用本次测试表的人工机制估分，不是职业实测伤害。"
+  },
+  "blue": {
+    "roles": {
+      "对抗路": "狂铁",
+      "打野": "杨戬",
+      "中路": "海月",
+      "发育路": "戈娅",
+      "游走": "少司缘"
+    },
+    "hero_profiles": {
+      "狂铁": {
+        "role": "对抗路",
+        "strength": 8.0,
+        "damage": 7.5,
+        "tanking": 7,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：近身爆发与护盾窗口可分担第一轮承伤，持续顶前排受能量与技能周期限制。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 42,
+        "kpl_wins": 22
+      },
+      "杨戬": {
+        "role": "打野",
+        "strength": 8.5647,
+        "damage": 7.5,
+        "tanking": 6.5,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：命中后的跟进与恢复支持小规模作战，承伤与输出仍依赖接近及资源。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 31,
+        "kpl_wins": 17
+      },
+      "海月": {
+        "role": "中路",
+        "strength": 9.7333,
+        "damage": 8,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：提供法术输出和单目标隔离；进入独立战场后，外场少一名输出与控制者。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 47,
+        "kpl_wins": 32
+      },
+      "戈娅": {
+        "role": "发育路",
+        "strength": 7.7818,
+        "damage": 9,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：承担主要持续物理输出和区域限制，安全输出依赖走位与队友留出空间。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 58,
+        "kpl_wins": 30
+      },
+      "少司缘": {
+        "role": "游走",
+        "strength": 6.2,
+        "damage": 4,
+        "tanking": 4,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：承担队友支援、控制与回复时机，不能因有恢复就视为稳定第一前排。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 53,
+        "kpl_wins": 25
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 8.05596
+        },
+        "evidence": [
+          {
+            "id": "blue-strength",
+            "claim": "五位英雄在当前主分路的职业参考指数按均值计入，仅贡献阵容强度15分。",
+            "status": "verified"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 7.5,
+          "interactions": 7.5,
+          "cost": 6
+        },
+        "evidence": [
+          {
+            "id": "blue-counter",
+            "claim": "海月的隔离可以改变红方前排与保护分工，戈娅区域限制可压缩其跟进路线；目标选择和外场存活是代价。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 8,
+          "economy": 7.5
+        },
+        "evidence": [
+          {
+            "id": "blue-synergy",
+            "claim": "戈娅限制区域后狂铁与杨戬跟进，少司缘提供支援时机，海月分割关键目标；需提前明确谁留在外场保护射手。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 6.3,
+          "damage_coverage": 8,
+          "core_safety": 6.5
+        },
+        "evidence": [
+          {
+            "id": "blue-structure",
+            "claim": "物法输出与持续伤害较完整，但狂铁和杨戬同时顶前会挤压输出职责，缺独立低经济硬前排。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 7,
+          "reliability": 6.8,
+          "options": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-engage",
+            "claim": "有海月目标牵引、杨戬命中跟进与狂铁接近的先手入口，稳定性仍受距离和关键技能命中影响。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 7.5,
+          "duel_safety": 7.2,
+          "rotation": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-sidelane",
+            "claim": "狂铁可处理边线，海月与戈娅能清线转移；深带时仍需视野，不能把能清线等同安全单带。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 8,
+          "tower": 8,
+          "siege": 7.3
+        },
+        "evidence": [
+          {
+            "id": "blue-objectives",
+            "claim": "戈娅具备目标持续输出，抓到减员后可转塔龙；海月进入独立战场时必须有人稳定承担外场目标压力。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 7.8,
+          "jungle": 7.5,
+          "first_rotation": 8
+        },
+        "evidence": [
+          {
+            "id": "blue-lane_jungle",
+            "claim": "狂铁与中野辅有争前段节奏的路线，杨戬接触野区必须与队友线权和先到人数匹配，不能默认单独入侵成功。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 7.5,
+          "cooldowns": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-timing",
+            "claim": "前段作战能力与戈娅成长可衔接，但多人近身技能和海月隔离窗口需要轮换，不能一轮全部交空。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 6.8,
+          "missing_flash": 6.5,
+          "late_ally": 6.5,
+          "behind": 6.3
+        },
+        "evidence": [
+          {
+            "id": "blue-recovery",
+            "claim": "第一起手空掉仍可清线重组，但核心缺闪或一人迟到时前排不足更明显，落后后接近阵地的成本会上升。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 7.8,
+          "response": 7.5
+        },
+        "evidence": [
+          {
+            "id": "blue-opening",
+            "claim": "根据双方合理行动评价兑现路径：杨戬需要标记或队友先控，海月处理兵线后才有稳定支援时间。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "首轮兵线与野区入口信息尚未完全建立，关键装备未形成。",
+          "own_action": "以狂铁与杨戬的小规模作战争先到，少司缘跟随可安全接触的一侧。",
+          "opponent_response": "红方可放弃危险入口，由张飞协助赵云保野区，避免盲接前期强点。",
+          "interaction": "杨戬需要标记或队友先控，海月处理兵线后才有稳定支援时间。",
+          "failure": "若红方先收缩，转为控线换资源，不为追一个目标打乱戈娅发育。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 7,
+          "response": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-first_fight",
+            "claim": "根据双方合理行动评价兑现路径：海月离开外场后，狂铁与杨戬不能同时远追，至少一人维持戈娅输出空间。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "双方关键大招齐备，目标区附近兵线已处理。",
+          "own_action": "戈娅先限制跟进区域，海月判断隔离保护位还是承伤位，近战分批进入。",
+          "opponent_response": "红方可留张飞反手，苍保持距离，赵云从另一角度威胁戈娅。",
+          "interaction": "海月离开外场后，狂铁与杨戬不能同时远追，至少一人维持戈娅输出空间。",
+          "failure": "若隔离未形成外场人数收益，先撤出控制覆盖，不把海月大招等同必然单杀。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 7.3,
+          "response": 7
+        },
+        "evidence": [
+          {
+            "id": "blue-mid_late",
+            "claim": "根据双方合理行动评价兑现路径：蓝方关键在隔离期间外场不先被开，戈娅与少司缘的支援节奏要同步。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "射手装备逐步形成，双方围绕边线与目标区拉扯。",
+          "own_action": "先用兵线让红方前排露位，再寻找海月能改变分工的目标。",
+          "opponent_response": "红方可以曹操接边线，保持张飞与苍同行，减少落单机会。",
+          "interaction": "蓝方关键在隔离期间外场不先被开，戈娅与少司缘的支援节奏要同步。",
+          "failure": "若无法接近关键目标，就清线换下一轮，不让近战在无视野区域反复先掉。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 7,
+          "fallback": 6.8
+        },
+        "evidence": [
+          {
+            "id": "blue-adaptation",
+            "claim": "根据双方合理行动评价兑现路径：少司缘的支援时机与戈娅移动输出维持第二轮，避免同时耗尽技能。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "第一轮起手落空或戈娅缺少保命技能，原计划无法直接推进。",
+          "own_action": "把海月用于威胁分工而非每次强拉，近战先保护安全输出距离。",
+          "opponent_response": "红方可逼退后直接换资源，不一定继续追击。",
+          "interaction": "少司缘的支援时机与戈娅移动输出维持第二轮，避免同时耗尽技能。",
+          "failure": "若仍缺前排接触条件，优先守线等待，不能用有回复掩盖承伤缺口。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "戈娅",
+          "狂铁",
+          "杨戬"
+        ],
+        "score": 8,
+        "level": "强",
+        "chain": "区域限制给近战分批接近的窗口，命中后再跟进持续伤害。",
+        "counterplay": "对方可用反手控制和站位拉开，迫使第一轮接近落空。"
+      },
+      {
+        "heroes": [
+          "海月",
+          "戈娅",
+          "少司缘"
+        ],
+        "score": 7.5,
+        "level": "强",
+        "chain": "海月改变保护分工时，戈娅与少司缘维持外场输出与支援。",
+        "counterplay": "对方可先威胁外场，使隔离没有转化为外场人数收益。"
+      }
+    ]
+  },
+  "red": {
+    "roles": {
+      "对抗路": "曹操",
+      "打野": "赵云",
+      "中路": "武则天",
+      "发育路": "苍",
+      "游走": "张飞"
+    },
+    "hero_profiles": {
+      "曹操": {
+        "role": "对抗路",
+        "strength": 9.5333,
+        "damage": 8,
+        "tanking": 8,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：近身持续输出和恢复可承担边线作战及第二前排，但不等于免受集火。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 60,
+        "kpl_wins": 38
+      },
+      "赵云": {
+        "role": "打野",
+        "strength": 9.5765,
+        "damage": 7.5,
+        "tanking": 7,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：突进控制与承伤窗口可发起团战，需要保留进场角度和队友跟进距离。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 57,
+        "kpl_wins": 33
+      },
+      "武则天": {
+        "role": "中路",
+        "strength": 5.7833,
+        "damage": 7.5,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：提供远程法术输出和控制覆盖，自身不能承担持续正面承伤。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 31,
+        "kpl_wins": 14
+      },
+      "苍": {
+        "role": "发育路",
+        "strength": 7.6727,
+        "damage": 9,
+        "tanking": 3,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：按当前苍的机动与狼魂/陷阱站位理解，承担持续输出；不沿用旧成吉思汗无位移假设。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 30,
+        "kpl_wins": 17
+      },
+      "张飞": {
+        "role": "游走",
+        "strength": 8.8857,
+        "damage": 3,
+        "tanking": 9,
+        "rating_basis": "analyst",
+        "damage_basis": "analyst_mechanism",
+        "tanking_basis": "analyst_mechanism",
+        "strength_source": "kpl_role",
+        "data_date": "2026-10-29",
+        "strength_evidence": "按当前职业同分路参考指数读取，BP与出场/收缩胜率分位的固定公式，不是独立英雄因果强度。",
+        "capability_evidence": "人工机制估分及职责说明：主承伤、视野和保护职责明确，但开团与保核会争用同一轮关键技能。",
+        "data_scope": "年总完整系列截至2026-10-29，普通BP177局，比赛服补丁未知。",
+        "kpl_role_games": 58,
+        "kpl_wins": 33
+      }
+    },
+    "dimensions": {
+      "strength": {
+        "parts": {
+          "role_strength": 8.2903
+        },
+        "evidence": [
+          {
+            "id": "red-strength",
+            "claim": "五位英雄在当前主分路的职业参考指数按均值计入，仅贡献阵容强度15分。",
+            "status": "verified"
+          }
+        ]
+      },
+      "counter": {
+        "parts": {
+          "core_denial": 7,
+          "interactions": 7.5,
+          "cost": 7
+        },
+        "evidence": [
+          {
+            "id": "red-counter",
+            "claim": "张飞反手与武则天控制可以妨碍蓝方近战连续跟进，赵云能威胁输出位；但海月隔离会迫使保护与承伤重新分配。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "synergy": {
+        "parts": {
+          "sequence": 8.3,
+          "economy": 8
+        },
+        "evidence": [
+          {
+            "id": "red-synergy",
+            "claim": "赵云进场后武则天补控制，曹操选择第二轮进入，张飞保护苍或反向开团；必须保留一个保护环节而非全员突进。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "structure": {
+        "parts": {
+          "frontline": 8.5,
+          "damage_coverage": 7.8,
+          "core_safety": 8
+        },
+        "evidence": [
+          {
+            "id": "red-structure",
+            "claim": "张飞主承伤、曹操第二前排与苍持续输出的职责更清楚，武则天补法术覆盖；对隔离与侧翼仍要留保护余量。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "engage": {
+        "parts": {
+          "access": 8,
+          "reliability": 7.8,
+          "options": 8.5
+        },
+        "evidence": [
+          {
+            "id": "red-engage",
+            "claim": "赵云突进、张飞起手或反手、武则天远程控制提供多条入口，能否跟上仍受视野与位置影响。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "sidelane": {
+        "parts": {
+          "clear": 7.5,
+          "duel_safety": 8.2,
+          "rotation": 7
+        },
+        "evidence": [
+          {
+            "id": "red-sidelane",
+            "claim": "曹操提供边线持续作战，阵容可以分人接线后集合；武则天远端支援不等于本体无成本到场。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "objectives": {
+        "parts": {
+          "neutral": 8,
+          "tower": 7.7,
+          "siege": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-objectives",
+            "claim": "前排占位后苍可持续打目标，武则天控制影响对手接近；仍须处理兵线，不能只因坦度更高就默认控龙。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "lane_jungle": {
+        "parts": {
+          "lanes": 7,
+          "jungle": 7,
+          "first_rotation": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-lane_jungle",
+            "claim": "红方需处理狂铁与杨戬的早期接触压力，中辅先到会改善野区接入；前排完整并不代表三路线权领先。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "timing": {
+        "parts": {
+          "coverage": 8,
+          "cooldowns": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-timing",
+            "claim": "曹操持续作战与苍成长提供中后段覆盖，但张飞和赵云关键技能空窗仍需避免被迫连续接战。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "recovery": {
+        "parts": {
+          "miss_open": 7.5,
+          "missing_flash": 7,
+          "late_ally": 7.5,
+          "behind": 7
+        },
+        "evidence": [
+          {
+            "id": "red-recovery",
+            "claim": "先手空后仍有前排、反手与清线选择，缺闪时可收缩阵型；落后时也不能让唯一保护位无视核心独自开团。",
+            "status": "conditional"
+          }
+        ]
+      },
+      "opening": {
+        "parts": {
+          "feasible": 7,
+          "response": 7.2
+        },
+        "evidence": [
+          {
+            "id": "red-opening",
+            "claim": "根据双方合理行动评价兑现路径：张飞需保证武则天能安全处理兵线，再决定与赵云向哪一侧转移。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "蓝方中野辅具备先接触路线，红方还没有完整团战阵型。",
+          "own_action": "张飞帮助守住关键入口，赵云避免脱离中路线单独追击。",
+          "opponent_response": "蓝方可以控线后入侵，迫使红方提前交保护技能。",
+          "interaction": "张飞需保证武则天能安全处理兵线，再决定与赵云向哪一侧转移。",
+          "failure": "若先丢线权，就交换另一侧资源，避免为守每一组野怪连续接小规模战。",
+          "incremental": true
+        }
+      },
+      "first_fight": {
+        "parts": {
+          "feasible": 7.8,
+          "response": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-first_fight",
+            "claim": "根据双方合理行动评价兑现路径：曹操第二轮进入而非与赵云同时脱离后排；苍用机动调整输出位置。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "前排与输出已经到场，双方第一轮关键技能均可用。",
+          "own_action": "赵云寻找侧翼，张飞先保留保护选项，武则天控制覆盖蓝方跟进通路。",
+          "opponent_response": "蓝方可用海月隔离一名前排或保护者，再由戈娅圈定外场区域。",
+          "interaction": "曹操第二轮进入而非与赵云同时脱离后排；苍用机动调整输出位置。",
+          "failure": "如果被隔离后保护不足，就收缩后退，不在人数分工被拆开时强行五人计划。",
+          "incremental": true
+        }
+      },
+      "mid_late": {
+        "parts": {
+          "feasible": 7.6,
+          "response": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-mid_late",
+            "claim": "根据双方合理行动评价兑现路径：张飞关键技能保留给主要威胁，赵云只在武则天与苍能跟上的位置进场。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "苍持续输出形成，边线与目标区都需要分人处理。",
+          "own_action": "用曹操处理边线，其余人保持可互相支援的距离，前排再向目标区推进。",
+          "opponent_response": "蓝方可以用海月威胁让张飞不敢先交技能，逼迫红方拆分阵型。",
+          "interaction": "张飞关键技能保留给主要威胁，赵云只在武则天与苍能跟上的位置进场。",
+          "failure": "若无法同时照顾边线与射手，就先收兵线，不能让前排独自走远。",
+          "incremental": true
+        }
+      },
+      "adaptation": {
+        "parts": {
+          "branch": 7.8,
+          "fallback": 7.5
+        },
+        "evidence": [
+          {
+            "id": "red-adaptation",
+            "claim": "根据双方合理行动评价兑现路径：武则天控制作为撤退或第二轮衔接，苍不为补少量伤害离开保护范围。",
+            "status": "conditional"
+          }
+        ],
+        "scenario": {
+          "trigger": "赵云第一次进场失利或张飞大招已交，蓝方准备再接一轮。",
+          "own_action": "利用剩余前排和控制收缩，等待下一次可协同的技能窗口。",
+          "opponent_response": "蓝方可以追击退路，也可以停手先拿目标，让红方难以续战。",
+          "interaction": "武则天控制作为撤退或第二轮衔接，苍不为补少量伤害离开保护范围。",
+          "failure": "若兵线和状态都不允许回接，就止损交换，不能把恢复能力当作永远可打。",
+          "incremental": true
+        }
+      }
+    },
+    "synergy_links": [
+      {
+        "heroes": [
+          "赵云",
+          "武则天",
+          "曹操"
+        ],
+        "score": 8.3,
+        "level": "强",
+        "chain": "赵云确定接触点后远程控制跟进，曹操第二轮进入续战。",
+        "counterplay": "对方可先后拉开或隔离关键跟进者，切断控制与伤害时点。"
+      },
+      {
+        "heroes": [
+          "张飞",
+          "苍"
+        ],
+        "score": 8,
+        "level": "强",
+        "chain": "前排与保护为苍保留持续输出角度，必要时反手再重组阵型。",
+        "counterplay": "对方可多方向逼迫保护技能，或让张飞承担隔离风险。"
+      }
+    ]
+  }
+}

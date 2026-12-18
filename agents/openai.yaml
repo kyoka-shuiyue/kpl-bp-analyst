@@ -1,0 +1,4 @@
+interface:
+  display_name: "KPL BP 分析师"
+  short_description: "核对赛前分路与个人样本，分析五人 BP、整局及分时胜率，另做年总淘汰赛全量复测"
+  default_prompt: "用 $kpl-bp-analyst 分析这局 BP，按指标70%＋主观30%给整体胜率和三个均势时点的最终胜率，说清双方怎样赢。"

@@ -1,0 +1,1212 @@
+{
+  "retrieved_date": "2026-10-30",
+  "sources": [
+    {
+      "title": "王者荣耀官方英雄资料",
+      "url": "https://pvp.qq.com/web201605/herolist.shtml"
+    },
+    {
+      "title": "KPL官方标志",
+      "url": "https://kpl.qq.com/images/main-logo.png"
+    }
+  ],
+  "heroes": {
+    "狂铁": {
+      "file": "assets/heroes/503.png",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/503/503.jpg",
+      "hero_id": 503,
+      "sha256": "33f0c5aee09475093196b09c8e2eb8e5f9e422bab607733329906a4685306864"
+    },
+    "杨戬": {
+      "file": "assets/heroes/178.png",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/178/178.jpg",
+      "hero_id": 178,
+      "sha256": "34bc5ca7a0ba63e81ee5dbf7b4af9bf4ab28b5971af1e223334dfc5a1c4b0bbc"
+    },
+    "海月": {
+      "file": "assets/heroes/521.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/521/521.jpg",
+      "hero_id": 521,
+      "sha256": "8a7534f8b12cd61b0bd1dfa249998527b21c18970f61d5d014cdbbe0735071b8"
+    },
+    "戈娅": {
+      "file": "assets/heroes/548.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/548/548.jpg",
+      "hero_id": 548,
+      "sha256": "183f6c55b2e188518b6ab5f998c778b3c37eed79bd5f0168ae9c8cde3c70c591"
+    },
+    "少司缘": {
+      "file": "assets/heroes/577.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/577/577.jpg",
+      "hero_id": 577,
+      "sha256": "5222fad9e6b7acf017c2e740717e9171dbdfbfceab5b850c35680ec646bd42ee"
+    },
+    "曹操": {
+      "file": "assets/heroes/128.png",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/128/128.jpg",
+      "hero_id": 128,
+      "sha256": "4f7330e9a803df52a9a1c2261f03df25184ad417348fd933ec06856b8af98a1b"
+    },
+    "赵云": {
+      "file": "assets/heroes/107.png",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/107/107.jpg",
+      "hero_id": 107,
+      "sha256": "483183ce47bdcc602bf08754ae07d6a3f183cfcbdb5fb685693abb5225e379fb"
+    },
+    "武则天": {
+      "file": "assets/heroes/136.png",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/136/136.jpg",
+      "hero_id": 136,
+      "sha256": "4d1713b550206bbcce726a52a1e377df5fc055122e12d23ed2d55d31ba0b05f5"
+    },
+    "苍": {
+      "file": "assets/heroes/177.jpg",
+      "mime": "image/jpeg",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/177/177.jpg",
+      "hero_id": 177,
+      "sha256": "2e64b93774f7b0a4fe6ef869a7a4604cb096813244b8c5e663e9a3d345bb28c4"
+    },
+    "张飞": {
+      "file": "assets/heroes/171.png",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/171/171.jpg",
+      "hero_id": 171,
+      "sha256": "5ac12d9b41a9ed487afb586f01b11e67a8e03fd89b874eda85f25099f68e73d7"
+    },
+    "沈梦溪": {
+      "file": "assets/heroes/312.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/312/312.jpg",
+      "hero_id": 312,
+      "sha256": "f13d5e1b7c168912250430c52aa15e2bdcf37ff88264510c2119344d80f2cf5e"
+    },
+    "项羽": {
+      "file": "assets/heroes/135.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/135/135.jpg",
+      "hero_id": 135,
+      "sha256": "b1676c3b1e35651c6c10a24f809d2b8f16e49e8929433ad9e580bec58eacf2af"
+    },
+    "宫本武藏": {
+      "file": "assets/heroes/130.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/130/130.jpg",
+      "hero_id": 130,
+      "sha256": "ce0bb445e364d94d230435daf7da5976ee72e06000e49d7081c25f91164206e9"
+    },
+    "关羽": {
+      "file": "assets/heroes/140.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/140/140.jpg",
+      "hero_id": 140,
+      "sha256": "8e81da829979278e82146d2e7c6a4da811691e8c8932b5024cd436b3bc3cb4a1"
+    },
+    "大司命": {
+      "file": "assets/heroes/517.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/517/517.jpg",
+      "hero_id": 517,
+      "sha256": "32e16b68ac071336d264d3891b9681695741c939f786a7b70d079738cab08915"
+    },
+    "元流之子·射手": {
+      "file": "assets/heroes/584.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/584/584.jpg",
+      "hero_id": 584,
+      "sha256": "2f4d8b2b1489c6a06f35031f760d1eeca8e142465f056f31ca7bfb3d311f5141"
+    },
+    "嫦娥": {
+      "file": "assets/heroes/515.jpg",
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/515/515.jpg",
+      "hero_id": 515,
+      "sha256": "68dbddddeff29f7f8dd7bb23a832851bd7874f78bf61bfffc037bccd42b854c8"
+    },
+    "廉颇": {
+      "file": "assets/heroes/105.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/105/105.jpg",
+      "hero_id": 105,
+      "sha256": "7be0d515f800f6c134afca232b72b7254bd65679e9597f9af562e748abc75d44"
+    },
+    "小乔": {
+      "file": "assets/heroes/106.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/106/106.jpg",
+      "hero_id": 106,
+      "sha256": "7e6d0df820ce05a8a96e28954d1dca18ab7af8b556ec7c3543d8005cec44f520"
+    },
+    "墨子": {
+      "file": "assets/heroes/108.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/108/108.jpg",
+      "hero_id": 108,
+      "sha256": "98ba992b3d00bc8c343dcb761adf38cfd9b718db7cf3435a3d3d8772abf18dfa"
+    },
+    "妲己": {
+      "file": "assets/heroes/109.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/109/109.jpg",
+      "hero_id": 109,
+      "sha256": "69f1f5def18b1b11fc1ed8e342d46ccf247837c936c7c7fc9b53ab49ba4f3a4d"
+    },
+    "嬴政": {
+      "file": "assets/heroes/110.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/110/110.jpg",
+      "hero_id": 110,
+      "sha256": "33e785c2dce955b518a77bebbdf2747abd71f64ea5c364c21a0815afd7f03e9c"
+    },
+    "孙尚香": {
+      "file": "assets/heroes/111.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/111/111.jpg",
+      "hero_id": 111,
+      "sha256": "17525a5df5ea595566dcd67688919e866bdab1169412204ea25095294014e847"
+    },
+    "鲁班七号": {
+      "file": "assets/heroes/112.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/112/112.jpg",
+      "hero_id": 112,
+      "sha256": "633d4e9507870dca8526d7d71ffdb77c62ce805f78ed167a63a7b4b24dc4d0a1"
+    },
+    "庄周": {
+      "file": "assets/heroes/113.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/113/113.jpg",
+      "hero_id": 113,
+      "sha256": "19af012e184c4c63325e4cf2c8636675d1ec99b59195aa0f64895bb8463a54a9"
+    },
+    "刘禅": {
+      "file": "assets/heroes/114.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/114/114.jpg",
+      "hero_id": 114,
+      "sha256": "d00658bf6d0e03cc71de04b4a923cc37146fea081989ecbc814c037f2400db21"
+    },
+    "高渐离": {
+      "file": "assets/heroes/115.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/115/115.jpg",
+      "hero_id": 115,
+      "sha256": "84b4a2ded7575a86d5a6ca89a4faf7a19da6eb9f9bffb226c95a07263ae5c812"
+    },
+    "阿轲": {
+      "file": "assets/heroes/116.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/116/116.jpg",
+      "hero_id": 116,
+      "sha256": "6600d0c876da0de2b58e4b7c0917788c77f020be443b5b46157b79e41caa6d5f"
+    },
+    "钟无艳": {
+      "file": "assets/heroes/117.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/117/117.jpg",
+      "hero_id": 117,
+      "sha256": "00ad3cf0cc0ab505100a7c5090943994341d26777a2090b1c33e4705f3475cb9"
+    },
+    "孙膑": {
+      "file": "assets/heroes/118.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/118/118.jpg",
+      "hero_id": 118,
+      "sha256": "f70efed0a460aa8c7b96828b597756b21994fc405e1c4965d43aa8140524b06a"
+    },
+    "扁鹊": {
+      "file": "assets/heroes/119.jpg",
+      "mime": "image/jpeg",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/119/119.jpg",
+      "hero_id": 119,
+      "sha256": "2371dc7cadff37fe9f690d1456b8b616e2d97d7d844f9fb177cc3934a10f23a5"
+    },
+    "孙悟空": {
+      "file": "assets/heroes/167.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/167/167.jpg",
+      "hero_id": 167,
+      "sha256": "5822ef74828d1d9146678cd88896742661e6024503dbaf853e3fc8c6f1d51f4e"
+    },
+    "心魔六耳": {
+      "file": "assets/heroes/549.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/549/549.jpg",
+      "hero_id": 549,
+      "sha256": "48c361bd7c86f5774ec3c62ccbf915eb27210fcc7a4caee130eb3257ceb22fb6"
+    },
+    "白起": {
+      "file": "assets/heroes/120.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/120/120.jpg",
+      "hero_id": 120,
+      "sha256": "ba48f74625a251f304e8b1926fa7f508ef1f40c09d4b31a1285cfee62812b80f"
+    },
+    "芈月": {
+      "file": "assets/heroes/121.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/121/121.jpg",
+      "hero_id": 121,
+      "sha256": "bf1d322f94bf432bb4e45d5721c584723bde3cf3671add5b442d17d9656d8c9a"
+    },
+    "吕布": {
+      "file": "assets/heroes/123.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/123/123.jpg",
+      "hero_id": 123,
+      "sha256": "41348dd312e5f552aa517dc9a3a40a13907bfef154c45c40f1e489e54be10a0c"
+    },
+    "周瑜": {
+      "file": "assets/heroes/124.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/124/124.jpg",
+      "hero_id": 124,
+      "sha256": "a01c12109c53ae971471e66be651d755adf73a9b9f56829c1646c704ffa98866"
+    },
+    "夏侯惇": {
+      "file": "assets/heroes/126.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/126/126.jpg",
+      "hero_id": 126,
+      "sha256": "5a2ec9d5e0837fe67d31a739fbbf98d8aa98668a5803b9e295cd9450b769d1c8"
+    },
+    "甄姬": {
+      "file": "assets/heroes/127.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/127/127.jpg",
+      "hero_id": 127,
+      "sha256": "4f1441da85b4c9e6ef82873646ebba1201a9c2c4b9ff4840d6abef0a55828e20"
+    },
+    "典韦": {
+      "file": "assets/heroes/129.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/129/129.jpg",
+      "hero_id": 129,
+      "sha256": "6377b8d23f3fff7b4720b0d275c5d1b2b350b7e55f6d0b183c9f44a038a456e9"
+    },
+    "李白": {
+      "file": "assets/heroes/131.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/131/131.jpg",
+      "hero_id": 131,
+      "sha256": "44ce0ee910f4a076d8766e99523dd16bc95ccdfe993fc90e6373ca446da05fb9"
+    },
+    "马可波罗": {
+      "file": "assets/heroes/132.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/132/132.jpg",
+      "hero_id": 132,
+      "sha256": "3ed3bfc8e73870da2811b05d355a7d467310d177075248e43258e138df05e7b5"
+    },
+    "狄仁杰": {
+      "file": "assets/heroes/133.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/133/133.jpg",
+      "hero_id": 133,
+      "sha256": "e1d7a405112d9dfe20a270b1901ea4e7a6d5d9519a1ea8bef8531d085b415333"
+    },
+    "达摩": {
+      "file": "assets/heroes/134.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/134/134.jpg",
+      "hero_id": 134,
+      "sha256": "ed6b3160ce16017ae30bfaeb68c4fd987e95d8d5cff8b438def4146e26892f2a"
+    },
+    "老夫子": {
+      "file": "assets/heroes/139.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/139/139.jpg",
+      "hero_id": 139,
+      "sha256": "ea59286678a634e3babd342412f0e8ead5b61e6eced4d0f97d214194a811ae16"
+    },
+    "貂蝉": {
+      "file": "assets/heroes/141.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/141/141.jpg",
+      "hero_id": 141,
+      "sha256": "5abd61eed93c2d4691901c8861937113bc0270963937980c418d8813dbb62db5"
+    },
+    "安琪拉": {
+      "file": "assets/heroes/142.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/142/142.jpg",
+      "hero_id": 142,
+      "sha256": "98b8cb341c7628daa2fabec84af6e8dc67425ee932fe90e9ff31a3f9f5dc00e0"
+    },
+    "程咬金": {
+      "file": "assets/heroes/144.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/144/144.jpg",
+      "hero_id": 144,
+      "sha256": "fd06cabfffce158cd44b76aa1215c44cd62edeeaef84c6e156e59909405e489a"
+    },
+    "露娜": {
+      "file": "assets/heroes/146.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/146/146.jpg",
+      "hero_id": 146,
+      "sha256": "b11f3ec6017bb65fb1f0256fc70f66890cc08161d050d907db1538a151e297ab"
+    },
+    "姜子牙": {
+      "file": "assets/heroes/148.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/148/148.jpg",
+      "hero_id": 148,
+      "sha256": "df85bd85d05f25dcfe7febb837f9e6a358e1e839305852f8325cba971b53897e"
+    },
+    "刘邦": {
+      "file": "assets/heroes/149.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/149/149.jpg",
+      "hero_id": 149,
+      "sha256": "f600e2abf23fc70634965d3b26811cf9e25ad553bd4d59b4e4c48467d8f7e83e"
+    },
+    "韩信": {
+      "file": "assets/heroes/150.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/150/150.jpg",
+      "hero_id": 150,
+      "sha256": "0751f21fe419e8180943f2c494256ad078459d41d05ebfdf302106f1f13cf654"
+    },
+    "王昭君": {
+      "file": "assets/heroes/152.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/152/152.jpg",
+      "hero_id": 152,
+      "sha256": "927d4f5208ac7ae7ed21b5f5a0c04ea7a85e45d1382b809031ecbbf0488cd204"
+    },
+    "兰陵王": {
+      "file": "assets/heroes/153.jpg",
+      "mime": "image/jpeg",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/153/153.jpg",
+      "hero_id": 153,
+      "sha256": "fccedfce56d0c8d021b020fb26ca391139419aa751e0ebfa83c72b88fcdaa3b2"
+    },
+    "花木兰": {
+      "file": "assets/heroes/154.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/154/154.jpg",
+      "hero_id": 154,
+      "sha256": "7ccea63ee8b18a117202b400a473457a1618a7a559a48929ea06581027bdbc6c"
+    },
+    "张良": {
+      "file": "assets/heroes/156.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/156/156.jpg",
+      "hero_id": 156,
+      "sha256": "1334fc530a2f45e1a84607d3a85e41a016e3b1fe1ff234a2466fe69fa5289b04"
+    },
+    "不知火舞": {
+      "file": "assets/heroes/157.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/157/157.jpg",
+      "hero_id": 157,
+      "sha256": "f706e2d454f70f00bae5c127bdbfd0d1c75e7ab7fc98311b02902077f4669e7b"
+    },
+    "娜可露露": {
+      "file": "assets/heroes/162.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/162/162.jpg",
+      "hero_id": 162,
+      "sha256": "9f7db2eed2ec982686fe4402cfa87333113efaf15b67c36e0db4d16c4c11a830"
+    },
+    "橘右京": {
+      "file": "assets/heroes/163.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/163/163.jpg",
+      "hero_id": 163,
+      "sha256": "712c09b94f700ae237344aec621c42f787495948670a6ae081b2e5573873341d"
+    },
+    "亚瑟": {
+      "file": "assets/heroes/166.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/166/166.jpg",
+      "hero_id": 166,
+      "sha256": "52c311cbb6f5d0d9dcabd9ef2e68efe372c1d947355b10c43b0a4b9ca2f8f24c"
+    },
+    "牛魔": {
+      "file": "assets/heroes/168.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/168/168.jpg",
+      "hero_id": 168,
+      "sha256": "a058cc8c3aafff77aaedd45503774f0e25ad06c8b3e0789c1649f5b2cfcf37c4"
+    },
+    "后羿": {
+      "file": "assets/heroes/169.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/169/169.jpg",
+      "hero_id": 169,
+      "sha256": "9c9da4f726321d27ddba45c34cb930cdc8269dd459e593ed46f2f059ae3f104e"
+    },
+    "刘备": {
+      "file": "assets/heroes/170.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/170/170.jpg",
+      "hero_id": 170,
+      "sha256": "1c997335b71b2fa8352f50612f37fc5b697ccc23d5f5590ff6b3a1fa07e47079"
+    },
+    "李元芳": {
+      "file": "assets/heroes/173.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/173/173.jpg",
+      "hero_id": 173,
+      "sha256": "884d3740d140be0dbcdea043e65c6202f4add4c288a483b8cce593e9dccdbf44"
+    },
+    "虞姬": {
+      "file": "assets/heroes/174.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/174/174.jpg",
+      "hero_id": 174,
+      "sha256": "56a66ac4ba6a0710672a6b4606ab93ff0310464faec9aaf60cf8429b267bf730"
+    },
+    "钟馗": {
+      "file": "assets/heroes/175.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/175/175.jpg",
+      "hero_id": 175,
+      "sha256": "86a990d68e788ccf0299b987cdefbc9e470142c6fa6f3e11a4cb895262079746"
+    },
+    "雅典娜": {
+      "file": "assets/heroes/183.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/183/183.jpg",
+      "hero_id": 183,
+      "sha256": "2b2899fc8bc1304e4094a30f0e707195eaa90f78ee9f17fb1f670523c0ca7e56"
+    },
+    "蔡文姬": {
+      "file": "assets/heroes/184.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/184/184.jpg",
+      "hero_id": 184,
+      "sha256": "c3fce127b598961a6a88730161564305183217fa09fa701982a533f86ae49a2d"
+    },
+    "太乙真人": {
+      "file": "assets/heroes/186.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/186/186.jpg",
+      "hero_id": 186,
+      "sha256": "d49b0c8bf3901061f6f8b117afd86d6708287d51ac959674cf5cdf0cada93947"
+    },
+    "哪吒": {
+      "file": "assets/heroes/180.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/180/180.jpg",
+      "hero_id": 180,
+      "sha256": "f9378fac7968f279db9d64c0d1ad6de86b69da89d29094e903f5be6f10100c51"
+    },
+    "诸葛亮": {
+      "file": "assets/heroes/190.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/190/190.jpg",
+      "hero_id": 190,
+      "sha256": "227fa82d4ae4e3e9fe42d17fe25ba2ef2cc16d0f886a4453c1ce702fee782beb"
+    },
+    "黄忠": {
+      "file": "assets/heroes/192.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/192/192.jpg",
+      "hero_id": 192,
+      "sha256": "93523d197c7c5c829f3ec7a00464730641fb82ec2b0f74bf7b6928671ab46820"
+    },
+    "大乔": {
+      "file": "assets/heroes/191.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/191/191.jpg",
+      "hero_id": 191,
+      "sha256": "d65ebe1ef169414a95df828a975a877d7289b0b76262600bb3c6cad74145ce58"
+    },
+    "东皇太一": {
+      "file": "assets/heroes/187.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/187/187.jpg",
+      "hero_id": 187,
+      "sha256": "3b65d123ce65cade08704831692bac2c3a0030d7d34925c0cd8f8ed4655e7623"
+    },
+    "干将莫邪": {
+      "file": "assets/heroes/182.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/182/182.jpg",
+      "hero_id": 182,
+      "sha256": "886b3ee75fc9d289be04b2c4d457e413f9845ee5a29759d5133a101da5e970e5"
+    },
+    "鬼谷子": {
+      "file": "assets/heroes/189.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/189/189.jpg",
+      "hero_id": 189,
+      "sha256": "91554fcfc1302d66c610f56f46188312060cd333d0ab8bae3604aeb2e4bc0b95"
+    },
+    "铠": {
+      "file": "assets/heroes/193.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/193/193.jpg",
+      "hero_id": 193,
+      "sha256": "bf3836d32914bd0d849d389a4113d04df168477ceb32be6b2f8e7f7389578191"
+    },
+    "百里守约": {
+      "file": "assets/heroes/196.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/196/196.jpg",
+      "hero_id": 196,
+      "sha256": "922aa70e33adaf0b97a1e31c4c2f58ab1e1c44da071f17739041d835179a2993"
+    },
+    "百里玄策": {
+      "file": "assets/heroes/195.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/195/195.jpg",
+      "hero_id": 195,
+      "sha256": "864dd1c293100ffb71bda3e10dd1156396054659a8300f2e0fde1324fd19c9dd"
+    },
+    "苏烈": {
+      "file": "assets/heroes/194.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/194/194.jpg",
+      "hero_id": 194,
+      "sha256": "fc21e26feafe56377bdd470c7f73319a7a5fcdfdc4602f897b01e622b2206a12"
+    },
+    "梦奇": {
+      "file": "assets/heroes/198.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/198/198.jpg",
+      "hero_id": 198,
+      "sha256": "8b55cf36f4ca29d66e6d389bbbc38f727bdc4517b7245ec797f0fe465832270d"
+    },
+    "女娲": {
+      "file": "assets/heroes/179.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/179/179.jpg",
+      "hero_id": 179,
+      "sha256": "365886cd13d10eef31c2ba2ad13785ebcba0a55f529a75865e4056b4c3355fbc"
+    },
+    "明世隐": {
+      "file": "assets/heroes/501.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/501/501.jpg",
+      "hero_id": 501,
+      "sha256": "a2bec3458851334c9dfee8ab7d7787bfbe4b3bd48e9b10c3d249b372a7086e5c"
+    },
+    "公孙离": {
+      "file": "assets/heroes/199.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/199/199.jpg",
+      "hero_id": 199,
+      "sha256": "c53aa9f37e1a428f0ff13afb112ff116e6152005c9cb99b201719611dbf6324c"
+    },
+    "杨玉环": {
+      "file": "assets/heroes/176.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/176/176.jpg",
+      "hero_id": 176,
+      "sha256": "ec383385c35565d59793f9fbba60a8352aa29974819e2ac7b8ef871094dafbbb"
+    },
+    "裴擒虎": {
+      "file": "assets/heroes/502.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/502/502.jpg",
+      "hero_id": 502,
+      "sha256": "f91891bab348387ea20dff03dd83694e36914b29d6ff13d44684411a6900d186"
+    },
+    "弈星": {
+      "file": "assets/heroes/197.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/197/197.jpg",
+      "hero_id": 197,
+      "sha256": "df31accbd47e49b75a381c9ca737765976ef224a6ca03aea7cc5d65bf57c5807"
+    },
+    "米莱狄": {
+      "file": "assets/heroes/504.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/504/504.jpg",
+      "hero_id": 504,
+      "sha256": "a3ab8fe866255ba1392237ca19c7fb21f64b075b9107276185d2afe2e0256029"
+    },
+    "元歌": {
+      "file": "assets/heroes/125.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/125/125.jpg",
+      "hero_id": 125,
+      "sha256": "fccd62abfaf2b678c3c9419aa6c2d7a195f8ba2f71d9a57c9e152da2b3017642"
+    },
+    "孙策": {
+      "file": "assets/heroes/510.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/510/510.jpg",
+      "hero_id": 510,
+      "sha256": "32c9432dd991c87484c4f1efe4bc4ac421169d86db9e6b24775d57354d32cd76"
+    },
+    "司马懿": {
+      "file": "assets/heroes/137.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/137/137.jpg",
+      "hero_id": 137,
+      "sha256": "e926d95f153f7ca7db2dee8897f12b1eb4edc50642e4d7ff87af7ed4ea5b6dd5"
+    },
+    "盾山": {
+      "file": "assets/heroes/509.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/509/509.jpg",
+      "hero_id": 509,
+      "sha256": "21ef80559269e5467cfef160ae56e18630279d03b07acb11ee64e5ed8443f6bc"
+    },
+    "伽罗": {
+      "file": "assets/heroes/508.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/508/508.jpg",
+      "hero_id": 508,
+      "sha256": "e61dc6bd5ece7d8ed1bfbaf9ab04db9c433e1af802c639f896c4ae19b777154c"
+    },
+    "李信": {
+      "file": "assets/heroes/507.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/507/507.jpg",
+      "hero_id": 507,
+      "sha256": "23bf0e689bc7c5a798292f07650d27d1254a3f8272f155322b48a94ccec73510"
+    },
+    "上官婉儿": {
+      "file": "assets/heroes/513.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/513/513.jpg",
+      "hero_id": 513,
+      "sha256": "032e8c7ca1b45cfc33810e01e77647fc916af82e502fed0589628415568dd230"
+    },
+    "猪八戒": {
+      "file": "assets/heroes/511.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/511/511.jpg",
+      "hero_id": 511,
+      "sha256": "27a37f367499f8a528354fee3f1d3e79cd947ce333c533d35d9d0273aac91248"
+    },
+    "盘古": {
+      "file": "assets/heroes/529.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/529/529.jpg",
+      "hero_id": 529,
+      "sha256": "45a0e983cff02896b9090a5accf28ffcd614de106c529d7bafedda8083b44f7e"
+    },
+    "瑶": {
+      "file": "assets/heroes/505.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/505/505.jpg",
+      "hero_id": 505,
+      "sha256": "de99a49f7435a78c1553b8e7228491228d797acad58717e52d05b0d968509a53"
+    },
+    "云中君": {
+      "file": "assets/heroes/506.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/506/506.jpg",
+      "hero_id": 506,
+      "sha256": "0dfa6f721ca9b8b449bba5722797fcda25b610299f686fb81d7b560a8f96a3b3"
+    },
+    "曜": {
+      "file": "assets/heroes/522.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/522/522.jpg",
+      "hero_id": 522,
+      "sha256": "f78e235bad4127ca0176ad14a703de12cba46afe92fa7dc3033fd93beed8f676"
+    },
+    "马超": {
+      "file": "assets/heroes/518.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/518/518.jpg",
+      "hero_id": 518,
+      "sha256": "edd2a8ccf2aca6298c358e0d57e5a2d7c2becc2ded2212e57faf8e6bf9c6e0d9"
+    },
+    "西施": {
+      "file": "assets/heroes/523.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/523/523.jpg",
+      "hero_id": 523,
+      "sha256": "37894ad7cf2156ab5adb2610dc8f39f73217f47d45aa2460c4d92e9dd17a456a"
+    },
+    "鲁班大师": {
+      "file": "assets/heroes/525.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/525/525.jpg",
+      "hero_id": 525,
+      "sha256": "d34a57e211f0d564103111f218ab63214be2eec98a8f92fe14a32239e020b955"
+    },
+    "蒙犽": {
+      "file": "assets/heroes/524.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/524/524.jpg",
+      "hero_id": 524,
+      "sha256": "993b1c27c0bef26ed5f2b5f05ae340c5430c323936b995117f983c880ec72cc0"
+    },
+    "镜": {
+      "file": "assets/heroes/531.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/531/531.jpg",
+      "hero_id": 531,
+      "sha256": "e5641baa94f552a0221f39dd3012e45e6a97f03d5a321f70beb2a12e3912be5f"
+    },
+    "蒙恬": {
+      "file": "assets/heroes/527.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/527/527.jpg",
+      "hero_id": 527,
+      "sha256": "60db02d1730b4662dcde592195797fb89a780df763c59b2f9a9fa6d4ebbfd6e4"
+    },
+    "阿古朵": {
+      "file": "assets/heroes/533.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/533/533.jpg",
+      "hero_id": 533,
+      "sha256": "80b4aa63cb5cf10f14a9d64bb970023b1d32b2ee9f71a60e6a8d10a7712d012b"
+    },
+    "夏洛特": {
+      "file": "assets/heroes/536.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/536/536.jpg",
+      "hero_id": 536,
+      "sha256": "9cf9cf12039eb866dd48c5eb35a3bd96adbfe0be958b90e633b3bfd1c8ad4778"
+    },
+    "澜": {
+      "file": "assets/heroes/528.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/528/528.jpg",
+      "hero_id": 528,
+      "sha256": "7a9d8cf87d04a2ad30a9a76ccb8d2c463b524068d4682ff5adf5da13b47ccbf5"
+    },
+    "司空震": {
+      "file": "assets/heroes/537.jpg",
+      "mime": "image/png",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/537/537.jpg",
+      "hero_id": 537,
+      "sha256": "107d43870079bd3a952db96f26b1e1f99e5dcc98367fe7670c79ef69e6bd1e3a"
+    },
+    "艾琳": {
+      "file": "assets/heroes/155.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/155/155.jpg",
+      "hero_id": 155,
+      "sha256": "948c9c91e39b3dadac644f5b557f836603fbfd53445d211660a3dc2fe7cef3f2"
+    },
+    "云缨": {
+      "file": "assets/heroes/538.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/538/538.jpg",
+      "hero_id": 538,
+      "sha256": "84c3e8aaaa7f4c2b0fd3922792a64e247e9859863cade58b5da9330e50fc4b09"
+    },
+    "金蝉": {
+      "file": "assets/heroes/540.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/540/540.jpg",
+      "hero_id": 540,
+      "sha256": "237fcdeb4dbb817cc044a2250d909c72745800dae0af07b9822316cf4f404893"
+    },
+    "暃": {
+      "file": "assets/heroes/542.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/542/542.jpg",
+      "hero_id": 542,
+      "sha256": "f5468772395e0c35876e62f5d044a17943ef09334ca7af2b9d61a41b5d65d8db"
+    },
+    "桑启": {
+      "file": "assets/heroes/534.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/534/534.jpg",
+      "hero_id": 534,
+      "sha256": "e1e248d94343ed42d24de6fc5a6a73990d17d335078cf0ec499799e688badfe2"
+    },
+    "赵怀真": {
+      "file": "assets/heroes/544.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/544/544.jpg",
+      "hero_id": 544,
+      "sha256": "eacd7020144aa38e24ff8ddb5834f9f2755adb27dedad8f66c4f8bfde811618c"
+    },
+    "莱西奥": {
+      "file": "assets/heroes/545.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/545/545.jpg",
+      "hero_id": 545,
+      "sha256": "a441d5bec08cc1238e674e845009066c3dd551cf0a50fd725af5455b0b8393ba"
+    },
+    "姬小满": {
+      "file": "assets/heroes/564.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/564/564.jpg",
+      "hero_id": 564,
+      "sha256": "8abf02dcf5b7a0668703185382878aacc1bf943ba5b1a381e9a970c0220ebf99"
+    },
+    "亚连": {
+      "file": "assets/heroes/514.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/514/514.jpg",
+      "hero_id": 514,
+      "sha256": "f7e1b54afd863a3c29ffb4ac75f4248b4e2aabb2957ff79067e8425a51023dab"
+    },
+    "朵莉亚": {
+      "file": "assets/heroes/159.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/159/159.jpg",
+      "hero_id": 159,
+      "sha256": "977bb6f012140bd9e046efe6ec3fb767213fd134be9cb3f71438119de08bd0e0"
+    },
+    "海诺": {
+      "file": "assets/heroes/563.jpg",
+      "mime": "image/png",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/563/563.jpg",
+      "hero_id": 563,
+      "sha256": "94d32258c2917714b992c62f2424fa19b2ad0e1f566ed80e57bfa096cfc5af00"
+    },
+    "敖隐": {
+      "file": "assets/heroes/519.jpg",
+      "mime": "image/jpeg",
+      "width": 128,
+      "height": 128,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/519/519.jpg",
+      "hero_id": 519,
+      "sha256": "b14fcb4b6e40b58fc43f1db67a0fd6aea08900106adc030383ccfca8e6eef3c0"
+    },
+    "元流之子·法师": {
+      "file": "assets/heroes/582.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/582/582.jpg",
+      "hero_id": 582,
+      "sha256": "19d1f0ab910d250ba05b6ae8836725ba33df7ca1e14288b4403dbc5d0a4cecd5"
+    },
+    "元流之子·坦克": {
+      "file": "assets/heroes/581.jpg",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/581/581.jpg",
+      "hero_id": 581,
+      "sha256": "24e402d727cd7c66894acd673f339d43751da1b7399df34707747017b804ada3"
+    },
+    "影": {
+      "file": "assets/heroes/558.jpg",
+      "mime": "image/jpeg",
+      "width": 140,
+      "height": 140,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/558/558.jpg",
+      "hero_id": 558,
+      "sha256": "11e140742c0a282fab4ee4b3237f0119abdd9f6077dc24fb6ef6c6801f51ca6f"
+    },
+    "空空儿": {
+      "file": "assets/heroes/550.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/550/550.jpg",
+      "hero_id": 550,
+      "sha256": "85e9677bd73d80409aaa7983cf643c208bd7c555c7b06b10701774b42774218d"
+    },
+    "孙权": {
+      "file": "assets/heroes/151.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/151/151.jpg",
+      "hero_id": 151,
+      "sha256": "367902b26f55f2b95cc53efc16026195444b73bfe50d7a11adbe3204f047c5f7"
+    },
+    "蚩奼": {
+      "file": "assets/heroes/172.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/172/172.jpg",
+      "hero_id": 172,
+      "sha256": "1db38f6baa510a1099f344120e1807eacc8287a3fae2b8dbf4b24aa41eee4e9b"
+    },
+    "元流之子·辅助": {
+      "file": "assets/heroes/585.jpg",
+      "mime": "image/jpeg",
+      "width": 140,
+      "height": 140,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/585/585.jpg",
+      "hero_id": 585,
+      "sha256": "daf0763bd26ce9d814a82e72b0168d23c4941b8fd5fc535de65069491b06f435"
+    },
+    "大禹": {
+      "file": "assets/heroes/188.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/188/188.jpg",
+      "hero_id": 188,
+      "sha256": "0a062a8b1992d3670190218b276c4ebd44308d8f16228df721d438b1a9f74a14"
+    },
+    "元流之子·刺客": {
+      "file": "assets/heroes/583.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/583/583.jpg",
+      "hero_id": 583,
+      "sha256": "e18845d10022630163d4def13d77e6a2fa176fbc0abf2b8030505323100974a3"
+    },
+    "卢雅那": {
+      "file": "assets/heroes/547.jpg",
+      "mime": "image/jpeg",
+      "width": 90,
+      "height": 90,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/547/547.jpg",
+      "hero_id": 547,
+      "sha256": "8bd229f3347fc412de51576660e74f850bad30f978b797cad08f5468ea90167b"
+    },
+    "王维": {
+      "file": "assets/heroes/138.jpg",
+      "mime": "image/jpeg",
+      "width": 100,
+      "height": 100,
+      "source_url": "https://game.gtimg.cn/images/yxzj/img201606/heroimg/138/138.jpg",
+      "hero_id": 138,
+      "sha256": "09d5643d183c207831ad24c06c693c9abe641cdd5c05215c325dfa5047d96e69"
+    }
+  },
+  "logo": {
+    "file": "assets/kpl-2026/kpl-emblem.png",
+    "mime": "image/png",
+    "width": 324,
+    "height": 324,
+    "source_url": "https://kpl.qq.com/images/main-logo.png",
+    "sha256": "e92bd9e9bfee897278881fcf6cc763086f9e9b1dc02ef7c96f667c1151d6b877"
+  },
+  "event_year": 2026,
+  "brand_name": "2026 KPL年度总决赛",
+  "background": {
+    "file": "assets/kpl-2026/platinum-stage.webp",
+    "mime": "image/webp",
+    "width": 1672,
+    "height": 941,
+    "sha256": "7742f4555420f1c23d6baad74be3451a8a232e70925a255b01749ee15e412767",
+    "kind": "generated_background",
+    "source_note": "为本项目生成的白金弧面舞台背景，非赛事官方主视觉。"
+  },
+  "template_version": "platinum-bp-template-v1-restored-20261106",
+  "distribution": "公开版不附官方英雄图或标志。清单中对应条目仅用于核对来源和本地可选缓存。"
+}

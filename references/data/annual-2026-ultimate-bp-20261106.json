@@ -1,0 +1,401 @@
+{
+  "event": "2026 KPL年度总决赛",
+  "retrieved_at": "2026-11-06",
+  "last_completed_date": "2026-11-05",
+  "date_cutoff": "2026-11-05",
+  "patch": null,
+  "patch_verified": false,
+  "coverage_evidence_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage",
+  "coverage_evidence_urls": [
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage",
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage",
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+  ],
+  "crosscheck_urls": [
+    "https://kpl.jingxialai.com/lineup-search.html?season=KPL2026S3",
+    "https://bbs.hupu.com/643432352.html",
+    "https://bbs.hupu.com/643433233.html",
+    "https://bbs.hupu.com/643434284.html",
+    "https://m.wanplus.cn/schedule/94801.html",
+    "https://bbs.hupu.com/643436192.html",
+    "https://bbs.hupu.com/643437442.html",
+    "https://bbs.hupu.com/643438358.html"
+  ],
+  "source_type": "第三方逐局资料（以Liquipedia为BP主来源，部分对局有交叉核对）",
+  "coverage_complete": true,
+  "coverage_scope": "截至2026-11-05第三方资料中的4局巅峰对决；无Ban规则，单独保存。",
+  "heroes": [
+    "达摩",
+    "裴擒虎",
+    "女娲",
+    "敖隐",
+    "苏烈",
+    "沈梦溪",
+    "钟馗",
+    "苍",
+    "马超",
+    "公孙离",
+    "夏洛特",
+    "赵云",
+    "海月",
+    "百里守约",
+    "张飞",
+    "鲁班大师",
+    "盾山",
+    "阿古朵",
+    "橘右京",
+    "夏侯惇",
+    "关羽",
+    "大司命",
+    "戈娅",
+    "墨子",
+    "哪吒",
+    "镜",
+    "娜可露露",
+    "猪八戒",
+    "安琪拉",
+    "莱西奥",
+    "少司缘",
+    "张良",
+    "太乙真人",
+    "狂铁",
+    "杨戬",
+    "小乔",
+    "曹操",
+    "不知火舞",
+    "艾琳",
+    "后羿",
+    "元流之子·射手",
+    "蚩奼",
+    "司空震",
+    "朵莉亚",
+    "吕布",
+    "芈月",
+    "云缨",
+    "嬴政",
+    "铠",
+    "心魔六耳",
+    "蒙恬",
+    "白起",
+    "元流之子·坦克",
+    "刘备",
+    "狄仁杰",
+    "元流之子·辅助",
+    "宫本武藏",
+    "姜子牙",
+    "卢雅那",
+    "项羽",
+    "王维",
+    "武则天",
+    "西施",
+    "嫦娥",
+    "海诺",
+    "牛魔",
+    "影",
+    "赵怀真",
+    "孙权",
+    "杨玉环",
+    "老夫子",
+    "空空儿",
+    "虞姬",
+    "钟无艳",
+    "暃",
+    "王昭君",
+    "弈星",
+    "鲁班七号",
+    "元歌",
+    "庄周",
+    "东皇太一",
+    "廉颇",
+    "梦奇",
+    "蒙犽",
+    "孙膑",
+    "黄忠",
+    "干将莫邪",
+    "孙策",
+    "曜",
+    "貂蝉",
+    "姬小满",
+    "李元芳"
+  ],
+  "limits": [
+    "来源为第三方逐局资料，非官方原始赛事数据库；",
+    "所有对局比赛服版本未核实，patch保持null；",
+    "BP图标显示顺序不等同于真实选取/禁用先后，pick_order与ban_order保持null；",
+    "英雄资格全集与当局可用状态未核实；",
+    "逐局位置证据未知时不补填位置。"
+  ],
+  "expected_games": 4,
+  "mode_counts": {
+    "ultimate": 4
+  },
+  "expected_draft_games": 0,
+  "expected_ultimate_games": 4,
+  "games": [
+    {
+      "game_id": "KPL2026S3M5W2D1-G7",
+      "series_id": "KPL2026S3M5W2D1",
+      "game_number": 7,
+      "date": "2026-10-28",
+      "start_time_utc": "2026-10-28T10:00:00+00:00",
+      "stage": "淘汰赛胜者组第一轮",
+      "patch": null,
+      "mode": "ultimate",
+      "duration": "18:27",
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage",
+      "pick_order": null,
+      "ban_order": null,
+      "mode_basis": "BO7第七局巅峰对决、无Ban且允许镜像，已与独立战报/公开赛制核对",
+      "red": {
+        "team": "重庆狼队",
+        "picks": [
+          "关羽",
+          "哪吒",
+          "小乔",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "bans": [],
+        "roles": {
+          "关羽": "对抗路",
+          "哪吒": "打野",
+          "小乔": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "source_display_order": [
+          "关羽",
+          "哪吒",
+          "小乔",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "display_order_is_pick_order": false,
+        "roles_basis": "第三方逐局位置字段；十英雄与LP精确匹配",
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "blue": {
+        "team": "长沙TES.A",
+        "picks": [
+          "关羽",
+          "镜",
+          "小乔",
+          "敖隐",
+          "钟馗"
+        ],
+        "bans": [],
+        "roles": {
+          "关羽": "对抗路",
+          "镜": "打野",
+          "小乔": "中路",
+          "敖隐": "发育路",
+          "钟馗": "游走"
+        },
+        "source_display_order": [
+          "关羽",
+          "镜",
+          "小乔",
+          "敖隐",
+          "钟馗"
+        ],
+        "display_order_is_pick_order": false,
+        "roles_basis": "第三方逐局位置字段；十英雄与LP精确匹配",
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "winner": "red",
+      "crosscheck_url": "https://kpl.jingxialai.com/lineup-search.html?season=KPL2026S3"
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G7",
+      "series_id": "KPL2026S3M5W3D1",
+      "game_number": 7,
+      "date": "2026-10-29",
+      "start_time_utc": "2026-10-29T10:00:00+00:00",
+      "stage": "淘汰赛胜者组第一轮",
+      "patch": null,
+      "mode": "ultimate",
+      "duration": "16:26",
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage",
+      "pick_order": null,
+      "ban_order": null,
+      "mode_basis": "BO7第七局巅峰对决、无Ban且允许镜像，已与独立战报/公开赛制核对",
+      "blue": {
+        "team": "KSG",
+        "picks": [
+          "曹操",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "bans": [],
+        "roles": {
+          "曹操": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "source_display_order": [
+          "曹操",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "display_order_is_pick_order": false,
+        "players": {
+          "无言": "曹操",
+          "句号": "元流之子·坦克",
+          "流浪": "沈梦溪",
+          "梦岚": "敖隐",
+          "晚星": "鲁班大师"
+        },
+        "roles_basis": "逐局战报选手→英雄，与当日注册/首发位置对照；不是由图标顺序判定",
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "red": {
+        "team": "北京WB",
+        "picks": [
+          "司空震",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "bans": [],
+        "roles": {
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "source_display_order": [
+          "司空震",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "display_order_is_pick_order": false,
+        "players": {
+          "梓墨": "司空震",
+          "暖阳": "元流之子·坦克",
+          "听悦": "沈梦溪",
+          "昭珏": "敖隐",
+          "一笙": "鲁班大师"
+        },
+        "roles_basis": "逐局战报选手→英雄，与当日注册/首发位置对照；不是由图标顺序判定",
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "winner": "red",
+      "crosscheck_url": "https://bbs.hupu.com/643438358.html"
+    },
+    {
+      "game_id": "KPL2026S3M5W6D1-G7",
+      "series_id": "KPL2026S3M5W6D1",
+      "game_number": 7,
+      "date": "2026-11-01",
+      "stage": "淘汰赛败者组第一轮",
+      "patch": null,
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage",
+      "pick_order": null,
+      "ban_order": null,
+      "red": {
+        "team": "KSG",
+        "picks": [
+          "司空震",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "roles": {
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "bans": [],
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "司空震",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "roles": {
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "bans": [],
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "winner": "blue",
+      "mode": "ultimate",
+      "mode_basis": "逐局页前6局有Ban，第7局无Ban且BO7巅峰规则"
+    },
+    {
+      "game_id": "KPL2026S3M6W4D1-G7",
+      "series_id": "KPL2026S3M6W4D1",
+      "game_number": 7,
+      "date": "2026-11-05",
+      "stage": "淘汰赛败者组第二轮",
+      "patch": null,
+      "source_url": "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage",
+      "pick_order": null,
+      "ban_order": null,
+      "red": {
+        "team": "上海EDG.M",
+        "picks": [
+          "狂铁",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "roles": {
+          "狂铁": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "bans": [],
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "司空震",
+          "元流之子·坦克",
+          "沈梦溪",
+          "敖隐",
+          "鲁班大师"
+        ],
+        "roles": {
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野",
+          "沈梦溪": "中路",
+          "敖隐": "发育路",
+          "鲁班大师": "游走"
+        },
+        "bans": [],
+        "role_source": "小元逐局position_code；重复位置与跨源冲突保留未知"
+      },
+      "winner": "blue",
+      "mode": "ultimate",
+      "mode_basis": "逐局页前6局有Ban，第7局无Ban且BO7巅峰规则"
+    }
+  ],
+  "mode_filter": "ultimate"
+}

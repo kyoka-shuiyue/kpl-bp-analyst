@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.json -text
+*.gz binary
+*.svg text eol=lf
+*.gif binary
+*.webp binary
+*.png binary
+*.jpg binary

@@ -1,0 +1,939 @@
+{
+  "source_url": "https://pvp.qq.com/web201605/js/herolist.json",
+  "retrieved_at": "2026-10-11",
+  "note": "商业服官方目录，不是赛事可选名单；133条包含多职业形态，role原始编码未用于赛事位置推断",
+  "record_count": 133,
+  "heroes": [
+    {
+      "hero_id": 105,
+      "name": "廉颇",
+      "role_codes_uninterpreted": "1|5",
+      "release_date_source": null,
+      "family": "廉颇"
+    },
+    {
+      "hero_id": 106,
+      "name": "小乔",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "小乔"
+    },
+    {
+      "hero_id": 107,
+      "name": "赵云",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "赵云"
+    },
+    {
+      "hero_id": 108,
+      "name": "墨子",
+      "role_codes_uninterpreted": "3|5",
+      "release_date_source": null,
+      "family": "墨子"
+    },
+    {
+      "hero_id": 109,
+      "name": "妲己",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "妲己"
+    },
+    {
+      "hero_id": 110,
+      "name": "嬴政",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "嬴政"
+    },
+    {
+      "hero_id": 111,
+      "name": "孙尚香",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "孙尚香"
+    },
+    {
+      "hero_id": 112,
+      "name": "鲁班七号",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "鲁班七号"
+    },
+    {
+      "hero_id": 113,
+      "name": "庄周",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "庄周"
+    },
+    {
+      "hero_id": 114,
+      "name": "刘禅",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "刘禅"
+    },
+    {
+      "hero_id": 115,
+      "name": "高渐离",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "高渐离"
+    },
+    {
+      "hero_id": 116,
+      "name": "阿轲",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "阿轲"
+    },
+    {
+      "hero_id": 117,
+      "name": "钟无艳",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "钟无艳"
+    },
+    {
+      "hero_id": 118,
+      "name": "孙膑",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "孙膑"
+    },
+    {
+      "hero_id": 119,
+      "name": "扁鹊",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "扁鹊"
+    },
+    {
+      "hero_id": 167,
+      "name": "孙悟空",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "孙悟空"
+    },
+    {
+      "hero_id": 549,
+      "name": "心魔六耳",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": null,
+      "family": "心魔六耳"
+    },
+    {
+      "hero_id": 120,
+      "name": "白起",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "白起"
+    },
+    {
+      "hero_id": 121,
+      "name": "芈月",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "芈月"
+    },
+    {
+      "hero_id": 123,
+      "name": "吕布",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "吕布"
+    },
+    {
+      "hero_id": 124,
+      "name": "周瑜",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "周瑜"
+    },
+    {
+      "hero_id": 126,
+      "name": "夏侯惇",
+      "role_codes_uninterpreted": "1|5|2",
+      "release_date_source": null,
+      "family": "夏侯惇"
+    },
+    {
+      "hero_id": 127,
+      "name": "甄姬",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "甄姬"
+    },
+    {
+      "hero_id": 128,
+      "name": "曹操",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "曹操"
+    },
+    {
+      "hero_id": 129,
+      "name": "典韦",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "典韦"
+    },
+    {
+      "hero_id": 130,
+      "name": "宫本武藏",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "宫本武藏"
+    },
+    {
+      "hero_id": 131,
+      "name": "李白",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "李白"
+    },
+    {
+      "hero_id": 132,
+      "name": "马可波罗",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "马可波罗"
+    },
+    {
+      "hero_id": 133,
+      "name": "狄仁杰",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "狄仁杰"
+    },
+    {
+      "hero_id": 134,
+      "name": "达摩",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "达摩"
+    },
+    {
+      "hero_id": 135,
+      "name": "项羽",
+      "role_codes_uninterpreted": "1|5",
+      "release_date_source": null,
+      "family": "项羽"
+    },
+    {
+      "hero_id": 136,
+      "name": "武则天",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "武则天"
+    },
+    {
+      "hero_id": 139,
+      "name": "老夫子",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "老夫子"
+    },
+    {
+      "hero_id": 140,
+      "name": "关羽",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "关羽"
+    },
+    {
+      "hero_id": 141,
+      "name": "貂蝉",
+      "role_codes_uninterpreted": "3|1",
+      "release_date_source": null,
+      "family": "貂蝉"
+    },
+    {
+      "hero_id": 142,
+      "name": "安琪拉",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "安琪拉"
+    },
+    {
+      "hero_id": 144,
+      "name": "程咬金",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "程咬金"
+    },
+    {
+      "hero_id": 146,
+      "name": "露娜",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "露娜"
+    },
+    {
+      "hero_id": 148,
+      "name": "姜子牙",
+      "role_codes_uninterpreted": "3|5",
+      "release_date_source": "2022.11.10",
+      "family": "姜子牙"
+    },
+    {
+      "hero_id": 149,
+      "name": "刘邦",
+      "role_codes_uninterpreted": "1|5",
+      "release_date_source": null,
+      "family": "刘邦"
+    },
+    {
+      "hero_id": 150,
+      "name": "韩信",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "韩信"
+    },
+    {
+      "hero_id": 152,
+      "name": "王昭君",
+      "role_codes_uninterpreted": "3|5",
+      "release_date_source": null,
+      "family": "王昭君"
+    },
+    {
+      "hero_id": 153,
+      "name": "兰陵王",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "兰陵王"
+    },
+    {
+      "hero_id": 154,
+      "name": "花木兰",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "花木兰"
+    },
+    {
+      "hero_id": 156,
+      "name": "张良",
+      "role_codes_uninterpreted": "3|5",
+      "release_date_source": null,
+      "family": "张良"
+    },
+    {
+      "hero_id": 157,
+      "name": "不知火舞",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "不知火舞"
+    },
+    {
+      "hero_id": 162,
+      "name": "娜可露露",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "娜可露露"
+    },
+    {
+      "hero_id": 163,
+      "name": "橘右京",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": null,
+      "family": "橘右京"
+    },
+    {
+      "hero_id": 166,
+      "name": "亚瑟",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "亚瑟"
+    },
+    {
+      "hero_id": 168,
+      "name": "牛魔",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "牛魔"
+    },
+    {
+      "hero_id": 169,
+      "name": "后羿",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "后羿"
+    },
+    {
+      "hero_id": 170,
+      "name": "刘备",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "刘备"
+    },
+    {
+      "hero_id": 171,
+      "name": "张飞",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "张飞"
+    },
+    {
+      "hero_id": 173,
+      "name": "李元芳",
+      "role_codes_uninterpreted": "4|2",
+      "release_date_source": null,
+      "family": "李元芳"
+    },
+    {
+      "hero_id": 174,
+      "name": "虞姬",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "虞姬"
+    },
+    {
+      "hero_id": 175,
+      "name": "钟馗",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "钟馗"
+    },
+    {
+      "hero_id": 178,
+      "name": "杨戬",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "杨戬"
+    },
+    {
+      "hero_id": 183,
+      "name": "雅典娜",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "雅典娜"
+    },
+    {
+      "hero_id": 184,
+      "name": "蔡文姬",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "蔡文姬"
+    },
+    {
+      "hero_id": 186,
+      "name": "太乙真人",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "太乙真人"
+    },
+    {
+      "hero_id": 180,
+      "name": "哪吒",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "哪吒"
+    },
+    {
+      "hero_id": 190,
+      "name": "诸葛亮",
+      "role_codes_uninterpreted": "3|2",
+      "release_date_source": null,
+      "family": "诸葛亮"
+    },
+    {
+      "hero_id": 192,
+      "name": "黄忠",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "黄忠"
+    },
+    {
+      "hero_id": 191,
+      "name": "大乔",
+      "role_codes_uninterpreted": "5|3",
+      "release_date_source": null,
+      "family": "大乔"
+    },
+    {
+      "hero_id": 187,
+      "name": "东皇太一",
+      "role_codes_uninterpreted": "5|1",
+      "release_date_source": null,
+      "family": "东皇太一"
+    },
+    {
+      "hero_id": 182,
+      "name": "干将莫邪",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "干将莫邪"
+    },
+    {
+      "hero_id": 189,
+      "name": "鬼谷子",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "鬼谷子"
+    },
+    {
+      "hero_id": 193,
+      "name": "铠",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": null,
+      "family": "铠"
+    },
+    {
+      "hero_id": 196,
+      "name": "百里守约",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "百里守约"
+    },
+    {
+      "hero_id": 195,
+      "name": "百里玄策",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "百里玄策"
+    },
+    {
+      "hero_id": 194,
+      "name": "苏烈",
+      "role_codes_uninterpreted": "5|1",
+      "release_date_source": null,
+      "family": "苏烈"
+    },
+    {
+      "hero_id": 198,
+      "name": "梦奇",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "梦奇"
+    },
+    {
+      "hero_id": 179,
+      "name": "女娲",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "女娲"
+    },
+    {
+      "hero_id": 501,
+      "name": "明世隐",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "明世隐"
+    },
+    {
+      "hero_id": 199,
+      "name": "公孙离",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "公孙离"
+    },
+    {
+      "hero_id": 176,
+      "name": "杨玉环",
+      "role_codes_uninterpreted": "3|5|2",
+      "release_date_source": null,
+      "family": "杨玉环"
+    },
+    {
+      "hero_id": 502,
+      "name": "裴擒虎",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "裴擒虎"
+    },
+    {
+      "hero_id": 197,
+      "name": "弈星",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "弈星"
+    },
+    {
+      "hero_id": 503,
+      "name": "狂铁",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": "2023.04.15",
+      "family": "狂铁"
+    },
+    {
+      "hero_id": 504,
+      "name": "米莱狄",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "米莱狄"
+    },
+    {
+      "hero_id": 125,
+      "name": "元歌",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "元歌"
+    },
+    {
+      "hero_id": 510,
+      "name": "孙策",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "孙策"
+    },
+    {
+      "hero_id": 137,
+      "name": "司马懿",
+      "role_codes_uninterpreted": "2|3",
+      "release_date_source": null,
+      "family": "司马懿"
+    },
+    {
+      "hero_id": 509,
+      "name": "盾山",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "盾山"
+    },
+    {
+      "hero_id": 508,
+      "name": "伽罗",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "伽罗"
+    },
+    {
+      "hero_id": 312,
+      "name": "沈梦溪",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "沈梦溪"
+    },
+    {
+      "hero_id": 507,
+      "name": "李信",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "李信"
+    },
+    {
+      "hero_id": 513,
+      "name": "上官婉儿",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "上官婉儿"
+    },
+    {
+      "hero_id": 515,
+      "name": "嫦娥",
+      "role_codes_uninterpreted": "3|1|2",
+      "release_date_source": null,
+      "family": "嫦娥"
+    },
+    {
+      "hero_id": 511,
+      "name": "猪八戒",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "猪八戒"
+    },
+    {
+      "hero_id": 529,
+      "name": "盘古",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": null,
+      "family": "盘古"
+    },
+    {
+      "hero_id": 505,
+      "name": "瑶",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "瑶"
+    },
+    {
+      "hero_id": 506,
+      "name": "云中君",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "云中君"
+    },
+    {
+      "hero_id": 522,
+      "name": "曜",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": null,
+      "family": "曜"
+    },
+    {
+      "hero_id": 518,
+      "name": "马超",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "马超"
+    },
+    {
+      "hero_id": 523,
+      "name": "西施",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": null,
+      "family": "西施"
+    },
+    {
+      "hero_id": 525,
+      "name": "鲁班大师",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "鲁班大师"
+    },
+    {
+      "hero_id": 524,
+      "name": "蒙犽",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "蒙犽"
+    },
+    {
+      "hero_id": 531,
+      "name": "镜",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "镜"
+    },
+    {
+      "hero_id": 527,
+      "name": "蒙恬",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "蒙恬"
+    },
+    {
+      "hero_id": 533,
+      "name": "阿古朵",
+      "role_codes_uninterpreted": "2|4",
+      "release_date_source": null,
+      "family": "阿古朵"
+    },
+    {
+      "hero_id": 536,
+      "name": "夏洛特",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": null,
+      "family": "夏洛特"
+    },
+    {
+      "hero_id": 528,
+      "name": "澜",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "澜"
+    },
+    {
+      "hero_id": 537,
+      "name": "司空震",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": null,
+      "family": "司空震"
+    },
+    {
+      "hero_id": 155,
+      "name": "艾琳",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": null,
+      "family": "艾琳"
+    },
+    {
+      "hero_id": 538,
+      "name": "云缨",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "云缨"
+    },
+    {
+      "hero_id": 540,
+      "name": "金蝉",
+      "role_codes_uninterpreted": "3|5",
+      "release_date_source": null,
+      "family": "金蝉"
+    },
+    {
+      "hero_id": 542,
+      "name": "暃",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": null,
+      "family": "暃"
+    },
+    {
+      "hero_id": 534,
+      "name": "桑启",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": null,
+      "family": "桑启"
+    },
+    {
+      "hero_id": 548,
+      "name": "戈娅",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": "2022.06.23",
+      "family": "戈娅"
+    },
+    {
+      "hero_id": 521,
+      "name": "海月",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": "2022.09.22",
+      "family": "海月"
+    },
+    {
+      "hero_id": 544,
+      "name": "赵怀真",
+      "role_codes_uninterpreted": "2|1|5",
+      "release_date_source": "2022.12.01",
+      "family": "赵怀真"
+    },
+    {
+      "hero_id": 545,
+      "name": "莱西奥",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": "2023.01.03",
+      "family": "莱西奥"
+    },
+    {
+      "hero_id": 564,
+      "name": "姬小满",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": "2023.04.15",
+      "family": "姬小满"
+    },
+    {
+      "hero_id": 514,
+      "name": "亚连",
+      "role_codes_uninterpreted": "1",
+      "release_date_source": "2023.06.27",
+      "family": "亚连"
+    },
+    {
+      "hero_id": 159,
+      "name": "朵莉亚",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2023.11.03",
+      "family": "朵莉亚"
+    },
+    {
+      "hero_id": 563,
+      "name": "海诺",
+      "role_codes_uninterpreted": "3|1",
+      "release_date_source": "2023.11.30",
+      "family": "海诺"
+    },
+    {
+      "hero_id": 519,
+      "name": "敖隐",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": "2024.02.06",
+      "family": "敖隐"
+    },
+    {
+      "hero_id": 517,
+      "name": "大司命",
+      "role_codes_uninterpreted": "2|1",
+      "release_date_source": "2024.03.28",
+      "family": "大司命"
+    },
+    {
+      "hero_id": 582,
+      "name": "元流之子(法师)",
+      "role_codes_uninterpreted": "3",
+      "release_date_source": "2024.06.27",
+      "family": "元流之子"
+    },
+    {
+      "hero_id": 581,
+      "name": "元流之子(坦克)",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": "2024.06.27",
+      "family": "元流之子"
+    },
+    {
+      "hero_id": 577,
+      "name": "少司缘",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2024.08.08",
+      "family": "少司缘"
+    },
+    {
+      "hero_id": 558,
+      "name": "影",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": "2024.09.27",
+      "family": "影"
+    },
+    {
+      "hero_id": 177,
+      "name": "苍",
+      "role_codes_uninterpreted": "4|2",
+      "release_date_source": "2024.12.25",
+      "family": "苍"
+    },
+    {
+      "hero_id": 550,
+      "name": "空空儿",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2025.03.27",
+      "family": "空空儿"
+    },
+    {
+      "hero_id": 584,
+      "name": "元流之子(射手)",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": "2025.04.23",
+      "family": "元流之子"
+    },
+    {
+      "hero_id": 151,
+      "name": "孙权",
+      "role_codes_uninterpreted": "4",
+      "release_date_source": "2025.07.03",
+      "family": "孙权"
+    },
+    {
+      "hero_id": 172,
+      "name": "蚩奼",
+      "role_codes_uninterpreted": "1|2",
+      "release_date_source": "2025.09.25",
+      "family": "蚩奼"
+    },
+    {
+      "hero_id": 585,
+      "name": "元流之子(辅助)",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2025.10.09",
+      "family": "元流之子"
+    },
+    {
+      "hero_id": 188,
+      "name": "大禹",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2026.01.08",
+      "family": "大禹"
+    },
+    {
+      "hero_id": 583,
+      "name": "元流之子(刺客)",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": "2026.04.01",
+      "family": "元流之子"
+    },
+    {
+      "hero_id": 547,
+      "name": "卢雅那",
+      "role_codes_uninterpreted": "5",
+      "release_date_source": "2026.08.06",
+      "family": "卢雅那"
+    },
+    {
+      "hero_id": 138,
+      "name": "王维",
+      "role_codes_uninterpreted": "2",
+      "release_date_source": "2026.09.23",
+      "family": "王维"
+    }
+  ]
+}

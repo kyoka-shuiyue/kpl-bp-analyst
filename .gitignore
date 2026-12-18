@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+/kpl-preview.html
+/assets/heroes/
+/assets/kpl-2026/kpl-emblem.png
+/assets/recognition/hero-atlas.*
+/references/data/source-*.json
+/.env
+/.env.*

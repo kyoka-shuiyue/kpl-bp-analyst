@@ -1,0 +1,662 @@
+{
+  "snapshot_id": "2026-10-11-source-through-2026-10-10",
+  "language": "zh-CN",
+  "retrieved_date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "annual_last_completed_date": "2026-10-10",
+  "patches": {
+    "annual": null
+  },
+  "limits": [
+    "顶层旧表冻结于10-11，当前数据见latest_snapshot。",
+    "比赛服版本与完整英雄资格仍未知。",
+    "公开版仅保留分析所需的结构化记录与统计，未附第三方整页存档、官方头像与标志。"
+  ],
+  "files": [
+    {
+      "file": "annual-2026-heroes.json",
+      "description": "年总83行源表，N87；中文ID计数交叉核对全部相符",
+      "bytes": 86172,
+      "sha256": "17f549ae88fbc89bb25d6fe10a2e78dd5193d5c2244476e11e98651d2b13c63a"
+    },
+    {
+      "file": "annual-2026-visible-combos.json",
+      "description": "年总501组可见同队pairs、方向性对阵行与有限队伍行；不是全量",
+      "bytes": 507787,
+      "sha256": "d5e73de212655b653e71545a50c55974453454071b70774f60b9b376ef81ecf6"
+    },
+    {
+      "file": "annual-2026-bp-samples.json",
+      "description": "6局完整阵容、5局完整Ban；另1缺失英雄小局排除；未提供pick_order",
+      "bytes": 8267,
+      "sha256": "5f3627edfaa20cdc8b9e49a776f86805e73c00fb8b3028b3cd7ccc2b202aef70"
+    },
+    {
+      "file": "annual-2026-bp-sample-stats.json",
+      "description": "仅6局的英雄和2/3/5人集合计数、分层与描述性区间，不预测BP",
+      "bytes": 451094,
+      "sha256": "cfd21f748ec1ad5a9031035c4b21e36bba76d2a26683e80140cd10e761e472cb"
+    },
+    {
+      "file": "official-hero-roster.json",
+      "description": "官方商业服133条名称/职业ID，未解释role代码，不作赛事可用池",
+      "bytes": 22978,
+      "sha256": "9645fc1bd1e8e35fc8aa71fe9ae3f7f523e38d881c81e8d7eb10356e32a4020f"
+    },
+    {
+      "file": "hero-name-map.json",
+      "description": "102个源英文英雄名到官方中文名称/ID映射",
+      "bytes": 10038,
+      "sha256": "b0d6046b6c4820c702f99dada81143be92723d03f175b176048363b12a719fff"
+    },
+    {
+      "file": "hero-coverage.json",
+      "description": "历史年总资料，保留原截止日。",
+      "bytes": 30951,
+      "sha256": "3f8d8bb74cb7a51295cab439cfc857b160d0e189a4df20a88d815678dc3dc0c9"
+    },
+    {
+      "file": "annual-2026-schedule.json",
+      "description": "截至10-10的22已完赛系列、87小局；时间为源UTC字符串",
+      "bytes": 15308,
+      "sha256": "3bad9182aba2da78dd311b66b6af2d16ee03a560a49ea7c82126885f360002a4"
+    },
+    {
+      "file": "annual-2026-heroes-20261025.json",
+      "description": "2026-10-25新增快照；具体覆盖见latest_snapshot及quality",
+      "bytes": 82358,
+      "sha256": "c85660af19d5d36efe8fe87edc108e5d07ac5ae028f0f3a06a109b048b2e0a39"
+    },
+    {
+      "file": "annual-2026-lineups-20261025.json",
+      "description": "2026-10-25新增快照；具体覆盖见latest_snapshot及quality",
+      "bytes": 337429,
+      "sha256": "cde36afacc5e5bb5ff2e94710f4e85fb0009a031736b6486b62d05bfd949ca9f"
+    },
+    {
+      "file": "annual-2026-quality-20261025.json",
+      "description": "2026-10-25新增快照；具体覆盖见latest_snapshot及quality",
+      "bytes": 2231,
+      "sha256": "4397ed654b91307ce0cd6a57efbd89dd46fa69aab81bdc83d475ce480391e133"
+    },
+    {
+      "file": "annual-2026-strength-20261025.json",
+      "description": "2026-10-25新增快照；具体覆盖见latest_snapshot及quality",
+      "bytes": 119575,
+      "sha256": "d89099f8de7d9f7a9b3facf21c4dcf3e8eba66675863b740908c6dc49a28401f"
+    },
+    {
+      "file": "annual-2026-full-bp-v3.json",
+      "description": "当前v3资源；字段边界见质量审计",
+      "bytes": 356189,
+      "sha256": "5538f2b6850d5a10df35d21a5500a73fc96ddc343acc73eaef7d14f4198de95e"
+    },
+    {
+      "file": "annual-2026-metrics-v3.json",
+      "description": "当前v3资源；字段边界见质量审计",
+      "bytes": 129908,
+      "sha256": "004128c29c6d69dc0cac4bb710ef3696c1a7cad11ddaf49911f7b623e6dff460"
+    },
+    {
+      "file": "annual-2026-quality-v3.json",
+      "description": "当前v3资源；字段边界见质量审计",
+      "bytes": 1271,
+      "sha256": "e61f43a09a60a0b95be90afa2d8e41c54c748f09912e89abd08ed29316963fd0"
+    },
+    {
+      "file": "time-holdout-v3.json",
+      "description": "当前v3资源；字段边界见质量审计",
+      "bytes": 16002,
+      "sha256": "948ea0b8c24b890a76dc69eb1aa9ee7961d865d290b85de696535bc5e9938bbc"
+    },
+    {
+      "file": "weight-sensitivity-v3.json",
+      "description": "当前v3资源；字段边界见质量审计",
+      "bytes": 913,
+      "sha256": "c7257ffc310bee152a4b54deb10c2b4af7ee497e2f7dceddbacad91ef02d7534"
+    },
+    {
+      "file": "annual-role-input-v4.json",
+      "description": "v4评分/独立分路参考资料；截止与环境见文件内元数据",
+      "bytes": 24491,
+      "sha256": "2ddf385dd69c282028daa932eb538ed73fc94b7061a7e1f2ab29e045ba3690fe"
+    },
+    {
+      "file": "annual-role-index-v4.json",
+      "description": "v4评分/独立分路参考资料；截止与环境见文件内元数据",
+      "bytes": 37040,
+      "sha256": "313e8f1f2fcd2e94ac6331c10f8bdc765976d547c3bd5a02f6173a68438d4cf0"
+    },
+    {
+      "file": "peak1000-role-input-v4.json",
+      "description": "v4评分/独立分路参考资料；截止与环境见文件内元数据",
+      "bytes": 61529,
+      "sha256": "1f5051ffe996f26b5767239a39ac83163bbc7bbaf56d17f184f29601de07105a"
+    },
+    {
+      "file": "peak1000-role-index-v4.json",
+      "description": "v4评分/独立分路参考资料；截止与环境见文件内元数据",
+      "bytes": 97620,
+      "sha256": "c681f6501561739d66404b5638bc34f7d96461abd38ecc16b0f465e508f8b509"
+    },
+    {
+      "file": "example-matchup-v4.json",
+      "description": "v4评分/独立分路参考资料；截止与环境见文件内元数据",
+      "bytes": 28577,
+      "sha256": "ee7e1f4887ea2aa64a203496621bf5a7d8928241bec92321c2c4845c330cc653"
+    },
+    {
+      "file": "annual-2026-full-bp-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 406270,
+      "sha256": "ceb19690255fd59e7d57daa7e5e6bfc9828a38aaf1f8fc2505d49e589f498427"
+    },
+    {
+      "file": "annual-2026-draft-bp-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 401505,
+      "sha256": "e066db677d5ca050857a4dc543e7b4f2cc5778ebc0f1d468fe4a0892c4706373"
+    },
+    {
+      "file": "annual-2026-ultimate-bp-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 7160,
+      "sha256": "eb27c87d19c02ef0ea385302494e5088189820f64fe9c77e4d1a84d125f0c771"
+    },
+    {
+      "file": "annual-2026-quality-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 10714,
+      "sha256": "df8288418878cbddf10c003270a10fbac9aa54c7ad0c0d0120a8748d6941e94c"
+    },
+    {
+      "file": "annual-2026-draft-stats-20261030.json.gz",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 222364,
+      "sha256": "d55ce2eb58f0a1dc1f89fd6ca052beaabcd19db984bb851aaaaf78c6e7cf5fa4",
+      "uncompressed_sha256": "6d55fbe6c222c43438c662f6037f9a9b688fe7a4f25b082f8b5910f58af31730",
+      "uncompressed_bytes": 9042643
+    },
+    {
+      "file": "annual-2026-all-mode-stats-20261030.json.gz",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 224825,
+      "sha256": "5a6001d4895c8f8a4964027a2380fbc0292042e0c1f879dd6e871ca1efb4c0c9",
+      "uncompressed_sha256": "ab2ac9e0beff200095b7d7a9601eccf32eb2f089f1c8ada1b0618dfd56cfa853",
+      "uncompressed_bytes": 9118841
+    },
+    {
+      "file": "annual-2026-metrics-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 131962,
+      "sha256": "b845a65e704ecb2695cdadd00c6155ecd73c2598acee5e32aa7bd02a07f02e80"
+    },
+    {
+      "file": "annual-role-input-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 26166,
+      "sha256": "f4986b2b0b28a551db6dc67f0022b0496d5edbaf1b2c26bae5f407fdaa484a9f"
+    },
+    {
+      "file": "annual-role-index-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 43493,
+      "sha256": "582bed95f4076d8bd10c096a43681465ad72db178a50b17d602dd04d1917ed83"
+    },
+    {
+      "file": "annual-2026-draft-lineups-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 267674,
+      "sha256": "df5b3781aaef5351af8baa4cb5d78fb871859e80aee498cdeaabd1570dec212b"
+    },
+    {
+      "file": "annual-2026-all-lineups-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 270722,
+      "sha256": "6918e57db21c21d8cd5a0f958f4a1569efc0148a5aca68d7543ea731609ce66b"
+    },
+    {
+      "file": "synergy-cases-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 14318,
+      "sha256": "e4aed62528388e4710c21526700d88c3470cea16feca67c7e46e6fc24797c6b8"
+    },
+    {
+      "file": "example-matchup-20261030.json",
+      "description": "2026-10-30年总刷新；比赛截至10-29，普通/巅峰分开，覆盖限制见quality",
+      "bytes": 28812,
+      "sha256": "521296d991a5a2672c90857754431ebab644b9339412d68c484d876ee6c2a1ac"
+    },
+    {
+      "file": "visual-example-20261030.json",
+      "description": "新截图十英雄的可视化完整示例，当前库精确基础分与人工机制分分开",
+      "bytes": 27505,
+      "sha256": "5d8bb09c6f3adf27a39a58dabd5e009342326697d24fd7ae1399a812764c5f97"
+    },
+    {
+      "file": "annual-2026-full-bp-20261106.json",
+      "description": "年总已完赛全模式220局BP记录（普通216、巅峰4），第三方来源并附日期/版本/覆盖限制。",
+      "bytes": 514605,
+      "sha256": "105a66bb7a80222f8bff7ee2bf3137dccdb6c10f32e20fb7ee7db3dcbe4e2d0e"
+    },
+    {
+      "file": "annual-2026-draft-bp-20261106.json",
+      "description": "年总216局普通BP游戏记录，沿用历史fullBP游戏条目格式。",
+      "bytes": 506109,
+      "sha256": "55b9796370e9b38e107a9336ad722fbac5456c06c061b423352909188555b16e"
+    },
+    {
+      "file": "annual-2026-ultimate-bp-20261106.json",
+      "description": "年总4局巅峰对决游戏记录，单独存放。",
+      "bytes": 11771,
+      "sha256": "4be4492a23057dc892d306fc4d58d8d5460049f6b86fa9012178f65ec68c6d8f"
+    },
+    {
+      "file": "annual-2026-draft-stats-20261106.json",
+      "description": "216局普通BP的英雄原数与已知分路原数，含模式分母，不含强度分。",
+      "bytes": 72327,
+      "sha256": "dfbdd6c1f588b2775c23dfd444562667e222d63dbe92dfdf253a991842e6b54d"
+    },
+    {
+      "file": "annual-role-input-20261106.json",
+      "description": "分路统计原始输入；保留旧行顺序，新增行后置，未知位置单独记录。",
+      "bytes": 26963,
+      "sha256": "a2ea33f2539734e66838aaa5a70962b33f458e33c8ba6d2a13fd770265340eee"
+    },
+    {
+      "file": "annual-role-index-20261106.json",
+      "description": "未评分分路统计索引壳；所有strength_index为null，不调用旧v4指数。",
+      "bytes": 33557,
+      "sha256": "dcbce1ebdb87821a5637663c200a52c434396a1b5a35886563d55cbdd83407e3"
+    },
+    {
+      "file": "quality-20261106.json",
+      "description": "历史年总资料，保留原截止日。",
+      "bytes": 1551,
+      "sha256": "273c9bcf1a8b61663fa7f9cdeffa16b0d7364563a7e383c06b05f2ffb12d1608"
+    },
+    {
+      "file": "annual-2026-draft-lineups-20261106.json",
+      "description": "216局普通BP阵容转换；team_a=A=blue、team_b=B=red。",
+      "bytes": 327250,
+      "sha256": "7c088f5f09d659d0eee90b4b5d32b6d4d3000ec4849c2499fd1ad29929fd530d"
+    },
+    {
+      "file": "annual-2026-all-lineups-20261106.json",
+      "description": "220局全模式阵容转换；team_a=A=blue、team_b=B=red。",
+      "bytes": 333427,
+      "sha256": "1791c1d90b2efdfa7650c6dc9bd936abc7a15013a068c42ca5d9505e0b8206b3"
+    },
+    {
+      "file": "annual-2026-all-lineups-20261109.json",
+      "bytes": 360707,
+      "sha256": "5fe3d803be44d663a0a8164e91d8ebf3b3a075a1fca7f4630dbd08336e8976f4",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-2026-draft-bp-20261109.json",
+      "bytes": 665711,
+      "sha256": "afa47677f8d6e51bb29c0705fd912666a092cd52f122914afee09082c4a2763b",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-2026-draft-lineups-20261109.json",
+      "bytes": 352990,
+      "sha256": "e091293b473fa9da41c18943406e9df374a70a24cd9d90b7e7b118d7f2b45510",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-2026-draft-stats-20261109.json",
+      "bytes": 73900,
+      "sha256": "8da17f212e44579ba96b6fdf5fb7630e256cd8fd3aec580466bc397d0b6e074e",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-2026-full-bp-20261109.json",
+      "bytes": 678683,
+      "sha256": "bfd5331d9c50110d223f47ca80bdfd718c62b48b33962e61fbcaeb9a16e0bc07",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-2026-ultimate-bp-20261109.json",
+      "bytes": 15883,
+      "sha256": "c71ddfcaee7ef12c0087a51273c8dfb17d30c07688ac7ceb945076fa0ba664e7",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-role-index-20261109.json",
+      "bytes": 34230,
+      "sha256": "6f2b00bb7ac05edbe15ba40ab9bbec6d73d428a0adc5d2274c69afe3651667b6",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "annual-role-input-20261109.json",
+      "bytes": 27436,
+      "sha256": "f049e9a6bc4c7bc5b8bfa7eba6922580030f1345e16a57bca8653048469d458f",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "quality-20261109.json",
+      "bytes": 1062,
+      "sha256": "1a39d66aad4bbe90f88be12e41b1fcaaa60e05eb79991c0e4e35ef45883b2cf1",
+      "description": "腾讯年总官方赛程与逐局记录。统计范围及字段见当期快照和质量记录。"
+    },
+    {
+      "file": "example-matchup-annual-coach.json",
+      "description": "11-08官方第六局的最小年总强度输入，仅演示英雄分及基础轴。",
+      "bytes": 1104,
+      "sha256": "e8098a40d3d7277dba09d7e9134af26b72a2643169ece5c3421a010ef53aed57"
+    },
+    {
+      "file": "annual-bp-phases-20261109.json",
+      "description": "两次腾讯原始记录核对的四阶段双方英雄集合及独立巅峰盲选名单。",
+      "bytes": 329311,
+      "sha256": "d6aee00e44b94ffa2b62724b730ec98466a7e1b1a64dcdd36cc932d90b31776b"
+    },
+    {
+      "file": "example-matchup-annual-platinum.json",
+      "description": "白金弧面完整复盘。10-11 TTG 对 EDG.M 第二局，11-08 快照自动复算年总分，其余维度沿用本局分析。",
+      "bytes": 37359,
+      "sha256": "c378abeb0e2f3dff26ba63ba4998eac4a173604f65fc4e7752fc6cd0f8ebb33a"
+    }
+  ],
+  "latest_snapshot": {
+    "id": "2026-11-09-source-through-2026-11-08",
+    "retrieved_date": "2026-11-09",
+    "last_completed_date": "2026-11-08",
+    "games": 237,
+    "series": 53,
+    "draft_games": 232,
+    "ultimate_games": 5,
+    "hero_rows": 94,
+    "patch": null,
+    "metrics": null,
+    "metrics_formula_version": null,
+    "scoring_formula_version": "kpl-bp-annual-coach-v1",
+    "limits": [
+      "比赛服补丁与英雄资格全集未知",
+      "官方巅峰局BP选人不完整，使用官方球员表补齐",
+      "位置冲突不推测",
+      "列表次序不代表BP顺序"
+    ],
+    "full_bp": "annual-2026-full-bp-20261109.json",
+    "draft_bp": "annual-2026-draft-bp-20261109.json",
+    "ultimate_bp": "annual-2026-ultimate-bp-20261109.json",
+    "heroes_raw": "annual-2026-draft-stats-20261109.json",
+    "lineups": "annual-2026-draft-lineups-20261109.json",
+    "all_lineups": "annual-2026-all-lineups-20261109.json",
+    "quality": "quality-20261109.json",
+    "draft_phases": "annual-bp-phases-20261109.json"
+  },
+  "snapshot_id_note": "顶层snapshot_id仅标记初始资料。新报告读latest_snapshot，历史输入可指定snapshot_registry中的ID。",
+  "current_schema": "同一届年总普通BP按实际分路选用、有效禁用与有门槛的胜率计算英雄强度。详见hero_strength_reference。",
+  "peak1000_snapshot": {
+    "data_date": "2026-10-29",
+    "retrieved_date": "2026-10-30",
+    "heroes_with_rows": 114,
+    "hero_role_candidate_rows": 126,
+    "role_scope": "hero_roster_filter",
+    "sample_sizes_known": false,
+    "input": "peak1000-role-input-v4.json",
+    "index": "peak1000-role-index-v4.json",
+    "source_url": "https://pvp.91m.top/ranking?type=0&bid=0&cid=0&did=0&eid=b"
+  },
+  "role_index": {
+    "data_date": "2026-11-08",
+    "input": "annual-role-input-20261109.json",
+    "index": "annual-role-index-20261109.json",
+    "formula_version": "role-statistics-20261109",
+    "games": 232,
+    "roles_unknown_picks": 2,
+    "score_status": "not_scored"
+  },
+  "snapshot_history": [
+    {
+      "id": "2026-10-25-v3-source-through-2026-10-22",
+      "retrieved_date": "2026-10-25",
+      "last_completed_date": "2026-10-22",
+      "games": 159,
+      "series": 40,
+      "formula_version": "kpl-bp-v3-20261025",
+      "heroes_raw": "annual-2026-heroes-20261025.json",
+      "full_bp": "annual-2026-full-bp-v3.json",
+      "metrics": "annual-2026-metrics-v3.json",
+      "quality": "annual-2026-quality-v3.json",
+      "limits": [
+        "所有统计站都是第三方，不能将小元命名为官方来源",
+        "完整仅指已验证字段，不包括未核实的赛服版本、英雄资格全集、BP实际先后手和MVP对应"
+      ]
+    }
+  ],
+  "visualization": {
+    "template_version": "platinum-bp-template-v1-restored-20261106",
+    "updated_date": "2026-11-09",
+    "brand_year": 2026,
+    "renderer": "scripts/render_report.py",
+    "provenance_checker": "scripts/report_provenance.py",
+    "template": "assets/templates/annual-report.html",
+    "assets": "assets/visual-assets.json",
+    "example": "example-matchup-annual-platinum.json",
+    "default_output": [
+      "png",
+      "html"
+    ],
+    "inline_png_required": true,
+    "guide": "references/visual-output.md",
+    "theme": "white_platinum_curved_stage"
+  },
+  "assessment": {
+    "version": "kpl-bp-review-v6-20261031",
+    "input_version": "kpl-bp-annual-coach-v1",
+    "guide": "references/assessment-v6.md",
+    "checker": "scripts/assessment_review.py",
+    "score_use": "annual_strength_and_conditional_matchup_not_probability",
+    "weights_validated": false,
+    "prediction_validated": false,
+    "supports_unscored_input": true,
+    "historical_example": "example-matchup-v6-20261031.json"
+  },
+  "snapshot_registry": {
+    "2026-10-30-source-through-2026-10-29": {
+      "snapshot": {
+        "id": "2026-10-30-source-through-2026-10-29",
+        "retrieved_date": "2026-10-30",
+        "last_completed_date": "2026-10-29",
+        "games": 179,
+        "series": 43,
+        "draft_games": 177,
+        "ultimate_games": 2,
+        "hero_rows": 88,
+        "metrics_formula_version": "kpl-bp-v3-20261025",
+        "scoring_formula_version": "kpl-bp-v4-20261030",
+        "full_bp": "annual-2026-full-bp-20261030.json",
+        "draft_bp": "annual-2026-draft-bp-20261030.json",
+        "ultimate_bp": "annual-2026-ultimate-bp-20261030.json",
+        "heroes_raw": "annual-2026-draft-stats-20261030.json.gz",
+        "metrics": "annual-2026-metrics-20261030.json",
+        "lineups": "annual-2026-draft-lineups-20261030.json",
+        "all_lineups": "annual-2026-all-lineups-20261030.json",
+        "quality": "annual-2026-quality-20261030.json",
+        "limits": [
+          "BP真实先后顺序、比赛服版本、资格全集仍未知",
+          "Ban归属沿用LP左右队伍映射；10-29除G4外普通局有独立战报对账",
+          "10-29 G4两侧共10个位置暂未知；旧快照2个位置冲突保留",
+          "第三方原件与官方账号镜像并存，不冒称官方数据集",
+          "截至抓取时10-30比赛尚无已完赛记录，不纳入"
+        ]
+      },
+      "role_index": {
+        "data_date": "2026-10-29",
+        "input": "annual-role-input-20261030.json",
+        "index": "annual-role-index-20261030.json",
+        "formula_version": "role-index-v4-20261030",
+        "games": 177,
+        "roles_unknown_picks": 12
+      }
+    },
+    "2026-11-06-source-through-2026-11-05": {
+      "snapshot": {
+        "id": "2026-11-06-source-through-2026-11-05",
+        "retrieved_date": "2026-11-06",
+        "last_completed_date": "2026-11-05",
+        "games": 220,
+        "series": 50,
+        "draft_games": 216,
+        "ultimate_games": 4,
+        "hero_rows": 92,
+        "patch": null,
+        "full_bp": "annual-2026-full-bp-20261106.json",
+        "draft_bp": "annual-2026-draft-bp-20261106.json",
+        "ultimate_bp": "annual-2026-ultimate-bp-20261106.json",
+        "heroes_raw": "annual-2026-draft-stats-20261106.json",
+        "metrics": null,
+        "metrics_formula_version": null,
+        "scoring_formula_version": "legacy_audit_only",
+        "lineups": "annual-2026-draft-lineups-20261106.json",
+        "all_lineups": "annual-2026-all-lineups-20261106.json",
+        "quality": "quality-20261106.json",
+        "limits": [
+          "比赛服补丁、真实BP顺序、完整资格全集未核实",
+          "年总2次位置冲突仍为未知；10-29十次旧未知位置由新来源唯一映射",
+          "第三方BP集合与中文逐局交叉核对，不冒充官方逐帧验收",
+          "截至本次查询最近完赛11-05；不含11-06当日进行中或未开始比赛",
+          "统计更新不赋予旧M、旧v4或试算胜率独立强度效度"
+        ]
+      },
+      "role_index": {
+        "data_date": "2026-11-05",
+        "input": "annual-role-input-20261106.json",
+        "index": "annual-role-index-20261106.json",
+        "formula_version": "role-statistics-20261106",
+        "games": 216,
+        "roles_unknown_picks": 2,
+        "score_status": "not_scored"
+      }
+    }
+  },
+  "analysis_defaults": {
+    "version": "kpl-bp-annual-coach-v1",
+    "adopted_date": "2026-11-09",
+    "primary_evidence": "annual_draft_only",
+    "new_match_uses_old_case_scores": false,
+    "default_view": "normal_bp_original_radar",
+    "outputs": [
+      "png",
+      "html"
+    ],
+    "first_screen_scores": "hero_strength_team_total_six_dimensions_not_sample_counts",
+    "recognition": {
+      "target_seconds": 60,
+      "first_reply": "ten_selected_heroes_and_roles",
+      "network_before_first_roster": false,
+      "defer": [
+        "statistics_refresh",
+        "ban_detail",
+        "html_png_generation"
+      ],
+      "uncertain_policy": "one_local_reference_pass_then_mark_uncertain_not_guess",
+      "index": "assets/recognition/hero-index.json",
+      "guide": "references/fast-recognition.md",
+      "reference_scope": "names_and_aliases_only_optional_local_portraits",
+      "optional_local_atlas": "assets/recognition/hero-atlas.png"
+    },
+    "hero_strength_method": "kpl-bp-annual-coach-v1",
+    "score_update_scope": "computed_hero_scores_and_base_axis_only",
+    "score_decimals": 2
+  },
+  "hero_strength_reference": {
+    "method": "kpl-bp-annual-coach-v1",
+    "guide": "../annual-coach-strength.md",
+    "calculator": "../../scripts/annual_coach_strength.py",
+    "input": "latest_snapshot.draft_bp",
+    "statistics_are_score_inputs": true,
+    "includes_matchup_counter": false,
+    "includes_partner_synergy": false,
+    "status": "descriptive_convention_not_calibrated"
+  },
+  "historical_scoring": {
+    "formula_version": "kpl-bp-v5-20261031",
+    "updated_date": "2026-10-31",
+    "radar_caps": {
+      "strength": 15,
+      "counter": 14,
+      "synergy": 9,
+      "structure": 8,
+      "engage": 5,
+      "sidelane": 4
+    },
+    "supplement_caps": {
+      "objectives": 6,
+      "lane_jungle": 4,
+      "timing": 3,
+      "recovery": 2
+    },
+    "simulation_caps": {
+      "opening": 8,
+      "first_fight": 10,
+      "mid_late": 8,
+      "adaptation": 4
+    },
+    "probability": "legacy_interface_not_used_for_inference",
+    "calibrated": false,
+    "example": "example-matchup-v5-20261031.json",
+    "base_formula": "0.35*role_execution+0.25*reliability+0.20*utility+0.20*economy",
+    "base_kind": "analyst_mechanism_not_statistical_strength",
+    "statistics_change_base_score": false,
+    "status": "legacy_audit_only"
+  },
+  "scoring": {
+    "formula_version": "kpl-bp-annual-coach-v1",
+    "status": "current",
+    "calibrated": false,
+    "radar_caps": {
+      "strength": 15,
+      "counter": 14,
+      "synergy": 9,
+      "structure": 8,
+      "engage": 5,
+      "sidelane": 4
+    },
+    "supplement_caps": {
+      "objectives": 6,
+      "lane_jungle": 4,
+      "timing": 3,
+      "recovery": 2
+    },
+    "simulation_caps": {
+      "opening": 8,
+      "first_fight": 10,
+      "mid_late": 8,
+      "adaptation": 4
+    },
+    "guide": "../scoring.md",
+    "example": "example-matchup-annual-platinum.json"
+  },
+  "latest_verification": {
+    "checked_at": "2026-11-12T00:04:25+08:00",
+    "timezone": "Asia/Taipei",
+    "event": "2026 KPL 年度总决赛",
+    "league_id": "20260004",
+    "snapshot_id": "2026-11-09-source-through-2026-11-08",
+    "source_url": "https://prod.comp.smoba.qq.com/leaguesite/matches/open?league_id=20260004",
+    "last_completed_date": "2026-11-08",
+    "series": 53,
+    "games": 237,
+    "draft_games": 232,
+    "ultimate_games": 5,
+    "verified_game_records": 237,
+    "schedule_sha256": "00a6e50a0a3bffa26e79aa7c9886e1cdf0c60fd3bd2817702fe6af8a610c6924",
+    "raw_battles_sha256": "bde1affe17a874aae9ebd0192f8438fd4ebe42037eaab52f669e1d00fe7a4186",
+    "records_retrieved_at": "2026-11-11T23:39:47+08:00",
+    "differences": [],
+    "next_match": {
+      "match_id": "2026111401",
+      "start_time": "2026-11-14 17:30:00",
+      "timezone": "Asia/Shanghai",
+      "blue_team": "北京JDG",
+      "red_team": "北京WB",
+      "status": 0,
+      "bo": 7
+    }
+  }
+}

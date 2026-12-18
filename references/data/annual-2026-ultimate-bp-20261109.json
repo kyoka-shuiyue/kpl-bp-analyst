@@ -1,0 +1,525 @@
+{
+  "event": "2026 KPL年度总决赛",
+  "retrieved_at": "2026-11-09",
+  "last_completed_date": "2026-11-08",
+  "date_cutoff": "2026-11-08",
+  "patch": null,
+  "patch_verified": false,
+  "source_type": "腾讯官方赛程与逐局接口",
+  "coverage_complete": true,
+  "coverage_scope": "53个已完赛系列、237局，普通232局、巅峰5局",
+  "coverage_evidence_url": "https://prod.comp.smoba.qq.com/leaguesite/matches/open?league_id=20260004",
+  "coverage_evidence_urls": [
+    "https://prod.comp.smoba.qq.com/leaguesite/matches/open?league_id=20260004"
+  ],
+  "crosscheck_urls": [
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage",
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage",
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Knockout_Stage"
+  ],
+  "heroes": [
+    "沈梦溪",
+    "钟馗",
+    "苍",
+    "马超",
+    "公孙离",
+    "苏烈",
+    "女娲",
+    "达摩",
+    "裴擒虎",
+    "敖隐",
+    "鲁班大师",
+    "盾山",
+    "阿古朵",
+    "橘右京",
+    "夏侯惇",
+    "夏洛特",
+    "张飞",
+    "百里守约",
+    "赵云",
+    "海月",
+    "哪吒",
+    "镜",
+    "娜可露露",
+    "关羽",
+    "墨子",
+    "戈娅",
+    "大司命",
+    "张良",
+    "太乙真人",
+    "少司缘",
+    "安琪拉",
+    "猪八戒",
+    "莱西奥",
+    "小乔",
+    "狂铁",
+    "杨戬",
+    "后羿",
+    "元流之子·射手",
+    "蚩奼",
+    "曹操",
+    "不知火舞",
+    "艾琳",
+    "朵莉亚",
+    "司空震",
+    "吕布",
+    "芈月",
+    "嬴政",
+    "云缨",
+    "铠",
+    "心魔六耳",
+    "蒙恬",
+    "元流之子·坦克",
+    "白起",
+    "宫本武藏",
+    "刘备",
+    "元流之子·辅助",
+    "狄仁杰",
+    "卢雅那",
+    "姜子牙",
+    "项羽",
+    "王维",
+    "武则天",
+    "西施",
+    "嫦娥",
+    "影",
+    "牛魔",
+    "海诺",
+    "赵怀真",
+    "孙权",
+    "老夫子",
+    "杨玉环",
+    "空空儿",
+    "虞姬",
+    "钟无艳",
+    "暃",
+    "王昭君",
+    "弈星",
+    "鲁班七号",
+    "元歌",
+    "庄周",
+    "东皇太一",
+    "廉颇",
+    "梦奇",
+    "孙膑",
+    "蒙犽",
+    "黄忠",
+    "干将莫邪",
+    "孙策",
+    "貂蝉",
+    "曜",
+    "姬小满",
+    "李元芳",
+    "鬼谷子",
+    "韩信"
+  ],
+  "limits": [
+    "比赛服补丁与英雄资格全集未知",
+    "官方巅峰局BP选人不完整，使用官方球员表补齐",
+    "位置冲突不推测",
+    "列表次序不代表BP顺序"
+  ],
+  "expected_games": 237,
+  "mode_counts": {
+    "draft": 232,
+    "ultimate": 5
+  },
+  "expected_draft_games": 232,
+  "expected_ultimate_games": 5,
+  "games": [
+    {
+      "game_id": "KPL2026S3M5W2D1-G7",
+      "series_id": "KPL2026S3M5W2D1",
+      "game_number": 7,
+      "date": "2026-10-28",
+      "start_time_utc": "2026-10-28T10:00:00+00:00",
+      "stage": "淘汰赛胜者组第一轮",
+      "patch": null,
+      "mode": "ultimate",
+      "duration": "18:27",
+      "source_url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_29_1793195479",
+      "pick_order": null,
+      "ban_order": null,
+      "mode_basis": "BO7第七局巅峰对决、无Ban且允许镜像，已与独立战报/公开赛制核对",
+      "red": {
+        "team": "重庆狼队",
+        "picks": [
+          "鲁班大师",
+          "哪吒",
+          "小乔",
+          "关羽",
+          "敖隐"
+        ],
+        "bans": [],
+        "roles": {
+          "鲁班大师": "游走",
+          "哪吒": "打野",
+          "小乔": "中路",
+          "关羽": "对抗路",
+          "敖隐": "发育路"
+        },
+        "source_display_order": [
+          "鲁班大师",
+          "哪吒",
+          "小乔",
+          "关羽",
+          "敖隐"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "blue": {
+        "team": "长沙TES.A",
+        "picks": [
+          "钟馗",
+          "敖隐",
+          "关羽",
+          "小乔",
+          "镜"
+        ],
+        "bans": [],
+        "roles": {
+          "钟馗": "游走",
+          "敖隐": "发育路",
+          "关羽": "对抗路",
+          "小乔": "中路",
+          "镜": "打野"
+        },
+        "source_display_order": [
+          "钟馗",
+          "敖隐",
+          "关羽",
+          "小乔",
+          "镜"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "winner": "red",
+      "crosscheck_url": "https://kpl.jingxialai.com/lineup-search.html?season=KPL2026S3",
+      "official_battle_id": "48251408_29_1793195479",
+      "official_match_id": "2026102801",
+      "duration_ms": 1107000,
+      "duration_source": "腾讯逐局接口 game_duration（毫秒）",
+      "series_scheduled_start": "2026-10-28 18:00:00",
+      "series_scheduled_start_timezone": "Asia/Shanghai",
+      "series_scheduled_start_note": "系列赛排定时间，不是本局实际开始时间",
+      "source_note": "腾讯球员表补全巅峰局不完整BP选人"
+    },
+    {
+      "game_id": "KPL2026S3M5W3D1-G7",
+      "series_id": "KPL2026S3M5W3D1",
+      "game_number": 7,
+      "date": "2026-10-29",
+      "start_time_utc": "2026-10-29T10:00:00+00:00",
+      "stage": "淘汰赛胜者组第一轮",
+      "patch": null,
+      "mode": "ultimate",
+      "duration": "16:26",
+      "source_url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_38_1793281025",
+      "pick_order": null,
+      "ban_order": null,
+      "mode_basis": "BO7第七局巅峰对决、无Ban且允许镜像，已与独立战报/公开赛制核对",
+      "blue": {
+        "team": "KSG",
+        "picks": [
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪",
+          "曹操",
+          "敖隐"
+        ],
+        "bans": [],
+        "roles": {
+          "元流之子·坦克": "打野",
+          "鲁班大师": "游走",
+          "沈梦溪": "中路",
+          "曹操": "对抗路",
+          "敖隐": "发育路"
+        },
+        "source_display_order": [
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪",
+          "曹操",
+          "敖隐"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "red": {
+        "team": "北京WB",
+        "picks": [
+          "敖隐",
+          "沈梦溪",
+          "鲁班大师",
+          "司空震",
+          "元流之子·坦克"
+        ],
+        "bans": [],
+        "roles": {
+          "敖隐": "发育路",
+          "沈梦溪": "中路",
+          "鲁班大师": "游走",
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野"
+        },
+        "source_display_order": [
+          "敖隐",
+          "沈梦溪",
+          "鲁班大师",
+          "司空震",
+          "元流之子·坦克"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "winner": "red",
+      "crosscheck_url": "https://bbs.hupu.com/643438358.html",
+      "official_battle_id": "48251408_38_1793281025",
+      "official_match_id": "2026102901",
+      "duration_ms": 986000,
+      "duration_source": "腾讯逐局接口 game_duration（毫秒）",
+      "series_scheduled_start": "2026-10-29 18:00:00",
+      "series_scheduled_start_timezone": "Asia/Shanghai",
+      "series_scheduled_start_note": "系列赛排定时间，不是本局实际开始时间",
+      "source_note": "腾讯球员表补全巅峰局不完整BP选人"
+    },
+    {
+      "game_id": "KPL2026S3M5W6D1-G7",
+      "series_id": "KPL2026S3M5W6D1",
+      "game_number": 7,
+      "date": "2026-11-01",
+      "stage": "淘汰赛败者组第一轮",
+      "patch": null,
+      "source_url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_63_1793539903",
+      "pick_order": null,
+      "ban_order": null,
+      "red": {
+        "team": "KSG",
+        "picks": [
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪",
+          "司空震",
+          "敖隐"
+        ],
+        "bans": [],
+        "roles": {
+          "元流之子·坦克": "打野",
+          "鲁班大师": "游走",
+          "沈梦溪": "中路",
+          "司空震": "对抗路",
+          "敖隐": "发育路"
+        },
+        "source_display_order": [
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪",
+          "司空震",
+          "敖隐"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "元流之子·坦克",
+          "敖隐",
+          "鲁班大师",
+          "司空震",
+          "沈梦溪"
+        ],
+        "bans": [],
+        "roles": {
+          "元流之子·坦克": "打野",
+          "敖隐": "发育路",
+          "鲁班大师": "游走",
+          "司空震": "对抗路",
+          "沈梦溪": "中路"
+        },
+        "source_display_order": [
+          "元流之子·坦克",
+          "敖隐",
+          "鲁班大师",
+          "司空震",
+          "沈梦溪"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "winner": "blue",
+      "mode": "ultimate",
+      "mode_basis": "逐局页前6局有Ban，第7局无Ban且BO7巅峰规则",
+      "official_battle_id": "48251408_63_1793539903",
+      "official_match_id": "2026110101",
+      "duration": "15:18",
+      "duration_ms": 918000,
+      "duration_source": "腾讯逐局接口 game_duration（毫秒）",
+      "start_time_utc": null,
+      "series_scheduled_start": "2026-11-01 18:00:00",
+      "series_scheduled_start_timezone": "Asia/Shanghai",
+      "series_scheduled_start_note": "系列赛排定时间，不是本局实际开始时间",
+      "source_note": "腾讯球员表补全巅峰局不完整BP选人"
+    },
+    {
+      "game_id": "KPL2026S3M6W4D1-G7",
+      "series_id": "KPL2026S3M6W4D1",
+      "game_number": 7,
+      "date": "2026-11-05",
+      "stage": "淘汰赛败者组第二轮",
+      "patch": null,
+      "source_url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_96_1793884777",
+      "pick_order": null,
+      "ban_order": null,
+      "red": {
+        "team": "上海EDG.M",
+        "picks": [
+          "沈梦溪",
+          "鲁班大师",
+          "敖隐",
+          "狂铁",
+          "元流之子·坦克"
+        ],
+        "bans": [],
+        "roles": {
+          "沈梦溪": "中路",
+          "鲁班大师": "游走",
+          "敖隐": "发育路",
+          "狂铁": "对抗路",
+          "元流之子·坦克": "打野"
+        },
+        "source_display_order": [
+          "沈梦溪",
+          "鲁班大师",
+          "敖隐",
+          "狂铁",
+          "元流之子·坦克"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "blue": {
+        "team": "杭州LGD.NBW",
+        "picks": [
+          "元流之子·坦克",
+          "敖隐",
+          "鲁班大师",
+          "司空震",
+          "沈梦溪"
+        ],
+        "bans": [],
+        "roles": {
+          "元流之子·坦克": "打野",
+          "敖隐": "发育路",
+          "鲁班大师": "游走",
+          "司空震": "对抗路",
+          "沈梦溪": "中路"
+        },
+        "source_display_order": [
+          "元流之子·坦克",
+          "敖隐",
+          "鲁班大师",
+          "司空震",
+          "沈梦溪"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "winner": "blue",
+      "mode": "ultimate",
+      "mode_basis": "逐局页前6局有Ban，第7局无Ban且BO7巅峰规则",
+      "official_battle_id": "48251408_96_1793884777",
+      "official_match_id": "2026110501",
+      "duration": "15:24",
+      "duration_ms": 924000,
+      "duration_source": "腾讯逐局接口 game_duration（毫秒）",
+      "start_time_utc": null,
+      "series_scheduled_start": "2026-11-05 18:00:00",
+      "series_scheduled_start_timezone": "Asia/Shanghai",
+      "series_scheduled_start_note": "系列赛排定时间，不是本局实际开始时间",
+      "source_note": "腾讯球员表补全巅峰局不完整BP选人"
+    },
+    {
+      "game_id": "2026110801-G7",
+      "series_id": "2026110801",
+      "game_number": 7,
+      "date": "2026-11-08",
+      "start_time_utc": null,
+      "stage": "淘汰赛",
+      "patch": null,
+      "mode": "ultimate",
+      "winner": "red",
+      "duration": "12:51",
+      "source_url": "https://prod.comp.smoba.qq.com/leaguesite/battle/open?battle_id=48251408_120_1794143879",
+      "crosscheck_url": null,
+      "pick_order": null,
+      "ban_order": null,
+      "mode_basis": "第七局巅峰对决",
+      "blue": {
+        "team": "广州TTG",
+        "picks": [
+          "夏侯惇",
+          "钟馗",
+          "安琪拉",
+          "敖隐",
+          "曹操"
+        ],
+        "bans": [],
+        "roles": {
+          "夏侯惇": "打野",
+          "钟馗": "游走",
+          "安琪拉": "中路",
+          "敖隐": "发育路",
+          "曹操": "对抗路"
+        },
+        "source_display_order": [
+          "夏侯惇",
+          "钟馗",
+          "安琪拉",
+          "敖隐",
+          "曹操"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "red": {
+        "team": "北京WB",
+        "picks": [
+          "敖隐",
+          "司空震",
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪"
+        ],
+        "bans": [],
+        "roles": {
+          "敖隐": "发育路",
+          "司空震": "对抗路",
+          "元流之子·坦克": "打野",
+          "鲁班大师": "游走",
+          "沈梦溪": "中路"
+        },
+        "source_display_order": [
+          "敖隐",
+          "司空震",
+          "元流之子·坦克",
+          "鲁班大师",
+          "沈梦溪"
+        ],
+        "display_order_is_pick_order": false,
+        "role_source": "腾讯球员表 position_desc；同队重复分路保留未知"
+      },
+      "official_battle_id": "48251408_120_1794143879",
+      "official_match_id": "2026110801",
+      "duration_ms": 771000,
+      "duration_source": "腾讯逐局接口 game_duration（毫秒）",
+      "series_scheduled_start": "2026-11-08 18:00:00",
+      "series_scheduled_start_timezone": "Asia/Shanghai",
+      "series_scheduled_start_note": "系列赛排定时间，不是本局实际开始时间",
+      "source_note": "腾讯球员表补全巅峰局不完整BP选人"
+    }
+  ],
+  "mode_filter": "ultimate"
+}

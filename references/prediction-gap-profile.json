@@ -1,0 +1,90 @@
+{
+  "schema": "gap-release-v1",
+  "development": {
+    "schema": "gap-profile-v1",
+    "model": "outcome-gap-v1",
+    "dataset_role": "development",
+    "training_cutoff": "2026-10-11",
+    "effective_boundary": "strictly_after_training_cutoff",
+    "enabled": false,
+    "k": 0.0,
+    "fitted_k": 0.0,
+    "reason": "nonpositive_fitted_slope",
+    "training_counts": {
+      "games": 5,
+      "series": 5
+    },
+    "input_sha256": "c5df81b567dbdca0583bc762c1ead6077c05b4ef2ff633cfb34c6ff61cc0f11d",
+    "objective": {
+      "series_weighting": "equal_series_sum_of_mean_log_loss",
+      "penalty": "0.5*(k/0.08)^2",
+      "k_min": 0.0,
+      "k_max": 0.2,
+      "penalty_scale": 0.08,
+      "solver": "derivative-bisection-100-v1"
+    },
+    "fit_objective": 3.5034667466614584,
+    "baseline_objective": 3.5034667466614584,
+    "validation": {
+      "method": "leave_one_series_out",
+      "metric": "equal_series_mean_brier",
+      "required_series": 4,
+      "brier": 0.2584145593514412,
+      "baseline_brier": 0.2537652967117631,
+      "strictly_improved": false,
+      "folds": [
+        {
+          "fold": 1,
+          "heldout_games": 1,
+          "training_series": 4,
+          "k": 0.0,
+          "brier": 0.22985715925809322,
+          "baseline_brier": 0.22985715925809322
+        },
+        {
+          "fold": 2,
+          "heldout_games": 1,
+          "training_series": 4,
+          "k": 0.0018978201844825353,
+          "brier": 0.27553871979718786,
+          "baseline_brier": 0.2723954761814759
+        },
+        {
+          "fold": 3,
+          "heldout_games": 1,
+          "training_series": 4,
+          "k": 0.0,
+          "brier": 0.24472304491430333,
+          "baseline_brier": 0.24472304491430333
+        },
+        {
+          "fold": 4,
+          "heldout_games": 1,
+          "training_series": 4,
+          "k": 0.008798851098825208,
+          "brier": 0.30075010716262135,
+          "baseline_brier": 0.2806470375799432
+        },
+        {
+          "fold": 5,
+          "heldout_games": 1,
+          "training_series": 4,
+          "k": 0.0,
+          "brier": 0.24120376562500004,
+          "baseline_brier": 0.24120376562500004
+        }
+      ]
+    },
+    "profile_sha256": "5f890312f014251a430fe6de2bac170118be90105dec29e55d9bf898ba192131"
+  },
+  "independent": {
+    "paired_games": 6,
+    "old_hits": 3,
+    "new_hits": 3,
+    "old_brier": 0.24780223490407388,
+    "new_brier": 0.2427782959342562,
+    "verified_through": "2026-11-07"
+  },
+  "accepted": false,
+  "release_sha256": "3a813b43ee2fb7f5e582c4a8ce727b712830c0cc13e1a238d5e096046ce520b2"
+}

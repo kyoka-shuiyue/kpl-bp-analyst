@@ -1,0 +1,30 @@
+{
+  "games": 159,
+  "series": 40,
+  "blue_wins": 94,
+  "red_wins": 65,
+  "pick_count": 1590,
+  "ban_count": 1590,
+  "all_game_picks_winners_crosschecked": true,
+  "all_game_bans_recomputed_match_aggregate": true,
+  "ban_attributing_team_verified_independently": false,
+  "ban_assignment_note": "Ban左右归属按LP系列左右展示与当局边色映射；总Ban集合/计数已核对，但未与官方录像逐队复核",
+  "true_pick_order_complete": false,
+  "patch_known": false,
+  "role_unknown_records": 2,
+  "mvp_complete": false,
+  "future_14_knockout_series_excluded": true,
+  "limits": [
+    "所有统计站都是第三方，不能将小元命名为官方来源",
+    "完整仅指已验证字段，不包括未核实的赛服版本、英雄资格全集、BP实际先后手和MVP对应"
+  ],
+  "mvp_raw_names_obtained": 159,
+  "mvp_hero_mapping_verified": false,
+  "sources": [
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Challenge_Stage",
+    "https://liquipedia.net/honorofkings/King_Pro_League/2026/Finals/Play-In_Stage",
+    "https://kpl.jingxialai.com/lineup-search.html?season=KPL2026S3",
+    "https://kpl.jingxialai.com/matches.html?season=KPL2026S3"
+  ],
+  "recomputed_87_hero_differences": []
+}
