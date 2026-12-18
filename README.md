@@ -2,7 +2,7 @@
 
 给一张《王者荣耀》选禁截图，或直接列出双方五路英雄。看谁能先手、谁能跟上，以及对方怎样打断这套配合。
 
-[![广州 TTG 对上海 EDG.M 的十人战报，依次演示阵容六维、关羽的选禁强度与整局评分](assets/readme/bp-demo.gif)](assets/readme/report.webp)
+[![广州 TTG 对上海 EDG.M 的白金战报演示，点开关羽的选禁数据，悬停六维图，再查看双向克制与反制](assets/readme/bp-demo.gif)](assets/readme/report.webp)
 
 [查看完整战报首屏](assets/readme/report.webp) · [静态六维图](assets/readme/hero.svg) · [五路强度榜](references/role-strength-rankings.html) · [淘汰赛复测](references/playoffs.md)
 
