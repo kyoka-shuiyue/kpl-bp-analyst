@@ -112,11 +112,28 @@ def track(path):
                 final=summarize([r for r in late if r['date']=='2026-11-14']),games=predictions)
 
 
-def individual(path):
-    doc=dict(event='2026 KPL年度总决赛',games=dataset(path))
-    totals,rows=rate_document(doc)
-    series_sensitivity(doc,rows)
-    return dict(scope='季后赛普通局，独立于整届主榜',games=len(doc['games']),heroes=rows,hero_totals=totals)
+def individual(path, *, before_game=None, hero=None, role=None):
+    games = dataset(path)
+    scope = {}
+    if before_game is not None:
+        targets = [g for g in games if before_game in game_aliases(g)]
+        require(len(targets) == 1, '须唯一定位本届淘汰赛普通局，不能回退到赛后数据')
+        target = targets[0]
+        games = [g for g in games if played_before_game(g, target)]
+        require(games, '本局之前没有季后赛普通局，英雄分待核')
+        scope['before_game'] = target['game_id']
+    doc = dict(event='2026 KPL年度总决赛', games=games)
+    totals, rows = rate_document(doc)
+    series_sensitivity(doc, rows)
+    if hero is not None:
+        rows = [r for r in rows if r['hero'] == hero]
+        totals = {hero: totals.get(hero)}
+    if role is not None:
+        rows = [r for r in rows if r['role'] == role]
+    if not rows:
+        scope.update(score=None, note='没有符合条件的历史分路选用，保留全路原数，不补分。')
+    return dict(scope='季后赛普通局，独立于整届主榜', games=len(games), heroes=rows,
+                hero_totals=totals, **scope)
 
 
 if __name__ == '__main__':
@@ -125,17 +142,22 @@ if __name__ == '__main__':
     arg.add_argument('--game', help='已登记的淘汰赛普通局编号')
     arg.add_argument('--track', action='store_true', help='复算全部 79 局，按全体判定 70% 目标')
     arg.add_argument('--individual', action='store_true', help='逐系列移除，核查英雄个人波动')
+    parser.add_argument('--before-game', help='个人查分只用本届淘汰赛中早于此小局的记录')
+    parser.add_argument('--hero', help='只看指定英雄，先全量计算再筛选')
+    parser.add_argument('--role', choices=ROLES, help='只看指定分路')
     parser.add_argument('--data', type=Path, help='本轮独立核对的 2026年总季后赛.json')
     parser.add_argument('--stability', action='store_true', help='查看单局逐系列留一复算的方向变化')
     parser.add_argument('--paired', action='store_true', help='改用旧版五路成对比较')
     args=parser.parse_args()
+    if not args.individual and any(x is not None for x in (args.before_game, args.hero, args.role)):
+        parser.error('--before-game、--hero 和 --role 仅用于 --individual')
     if args.stability and not args.game:
         parser.error('--stability 只配合 --game。个体复算已包含波动范围')
     if args.paired and args.individual:
         parser.error("--paired 仅用于 --game 或 --track")
     try:
         if args.individual:
-            result=individual(args.data)
+            result=individual(args.data, before_game=args.before_game, hero=args.hero, role=args.role)
         elif args.paired:
             result=track(args.data) if args.track else replay(args.game,args.data,stability=args.stability)
         elif args.track:

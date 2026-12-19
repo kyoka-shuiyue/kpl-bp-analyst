@@ -96,17 +96,42 @@ def count_drafts(document):
     return totals, roles, last_pick
 
 
+def _draft_terms(picks, total):
+    share = Fraction(picks, total["all_picks"])
+    bans = total["effective_bans"]
+    ban_credit = BAN_WEIGHT * bans * share
+    denominator = total["eligible"] + (BAN_WEIGHT - 1) * bans
+    return share, ban_credit, denominator
+
+
+def _win_adjustment(wins, picks, enabled):
+    rate = Fraction(wins + 10, picks + 20) if enabled else None
+    delta = (rate - Fraction(1, 2)) / 2 if enabled else Fraction(0)
+    return rate, delta
+
+
+def opportunity_check(row, games):
+    """个人查分参照。排除双方已耗尽的局，再考察多一次可选但未被选禁。"""
+    picks, eligible = row["picks"], row["eligible"]
+    _, credit, denominator = _draft_terms(picks, row)
+    _, delta = _win_adjustment(row["wins"], picks, row["win_eligible"])
+    usage = Fraction(picks, eligible + 1)
+    priority = (picks + credit) / (denominator + 1)
+    adjusted = 6 + Fraction(3, 5) * usage + Fraction(17, 5) * priority + delta
+    return dict(score=display_score(adjusted), exhausted=games - eligible,
+                eligible_pick_rate=picks / eligible, ban_share=float(credit / (picks + credit)),
+                appearance=float(usage), priority=float(priority))
+
+
 def rate_position(total, role_counts, games, rank, pool_size):
     picks, wins = role_counts["picks"], role_counts["wins"]
-    eligible, bans = total["eligible"], total["effective_bans"]
-    share = Fraction(picks, total["all_picks"])
-    priority = (picks + BAN_WEIGHT * bans * share) / (eligible + (BAN_WEIGHT - 1) * bans)
+    share, credit, denominator = _draft_terms(picks, total)
+    priority = (picks + credit) / denominator
     pick_rate = Fraction(picks, games)
     open_rate = Fraction(picks, total["released"])  # 该分路至少实际入选过一局。
     rank_cutoff = (pool_size + 2) // 3
     win_eligible = picks >= MIN_WIN_PICKS and rank <= rank_cutoff
-    adjusted_wr = Fraction(wins + 10, picks + 20) if win_eligible else None
-    delta = (adjusted_wr - Fraction(1, 2)) / 2 if win_eligible else Fraction(0)
+    adjusted_wr, delta = _win_adjustment(wins, picks, win_eligible)
     appearance_points = Fraction(3, 5) * pick_rate
     draft_points = Fraction(17, 5) * priority
     base_score = 6 + appearance_points + draft_points
@@ -250,7 +275,7 @@ def series_sensitivity(document, rows):
     """每次整系列移除后复算。保留缺分次数，不能把未出场按零分处理。"""
     games = document['games']
     series = sorted({g['series_id'] for g in games})
-    scores = defaultdict(list)
+    scores, adjusted = defaultdict(list), defaultdict(list)
     changed = Counter()
     gates = {(r['hero'], r['role']): r['win_eligible'] for r in rows}
     for sid in series:
@@ -260,11 +285,16 @@ def series_sensitivity(document, rows):
         for r in rate_document({**document, 'games': kept})[1]:
             key = r['hero'], r['role']
             scores[key].append(r['score'])
+            adjusted[key].append(opportunity_check(r, len(kept))['score'])
             changed[key] += r['win_eligible'] != gates[key]
     for row in rows:
         key = row['hero'], row['role']
         values = scores[key]
-        row['sensitivity'] = dict(series=len(series), missing=len(series)-len(values),
+        check = opportunity_check(row, len(games))
+        trial = adjusted[key]
+        check.update(minimum=min(trial, default=None), maximum=max(trial, default=None),
+                     max_change=round(max(abs(v-check['score']) for v in trial), 2) if trial else None)
+        row['sensitivity'] = dict(opportunity=check, series=len(series), missing=len(series)-len(values),
             minimum=min(values, default=None), maximum=max(values, default=None),
             gate_changes=changed[key], low_sample=row['picks'] < 5,
             max_change=round(max(abs(v-row['score']) for v in values), 2) if values else None)
@@ -351,7 +381,7 @@ def main():
     parser.add_argument("--before-date", help="赛前统计：仅使用此日期之前的比赛，格式YYYY-MM-DD")
     parser.add_argument("--before-game", help="仅用已登记目标小局开打前：较早日期及同日同系列较小局号")
     parser.add_argument("--no-peak1000", action="store_true", help="显式关闭低样本千强独立旁证")
-    parser.add_argument("--stability", action="store_true", help="逐系列留一复算分路强度范围、缺分和胜率门槛变化")
+    parser.add_argument("--stability", action="store_true", help="给出可选机会校正分、整系列移除范围、缺分和胜率门槛变化")
     args = parser.parse_args()
     result = load_ratings(snapshot_id=args.snapshot, before_date=args.before_date, before_game=args.before_game,
                           stability=args.stability)

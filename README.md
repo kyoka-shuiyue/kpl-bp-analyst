@@ -40,12 +40,23 @@ python -B -X utf8 scripts/render_report.py --preview --output kpl-preview.html
 | 画面里的 52% 怎么读？ | 阵容六维 55 分、战术补充 15 分、主观推演 30 分，合计后比较双方占比。[分时推演](references/phase-outlook.md) |
 | 赛前能用哪些数据？ | 按小局截断，只用更早日期和本系列已结束的小局。仅有日期则排除当天。[数据清单](references/data/manifest.json) |
 
-查单英雄还可以逐个排除系列，观察强度对某一组比赛的依赖。
+单英雄查询加 `--stability`，可并看主分、机会校正分，以及逐个移除系列后的波动范围。
 
 ```sh
 python -B -X utf8 scripts/annual_coach_strength.py --hero 关羽 --role 对抗路 --stability
 python -B -X utf8 scripts/query_lineups.py --heroes 敖隐 张飞 --before-game 2026110801-G6
 ```
+
+## 只查季后赛英雄分
+
+2026 年总淘汰赛中，鲁班大师游走位只上场 4 次，却被有效禁用 74 次。主分 **9.40**，机会校正分 **9.36**。这说明教练很少放出他。仅凭 4 次出场，还很难判断他能给队伍带来多少胜率提升。
+
+```sh
+python -B -X utf8 scripts/playoffs.py --individual --hero 鲁班大师 --role 游走
+python -B -X utf8 scripts/playoffs.py --individual --hero 沈梦溪 --role 中路 --before-game 2026111401-G6
+```
+
+第一条查整段 79 局，第二条只用总决赛第 6 局之前的季后赛记录。`sensitivity.opportunity.score` 排除双方都已用尽该英雄的局，再估算多放出一次且无人选禁时的分数。校正分仅供个人查分参考，五路榜和阵容评分沿用主分。[查看个人分复测](references/playoffs.md#个人分复测)
 
 ## 复算 2026 年总淘汰赛
 

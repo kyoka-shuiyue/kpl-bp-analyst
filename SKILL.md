@@ -20,9 +20,9 @@ description: "分析王者荣耀 KPL 年总 BP、截图、英雄分路强度和�
 
 `python -B -X utf8 scripts/annual_coach_strength.py --hero 敖隐 --role 发育路 --stability`
 
-按实际队伍逐系列复原已用池。年总主分只用本届普通征召的实际分路选用、有效禁用、达标后少量胜率修正。技能、搭档、对手、夏季赛、选手不入分。报告主分（满分 10，两位小数）、本路选胜负、全路选禁及 BP 数和分母，必要时对照实际出场和放出后选用。[公式与算例](references/annual-coach-strength.md)
+主分仅计当届年总普通局实际分路选用、有效禁用和达标后小幅胜率修正。技能、搭档、对手、夏季赛、选手不入分。查个人并列主分和[机会校正分](references/annual-coach-strength.md)（10 分制，保留两位），报本路选胜负、全路选禁及 BP 分母、禁用贡献和可选局数。重视度不等于赢面。榜单和阵容仍用主分。
 
-缺本路记录保留原数，强度待核。少于 5 场或未知按[数据口径](references/data-protocol.md)补查不晚于边界的千强，单列日期与来源。用户要求省略旁证时加 `--no-peak1000`。查波动加 `--stability`，逐系列留一重算，给可算范围、缺分次数与胜率门槛切换次数。移除唯一出场系列会失去评分，不能只报剩余值的窄区间。
+2026 季后赛用 `scripts/playoffs.py --individual`，可加 `--hero`、`--role`、`--before-game`，不混整届及千强。缺本路记录留原数，强度待核。整届不足 5 场或未知按[口径](references/data-protocol.md)另列不晚于边界的千强日期和来源，要求省略加 `--no-peak1000`。波动报逐系列留一范围、缺分及门槛切换次数。
 
 [白金五路榜](references/role-strength-rankings.html)与 [JSON](references/role-strength-rankings.json) 由 [role_rankings.py](scripts/role_rankings.py) 生成。各路按主分降序，同显示分并列，筛选不重排。`role_rank` 是选用次数名次，仅作修正门槛。BP 率为全路选禁之和除以普通局数，本路出场率为本路选数除以普通局数减实际禁数。跨路共享禁数，不共享出场次数。[榜单维护](references/role-rankings.md)
 
